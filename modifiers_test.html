@@ -343,5 +343,38 @@
             resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
         }
     </script>
-</body>
+</body><div id="access-lock" style="position:fixed;inset:0;background:#f4f6f9;display:flex;align-items:center;justify-content:center;z-index:9999;font-family:Arial,sans-serif;">
+  <div style="background:#fff;padding:28px;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.12);max-width:360px;width:90%;text-align:center;">
+    <h3 style="margin-top:0;">Жабық бөлім</h3>
+    <p style="color:#555;font-size:14px;">Бұл бөлімге кіру үшін мұғалім берген кодты енгізіңіз.</p>
+    <input id="access-code-input" type="password" placeholder="Кіру кодын жазыңыз" style="width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:6px;box-sizing:border-box;">
+    <button onclick="checkAccessCode()" style="width:100%;padding:10px;background:#1d63b8;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:15px;">Кіру</button>
+    <p id="access-error" style="color:#c62828;font-size:13px;margin-top:10px;"></p>
+  </div>
+</div>
+
+<script>
+  const SECRET_CODE = "GRAMMAR2026";
+  const STORAGE_KEY = "grammar_access_ok";
+
+  function unlockPage() {
+    const lock = document.getElementById("access-lock");
+    if (lock) lock.style.display = "none";
+  }
+
+  function checkAccessCode() {
+    const val = document.getElementById("access-code-input").value.trim();
+    const err = document.getElementById("access-error");
+    if (val === SECRET_CODE) {
+      localStorage.setItem(STORAGE_KEY, "1");
+      unlockPage();
+    } else {
+      err.textContent = "Код қате. Қайта тексеріңіз.";
+    }
+  }
+
+  if (localStorage.getItem(STORAGE_KEY) === "1") {
+    unlockPage();
+  }
+</script>
 </html>
