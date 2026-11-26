@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ағылшын және Қазақ тіліндегі Эссе жазу: Ереже және Тест</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #1f2937;
+            margin: 0;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 980px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        h1, h2 {
+            color: #1a56db;
+            margin-top: 0;
+        }
+        .nav-top {
+            margin-bottom: 18px;
+            line-height: 1.7;
+        }
+        .nav-top a {
+            color: #1a56db;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 11px;
+        }
+        .nav-top a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 24px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eff6ff;
+            color: #1e3a8a;
+        }
+        .examples-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #1a56db;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+        .examples-box p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .practice-box {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            padding: 18px 20px;
+            border-radius: 10px;
+            margin-bottom: 28px;
+        }
+        textarea {
+            width: 100%;
+            min-height: 130px;
+            padding: 12px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            border: 1px solid #94a3b8;
+            border-radius: 8px;
+            box-sizing: border-box;
+            margin-top: 8px;
+            margin-bottom: 12px;
+        }
+        #essayFeedback {
+            margin-top: 12px;
+            padding: 14px;
+            border-radius: 8px;
+            background-color: #eff6ff;
+            font-size: 14.5px;
+            line-height: 1.5;
+            display: none;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .question p {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        button {
+            background-color: #1a56db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e429f;
+        }
+        #result {
+            margin-top: 24px;
+            padding: 18px;
+            border-radius: 10px;
+            background-color: #eff6ff;
+            font-size: 17px;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            color: #047857;
+        }
+        .wrong {
+            color: #b91c1c;
+        }
+        .explain {
+            font-weight: normal;
+            font-size: 14px;
+            color: #374151;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-top">
+            <a href="index.html">← Басты бет</a>
+            <a href="nouns_test.html">Зат есімдер тесті →</a>
+            <a href="verbs_test.html">Етістіктер тесті →</a>
+            <a href="predicates_test.html">Баяндауыш тесті →</a>
+            <a href="modifiers_test.html">Анықтауыш тесті →</a>
+            <a href="vowels_syllables_test.html">4 буын тесті →</a>
+            <a href="adjectives_test.html">Сын есім тесті →</a>
+            <a href="prepositions_test.html">Предлогтар тесті →</a>
+            <a href="pronouns_test.html">Есімдіктер тесті →</a>
+            <a href="modals_test.html">Модаль етістіктер тесті →</a>
+            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
+        </div>
+
+        <h1>Ағылшын және Қазақ тіліндегі Эссе жазу</h1>
+        <p>Эссе құрылымы, байланыстырушы сөздер, жазу тәжірибесі және 15 сұрақтық тест.</p>
+
+        <h2>Салыстырмалы кесте</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Бөлімі / Ерекшелігі</th>
+                    <th>Ағылшын тілі (Essay)</th>
+                    <th>Қазақ тілі</th>
+                    <th>Назар аударатын тұс</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Құрылымы</strong></td>
+                    <td>Introduction (кіріспе), Body (негізгі бөлім), Conclusion (қорытынды)</td>
+                    <td>Кіріспе, Негізгі бөлім, Қорытынды</td>
+                    <td>Әр бөлім өз ойын нақты ашуы керек</td>
+                </tr>
+                <tr>
+                    <td><strong>Сөйлем тәртібі</strong></td>
+                    <td>Бастауыш + Баяндауыш + Толықтауыш (<em>I read books.</em>)</td>
+                    <td>Баяндауыш көбіне соңында келеді (<em>Мен кітап оқимын.</em>)</td>
+                    <td>Ағылшынша сөйлемде бастауыш пен баяндауыштың орны маңызды</td>
+                </tr>
+                <tr>
+                    <td><strong>Байланыстырушы сөздер</strong></td>
+                    <td><em>First, Also, However, Because, Therefore, In conclusion</em></td>
+                    <td><em>Біріншіден, Сонымен қатар, Алайда, Себебі, Сондықтан, Қорытындылай келе</em></td>
+                    <td>Ойларды жүйелі жалғауға көмектеседі</td>
+                </tr>
+                <tr>
+                    <td><strong>Ресми/оқу стилі</strong></td>
+                    <td>Толық сөйлемдер, қысқартусыз формалар (<em>do not, it is</em>)</td>
+                    <td>Түсінікті, сауатты, қайталаусыз сөйлемдер</td>
+                    <td>Бас әріп пен нүкте-үтірді дұрыс қою қажет</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="examples-box">
+            <h2>Үлгі эссе (Тақырыбы: «Why Reading is Important» / «Кітап оқу неліктен маңызды?»)</h2>
+            <p><strong>Кіріспе:</strong> Reading is very important for students. It helps us learn new words and ideas. <em>(Кітап оқу оқушылар үшін өте маңызды. Ол бізге жаңа сөздер мен ойларды білуге көмектеседі.)</em></p>
+            <p><strong>Негізгі бөлім:</strong> First, books improve our memory and imagination. Second, reading can help us write better essays. However, we should choose good books. <em>(Біріншіден, кітаптар есте сақтау мен қиялды дамытады. Екіншіден, оқу бізге жақсырақ эссе жазуға көмектесе алады. Алайда біз жақсы кітаптарды таңдауымыз керек.)</em></p>
+            <p><strong>Қорытынды:</strong> In conclusion, reading every day is a great habit for everyone. <em>(Қорытындылай келе, күн сайын оқу — әркім үшін тамаша әдет.)</em></p>
+        </div>
+
+        <div class="practice-box">
+            <h2>Өз эссеңізді жазып тексеріңіз</h2>
+            <p>Тақырып: <strong>«My Favorite Season»</strong> немесе <strong>«Learning English»</strong> (5–7 сөйлем жазып көріңіз):</p>
+            <textarea id="essayInput" placeholder="Мұнда ағылшынша эссе жазыңыз... Мысалы: First, I like learning English because it is useful. However, it takes time. In conclusion, practice is important."></textarea>
+            <button type="button" onclick="checkEssay()">Эссені тексеру</button>
+            <div id="essayFeedback"></div>
+        </div>
+
+        <form id="quizForm">
+            <div class="question" id="q1-box">
+                <p>1. Стандартты эссенің негізгі үш бөлігі қайсылар?</p>
+                <label><input type="radio" name="q1" value="a"> Introduction (кіріспе), Body (негізгі бөлім), Conclusion (қорытынды)</label>
+                <label><input type="radio" name="q1" value="b"> Title, Table, List</label>
+                <label><input type="radio" name="q1" value="c"> Question, Answer, Score</label>
+            </div>
+
+            <div class="question" id="q2-box">
+                <p>2. "Алайда / Бірақ" (қарсы ойды білдіретін) ағылшынша байланыстырушы сөз қайсы?</p>
+                <label><input type="radio" name="q2" value="a"> However</label>
+                <label><input type="radio" name="q2" value="b"> Because</label>
+                <label><input type="radio" name="q2" value="c"> First</label>
+            </div>
+
+            <div class="question" id="q3-box">
+                <p>3. Эссенің соңғы бөлімін бастағанда жиі қолданылатын тіркес:</p>
+                <label><input type="radio" name="q3" value="a"> In conclusion</label>
+                <label><input type="radio" name="q3" value="b"> Once upon a time</label>
+                <label><input type="radio" name="q3" value="c"> Good bye</label>
+            </div>
+
+            <div class="question" id="q4-box">
+                <p>4. "Себебі" мағынасындағы байланыстырушы сөз қайсы?</p>
+                <label><input type="radio" name="q4" value="a"> because</label>
+                <label><input type="radio" name="q4" value="b"> until</label>
+                <label><input type="radio" name="q4" value="c"> against</label>
+            </div>
+
+            <div class="question" id="q5-box">
+                <p>5. Ағылшын тілінде жай сөйлемнің негізгі тәртібі қандай?</p>
+                <label><input type="radio" name="q5" value="a"> Бастауыш + Баяндауыш + Толықтауыш</label>
+                <label><input type="radio" name="q5" value="b"> Әрқашан баяндауыш ең соңында тұрады</label>
+                <label><input type="radio" name="q5" value="c"> Бастауыш мүлдем жазылмайды</label>
+            </div>
+
+            <div class="question" id="q6-box">
+                <p>6. "Біріншіден" мағынасында қандай сөз қолданылады?</p>
+                <label><input type="radio" name="q6" value="a"> First</label>
+                <label><input type="radio" name="q6" value="b"> Never</label>
+                <label><input type="radio" name="q6" value="c"> Yesterday</label>
+            </div>
+
+            <div class="question" id="q7-box">
+                <p>7. "Сондықтан" (нәтиже/қорытынды байланысы) мағынасындағы сөз:</p>
+                <label><input type="radio" name="q7" value="a"> therefore / so</label>
+                <label><input type="radio" name="q7" value="b"> under</label>
+                <label><input type="radio" name="q7" value="c"> behind</label>
+            </div>
+
+            <div class="question" id="q8-box">
+                <p>8. Эссе жазғанда әр жаңа ойды қалай бөліп жазған дұрыс?</p>
+                <label><input type="radio" name="q8" value="a"> Жаңа абзацтан бастап, жүйелі түрде</label>
+                <label><input type="radio" name="q8" value="b"> Тыныс белгісінсіз бір тұтас жолға</label>
+                <label><input type="radio" name="q8" value="c"> Тек сөз тізбегі түрінде</label>
+            </div>
+
+            <div class="question" id="q9-box">
+                <p>9. "Сонымен қатар / Тағы да" мағынасындағы сөз қайсы?</p>
+                <label><input type="radio" name="q9" value="a"> Also / Moreover</label>
+                <label><input type="radio" name="q9" value="b"> Instead</label>
+                <label><input type="radio" name="q9" value="c"> Without</label>
+            </div>
+
+            <div class="question" id="q10-box">
+                <p>10. Кіріспе бөлімнің (Introduction) негізгі міндеті қандай?</p>
+                <label><input type="radio" name="q10" value="a"> Тақырыпты таныстыру және негізгі ойды көрсету</label>
+                <label><input type="radio" name="q10" value="b"> Қорытынды баға қою</label>
+                <label><input type="radio" name="q10" value="c"> Тек сөздік жазу</label>
+            </div>
+
+            <div class="question" id="q11-box">
+                <p>11. Негізгі бөлімде (Body paragraph) не беріледі?</p>
+                <label><input type="radio" name="q11" value="a"> Негізгі ойды қолдайтын дәлелдер мен мысалдар</label>
+                <label><input type="radio" name="q11" value="b"> Тек сәлемдесу сөздері</label>
+                <label><input type="radio" name="q11" value="c"> Сабақ кестесі</label>
+            </div>
+
+            <div class="question" id="q12-box">
+                <p>12. Ағылшын эссесінде "I" есімдігі қалай жазылады?</p>
+                <label><input type="radio" name="q12" value="a"> Әрқашан бас әріппен (I)</label>
+                <label><input type="radio" name="q12" value="b"> Сөйлем ортасында кіші әріппен (i)</label>
+                <label><input type="radio" name="q12" value="c"> Тек қысқартылып</label>
+            </div>
+
+            <div class="question" id="q13-box">
+                <p>13. Қорытынды бөлімде (Conclusion) не істеу керек?</p>
+                <label><input type="radio" name="q13" value="a"> Негізгі ойды түйіндеп, қорытынды жасау</label>
+                <label><input type="radio" name="q13" value="b"> Мүлдем жаңа, бөтен тақырып бастау</label>
+                <label><input type="radio" name="q13" value="c"> Сөйлемдерді аяқтамай тастау</label>
+            </div>
+
+            <div class="question" id="q14-box">
+                <p>14. "Кітап оқу пайдалы" сөйлемінің дұрыс ағылшынша нұсқасы:</p>
+                <label><input type="radio" name="q14" value="a"> Reading books is useful.</label>
+                <label><input type="radio" name="q14" value="b"> Reading books are useful.</label>
+                <label><input type="radio" name="q14" value="c"> Reading books useful is.</label>
+            </div>
+
+            <div class="question" id="q15-box">
+                <p>15. Эссенің сапасын арттыратын негізгі қасиет қайсы?</p>
+                <label><input type="radio" name="q15" value="a"> Ойдың жүйелілігі, грамматикалық дұрыстығы және байланыстырушы сөздер</label>
+                <label><input type="radio" name="q15" value="b"> Тыныс белгілерін мүлдем қолданбау</label>
+                <label><input type="radio" name="q15" value="c"> Бір сөзді он рет қайталау</label>
+            </div>
+
+            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function checkEssay() {
+            const text = document.getElementById("essayInput").value.trim();
+            const feedback = document.getElementById("essayFeedback");
+            feedback.style.display = "block";
+
+            if (!text) {
+                feedback.innerHTML = "<strong>Алдымен мәтін жазып көріңіз.</strong>";
+                return;
+            }
+
+            const words = text.split(/\s+/).filter(Boolean);
+            const wordCount = words.length;
+            const lower = text.toLowerCase();
+
+            const linkers = ["first", "second", "also", "moreover", "however", "because", "therefore", "so", "in conclusion"];
+            const foundLinkers = linkers.filter(w => new RegExp(`\\b${w}\\b`, "i").test(lower));
+
+            let advice = "";
+            if (wordCount < 25) {
+                advice = "Мәтін әлі қысқау — тағы 2–3 толық сөйлем қосып, ойды толықтырып көріңіз.";
+            } else {
+                advice = "Жақсы көлем! Енді сөйлемдердің грамматикалық дұрыстығын (шақтар, бастауыш/баяндауыш үйлесімі) тексеріңіз.";
+            }
+
+            const linkerText = foundLinkers.length > 0
+                ? `Табылған байланыстырушы сөздер: <strong>${foundLinkers.join(", ")}</strong>.`
+                : "Байланыстырушы сөздер байқалмады (мысалы: <em>first, also, however, because, in conclusion</em> қолданып көріңіз).";
+
+            feedback.innerHTML = `
+                <div><strong>Сөз саны:</strong> ${wordCount}</div>
+                <div>${linkerText}</div>
+                <div style="margin-top:6px;">${advice}</div>
+            `;
+        }
+
+        function checkQuiz() {
+            const answers = {
+                q1: "a", q2: "a", q3: "a", q4: "a", q5: "a",
+                q6: "a", q7: "a", q8: "a", q9: "a", q10: "a",
+                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
+            };
+
+            const explanations = {
+                q1: "Эссенің негізгі құрылымы: Introduction, Body, Conclusion.",
+                q2: "However — қарсы ойды білдіретін байланыстырушы сөз ('алайда / бірақ').",
+                q3: "In conclusion — қорытынды бөлімді бастауға арналған тіркес.",
+                q4: "because — себепті көрсететін сөз ('себебі').",
+                q5: "Ағылшын тілінде бастауыш пен баяндауыштың орны тұрақты.",
+                q6: "First — ойды ретпен бастағанда ('біріншіден').",
+                q7: "therefore / so — салдар немесе қорытынды байланысын білдіреді ('сондықтан').",
+                q8: "Әр ойды ретті әрі таза бөліп жазу эссені түсінікті етеді.",
+                q9: "Also / Moreover — қосымша ой қосу үшін қолданылады.",
+                q10: "Кіріспе тақырыпты таныстырып, негізгі бағытты көрсетеді.",
+                q11: "Негізгі бөлімде дәлелдер мен мысалдар келтіріледі.",
+                q12: "Ағылшын тілінде 'I' есімдігі әрқашан бас әріппен жазылады.",
+                q13: "Қорытынды жазылған ойларды жинақтап, түйіндейді.",
+                q14: "Reading books — бір бүтін әрекет/ұғым, сондықтан 'is' қолданылады.",
+                q15: "Жүйелілік, дұрыс грамматика және байланыстырушы сөздер сапалы эссенің негізі."
+            };
+
+            let score = 0;
+            const total = Object.keys(answers).length;
+
+            for (let key in answers) {
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const box = document.getElementById(`${key}-box`);
+                const oldNote = box.querySelector(".note");
+                if (oldNote) oldNote.remove();
+
+                const note = document.createElement("div");
+                note.className = "note";
+                note.style.marginTop = "8px";
+                note.style.fontWeight = "bold";
+
+                if (selected && selected.value === answers[key]) {
+                    score++;
+                    note.classList.add("correct");
+                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
+                } else {
+                    note.classList.add("wrong");
+                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
+                }
+                box.appendChild(note);
+            }
+
+            const resultDiv = document.getElementById("result");
+            resultDiv.style.display = "block";
+            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
+        }
+    </script>
+</body>
+</html>
