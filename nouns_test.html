@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ағылшын және Қазақ тіліндегі Зат есімдер: Ереже және Тест</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #1f2937;
+            margin: 0;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 860px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        h1, h2 {
+            color: #1a56db;
+            margin-top: 0;
+        }
+        .nav-top {
+            margin-bottom: 18px;
+        }
+        .nav-top a {
+            color: #1a56db;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 16px;
+        }
+        .nav-top a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 24px 0;
+            font-size: 14.5px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eff6ff;
+            color: #1e3a8a;
+        }
+        .examples-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #1a56db;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 28px;
+        }
+        .examples-box p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .question p {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        button {
+            background-color: #1a56db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e429f;
+        }
+        #result {
+            margin-top: 24px;
+            padding: 18px;
+            border-radius: 10px;
+            background-color: #eff6ff;
+            font-size: 17px;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            color: #047857;
+        }
+        .wrong {
+            color: #b91c1c;
+        }
+        .explain {
+            font-weight: normal;
+            font-size: 14px;
+            color: #374151;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-top">
+            <a href="index.html">← Басты бет</a>
+            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
+        </div>
+
+        <h1>Ағылшын және Қазақ тіліндегі Зат есімдер</h1>
+        <p>Салыстырмалы ереже және білімді тексеруге арналған 15 сұрақтық жаттығу.</p>
+
+        <h2>Салыстырмалы кесте</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Ерекшелігі</th>
+                    <th>Қазақ тілі</th>
+                    <th>Ағылшын тілі</th>
+                    <th>Назар аударатын тұс</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Септік</strong></td>
+                    <td>7 септік жалғауы бар (<em>кітаптың, кітапқа, кітапта</em>)</td>
+                    <td>Септік жалғауы жоқ; тек ілік септігі <code>'s</code> / <code>s'</code> бар (<em>teacher's book</em>)</td>
+                    <td>Қазақтағы септік мағыналары ағылшында көбіне предлогпен (<em>in, from, with</em>) беріледі</td>
+                </tr>
+                <tr>
+                    <td><strong>Тәуелдік</strong></td>
+                    <td>Тәуелдік жалғауы бар (<em>менің кітаб<strong>ым</strong></em>)</td>
+                    <td>Тәуелдік есімдік зат есім алдында тұрады (<em><strong>my</strong> book</em>)</td>
+                    <td>Зат есімнің соңына жалғау қоспаймыз, алдына <em>my, your, his, her, our, their</em> қоямыз</td>
+                </tr>
+                <tr>
+                    <td><strong>Көптік түр</strong></td>
+                    <td><em>-лар/-лер, -дар/-дер, -тар/-тер</em> (<em>кітаптар</em>)</td>
+                    <td>Көбіне <code>-s</code> / <code>-es</code> (<em>books</em>), ерекше түбірлер бар (<em>child → children</em>)</td>
+                    <td>Көпше түрде тұрған зат есімнің алдына <em>a / an</em> артиклі қойылмайды</td>
+                </tr>
+                <tr>
+                    <td><strong>Артикль</strong></td>
+                    <td>Артикль жоқ</td>
+                    <td><em>a / an</em>, <em>the</em> және нөлдік артикль бар</td>
+                    <td>Аударма кезінде артикльді түсіріп алмауға дағдылану қажет</td>
+                </tr>
+                <tr>
+                    <td><strong>Саналатын / Саналмайтын</strong></td>
+                    <td>Контексте көптеген сөзге көптік жалғау келе береді</td>
+                    <td><em>Countable</em> (<em>apple</em>) және <em>Uncountable</em> (<em>water, advice, information</em>)</td>
+                    <td><em>Advice, information, homework</em> сөздеріне ағылшында көбіне <code>-s</code> жалғанбайды</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="examples-box">
+            <h2>Салыстыру мысалдары</h2>
+            <p><strong>1.</strong> <em>Оқушылар үстелге кітаптар қойды.</em> → <strong>Students put books on the table.</strong> (Көпше зат есім алдында <em>a/an</em> жоқ).</p>
+            <p><strong>2.</strong> <em>Мұғалімнің сөздігі менің сөмкемде.</em> → <strong>The teacher's dictionary is in my bag.</strong> (Ілік септік <code>'s</code> және тәуелдік <em>my</em>).</p>
+            <p><strong>3.</strong> <em>Маған жақсы кеңес керек.</em> → <strong>I need good advice.</strong> (<em>advice</em> — саналмайтын зат есім, <em>advices</em> дұрыс емес).</p>
+        </div>
+
+        <form id="quizForm">
+            <div class="question" id="q1-box">
+                <p>1. "Менің кітабым" тіркесінің ағылшынша дұрыс нұсқасы қайсы?</p>
+                <label><input type="radio" name="q1" value="a"> bookmy</label>
+                <label><input type="radio" name="q1" value="b"> my book</label>
+                <label><input type="radio" name="q1" value="c"> my booksa</label>
+            </div>
+
+            <div class="question" id="q2-box">
+                <p>2. Ағылшын тіліндегі "мұғалімнің үстелі" қалай дұрыс жазылады?</p>
+                <label><input type="radio" name="q2" value="a"> the teacher desk</label>
+                <label><input type="radio" name="q2" value="b"> the teacher's desk</label>
+                <label><input type="radio" name="q2" value="c"> desk teacher's</label>
+            </div>
+
+            <div class="question" id="q3-box">
+                <p>3. Қай сөз ағылшын тілінде әдетте саналмайтын (Uncountable) зат есімге жатады?</p>
+                <label><input type="radio" name="q3" value="a"> information</label>
+                <label><input type="radio" name="q3" value="b"> book</label>
+                <label><input type="radio" name="q3" value="c"> student</label>
+            </div>
+
+            <div class="question" id="q4-box">
+                <p>4. "child" зат есімінің дұрыс көпше түрі қайсы?</p>
+                <label><input type="radio" name="q4" value="a"> childs</label>
+                <label><input type="radio" name="q4" value="b"> children</label>
+                <label><input type="radio" name="q4" value="c"> childes</label>
+            </div>
+
+            <div class="question" id="q5-box">
+                <p>5. Қазақ тіліндегі жатыс септігінің (-да/-де) мағынасы ағылшында көбіне қай сөзбен беріледі?</p>
+                <label><input type="radio" name="q5" value="a"> in / at</label>
+                <label><input type="radio" name="q5" value="b"> but</label>
+                <label><input type="radio" name="q5" value="c"> very</label>
+            </div>
+
+            <div class="question" id="q6-box">
+                <p>6. "Олар жаңа сөздер үйренді" сөйлемінің дұрыс аудармасын табыңыз:</p>
+                <label><input type="radio" name="q6" value="a"> They learned new words.</label>
+                <label><input type="radio" name="q6" value="b"> They learned a new words.</label>
+                <label><input type="radio" name="q6" value="c"> They new words learned.</label>
+            </div>
+
+            <div class="question" id="q7-box">
+                <p>7. Ағылшын тілінде "advice" (кеңес) сөзін көпше түрде қалай қолданған дұрыс?</p>
+                <label><input type="radio" name="q7" value="a"> some advices</label>
+                <label><input type="radio" name="q7" value="b"> some advice</label>
+                <label><input type="radio" name="q7" value="c"> two advices</label>
+            </div>
+
+            <div class="question" id="q8-box">
+                <p>8. "man" зат есімінің көпше түрі қайсы?</p>
+                <label><input type="radio" name="q8" value="a"> mans</label>
+                <label><input type="radio" name="q8" value="b"> men</label>
+                <label><input type="radio" name="q8" value="c"> mens</label>
+            </div>
+
+            <div class="question" id="q9-box">
+                <p>9. Қазақ тілі мен ағылшын тіліндегі қандай ортақ ерекшелік бар?</p>
+                <label><input type="radio" name="q9" value="a"> Анықтауыш зат есімнің алдында тұрады</label>
+                <label><input type="radio" name="q9" value="b"> Екеуінде де 7 септік жалғауы бар</label>
+                <label><input type="radio" name="q9" value="c"> Екеуінде де артикль жүйесі бар</label>
+            </div>
+
+            <div class="question" id="q10-box">
+                <p>10. "Оқушылардың сөмкелері" тіркесінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q10" value="a"> the students' bags</label>
+                <label><input type="radio" name="q10" value="b"> the student bags's</label>
+                <label><input type="radio" name="q10" value="c"> bags the students</label>
+            </div>
+
+            <div class="question" id="q11-box">
+                <p>11. "water" (су) қандай зат есім?</p>
+                <label><input type="radio" name="q11" value="a"> Uncountable noun</label>
+                <label><input type="radio" name="q11" value="b"> Plural-only noun</label>
+                <label><input type="radio" name="q11" value="c"> Adjective</label>
+            </div>
+
+            <div class="question" id="q12-box">
+                <p>12. "Бұл — өте пайдалы ақпарат" мағынасындағы дұрыс сөйлем:</p>
+                <label><input type="radio" name="q12" value="a"> This is very useful information.</label>
+                <label><input type="radio" name="q12" value="b"> This is very useful informations.</label>
+                <label><input type="radio" name="q12" value="c"> This are very useful information.</label>
+            </div>
+
+            <div class="question" id="q13-box">
+                <p>13. Тәуелдік есімдік дұрыс қолданылған нұсқаны табыңыз:</p>
+                <label><input type="radio" name="q13" value="a"> Her notebook is on the desk.</label>
+                <label><input type="radio" name="q13" value="b"> Notebook her is on the desk.</label>
+                <label><input type="radio" name="q13" value="c"> She notebook is on the desk.</label>
+            </div>
+
+            <div class="question" id="q14-box">
+                <p>14. Қазақ тілінде "кітаптар" деп көпше жалғау қойсақ, ағылшында қалай болады?</p>
+                <label><input type="radio" name="q14" value="a"> books</label>
+                <label><input type="radio" name="q14" value="b"> bookes</label>
+                <label><input type="radio" name="q14" value="c"> a books</label>
+            </div>
+
+            <div class="question" id="q15-box">
+                <p>15. "Үй тапсырмасы" (homework) сөзіне қатысты дұрыс тұжырымды таңдаңыз:</p>
+                <label><input type="radio" name="q15" value="a"> Көбіне саналмайтын зат есім ретінде қолданылады</label>
+                <label><input type="radio" name="q15" value="b"> Әрқашан "homeworks" деп жазылады</label>
+                <label><input type="radio" name="q15" value="c"> Қазақ тіліндегі септік жалғауын қабылдайды</label>
+            </div>
+
+            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function checkQuiz() {
+            const answers = {
+                q1: "b", q2: "b", q3: "a", q4: "b", q5: "a",
+                q6: "a", q7: "b", q8: "b", q9: "a", q10: "a",
+                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
+            };
+
+            const explanations = {
+                q1: "Тәуелдік есімдік (my) зат есімнің алдында тұрады.",
+                q2: "Ілік септігінің белгісі 's қолданылады: the teacher's desk.",
+                q3: "Information — саналмайтын зат есім.",
+                q4: "Child сөзінің көпше түрі — children.",
+                q5: "Көбіне in / at предлогтары сәйкес келеді.",
+                q6: "Көпше зат есімнің (words) алдына 'a' артиклі қойылмайды.",
+                q7: "Advice саналмайтындықтан, -s жалғанбайды.",
+                q8: "Man сөзінің көпше түрі — men.",
+                q9: "Екі тілде де анықтауыш зат есімнің алдында тұрады.",
+                q10: "Көпше зат есімнен кейін апостроф қойылады: students' bags.",
+                q11: "Water — саналмайтын (Uncountable) зат есім.",
+                q12: "Information саналмайтындықтан, жекеше етістік (is) қолданылады.",
+                q13: "Оның (әйел/қыз) дәптері — Her notebook.",
+                q14: "Көпше түрдегі 'кітаптар' — books.",
+                q15: "Homework көбіне саналмайтын зат есім ретінде қолданылады."
+            };
+
+            let score = 0;
+            const total = Object.keys(answers).length;
+
+            for (let key in answers) {
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const box = document.getElementById(`${key}-box`);
+                const oldNote = box.querySelector(".note");
+                if (oldNote) oldNote.remove();
+
+                const note = document.createElement("div");
+                note.className = "note";
+                note.style.marginTop = "8px";
+                note.style.fontWeight = "bold";
+
+                if (selected && selected.value === answers[key]) {
+                    score++;
+                    note.classList.add("correct");
+                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
+                } else {
+                    note.classList.add("wrong");
+                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
+                }
+                box.appendChild(note);
+            }
+
+            const resultDiv = document.getElementById("result");
+            resultDiv.style.display = "block";
+            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
+        }
+    </script>
+</body>
+</html>

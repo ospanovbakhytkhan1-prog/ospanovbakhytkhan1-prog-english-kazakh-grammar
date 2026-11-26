@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ағылшын және Қазақ тіліндегі Модаль етістіктер: Ереже және Тест</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #1f2937;
+            margin: 0;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 960px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        h1, h2 {
+            color: #1a56db;
+            margin-top: 0;
+        }
+        .nav-top {
+            margin-bottom: 18px;
+        }
+        .nav-top a {
+            color: #1a56db;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 11px;
+        }
+        .nav-top a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 24px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eff6ff;
+            color: #1e3a8a;
+        }
+        .examples-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #1a56db;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 28px;
+        }
+        .examples-box p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .question p {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        button {
+            background-color: #1a56db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e429f;
+        }
+        #result {
+            margin-top: 24px;
+            padding: 18px;
+            border-radius: 10px;
+            background-color: #eff6ff;
+            font-size: 17px;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            color: #047857;
+        }
+        .wrong {
+            color: #b91c1c;
+        }
+        .explain {
+            font-weight: normal;
+            font-size: 14px;
+            color: #374151;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-top">
+            <a href="index.html">← Басты бет</a>
+            <a href="nouns_test.html">Зат есімдер тесті →</a>
+            <a href="verbs_test.html">Етістіктер тесті →</a>
+            <a href="predicates_test.html">Баяндауыш тесті →</a>
+            <a href="modifiers_test.html">Анықтауыш тесті →</a>
+            <a href="vowels_syllables_test.html">4 буын тесті →</a>
+            <a href="adjectives_test.html">Сын есім тесті →</a>
+            <a href="prepositions_test.html">Предлогтар тесті →</a>
+            <a href="pronouns_test.html">Есімдіктер тесті →</a>
+            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
+        </div>
+
+        <h1>Ағылшын және Қазақ тіліндегі Модаль етістіктер</h1>
+        <p>Салыстырмалы ереже және білімді тексеруге арналған 15 сұрақтық жаттығу.</p>
+
+        <h2>Салыстырмалы кесте</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Модаль етістік</th>
+                    <th>Мағынасы</th>
+                    <th>Қазақ тілімен салыстыру</th>
+                    <th>Мысалдар</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong><code>can / could</code></strong></td>
+                    <td>Қабілет, мүмкіндік, рұқсат</td>
+                    <td><em>Істей алу, қолынан келу</em></td>
+                    <td><em>I can speak English. She could swim early.</em></td>
+                </tr>
+                <tr>
+                    <td><strong><code>must</code></strong></td>
+                    <td>Күшті міндет, қажеттілік</td>
+                    <td><em>Керек, міндетті, қажет</em></td>
+                    <td><em>You must follow the rules.</em></td>
+                </tr>
+                <tr>
+                    <td><strong><code>should</code></strong></td>
+                    <td>Кеңес, ұсыныс</td>
+                    <td><em>Керек, жөн, дұрыс болар еді</em></td>
+                    <td><em>You should read more.</em></td>
+                </tr>
+                <tr>
+                    <td><strong><code>may</code></strong></td>
+                    <td>Рұқсат сұрау немесе ықтималдық</td>
+                    <td><em>Бола ма? / Мүмкін</em></td>
+                    <td><em>May I come in? It may rain today.</em></td>
+                </tr>
+                <tr>
+                    <td><strong>Сұрақ / Болымсыз</strong></td>
+                    <td>Модаль етістік алға шығады; <code>not</code> қосылады</td>
+                    <td>Сұраулық шылау немесе <em>болмайды / қажет емес</em></td>
+                    <td><em>Can you help? You mustn't be late.</em></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="examples-box">
+            <h2>Салыстыру мысалдары</h2>
+            <p><strong>1.</strong> <em>Ол ағылшын тілін жақсы біледі / сөйлей алады.</em> → <strong>She can speak English well.</strong></p>
+            <p><strong>2.</strong> <em>Оқушылар сабақта зейінді болуы керек.</em> → <strong>Students must be attentive in class.</strong></p>
+            <p><strong>3.</strong> <em>Кіруге бола ма?</em> → <strong>May I come in?</strong></p>
+        </div>
+
+        <form id="quizForm">
+            <div class="question" id="q1-box">
+                <p>1. "Мен ағылшынша сөйлей аламын" сөйлемінің дұрыс нұсқасы қайсы?</p>
+                <label><input type="radio" name="q1" value="a"> I can speak English.</label>
+                <label><input type="radio" name="q1" value="b"> I can to speak English.</label>
+                <label><input type="radio" name="q1" value="c"> I cans speak English.</label>
+            </div>
+
+            <div class="question" id="q2-box">
+                <p>2. Кеңес немесе ұсыныс беру үшін ("керек / жөн") қай модаль етістік жиі қолданылады?</p>
+                <label><input type="radio" name="q2" value="a"> should</label>
+                <label><input type="radio" name="q2" value="b"> can</label>
+                <label><input type="radio" name="q2" value="c"> may</label>
+            </div>
+
+            <div class="question" id="q3-box">
+                <p>3. "Кіруге бола ма?" (сыпайы рұқсат сұрау) сұрауының дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q3" value="a"> May I come in?</label>
+                <label><input type="radio" name="q3" value="b"> Must I come in?</label>
+                <label><input type="radio" name="q3" value="c"> Should I come in?</label>
+            </div>
+
+            <div class="question" id="q4-box">
+                <p>4. Күшті міндет немесе қатаң ережені білдіретін модаль етістік қайсы?</p>
+                <label><input type="radio" name="q4" value="a"> must</label>
+                <label><input type="radio" name="q4" value="b"> may</label>
+                <label><input type="radio" name="q4" value="c"> could</label>
+            </div>
+
+            <div class="question" id="q5-box">
+                <p>5. Модаль етістіктерден кейін негізгі етістік қандай түрде қойылады?</p>
+                <label><input type="radio" name="q5" value="a"> 'to'-сыз бастапқы формасында (мысалы: can go, must read)</label>
+                <label><input type="radio" name="q5" value="b"> 3-жақта міндетті түрде -s жалғауымен</label>
+                <label><input type="radio" name="q5" value="c"> Әрқашан -ed жалғауымен</label>
+            </div>
+
+            <div class="question" id="q6-box">
+                <p>6. "Сен кешікпеуің керек" (тыйым/міндет) сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q6" value="a"> You must not (mustn't) be late.</label>
+                <label><input type="radio" name="q6" value="b"> You don't must be late.</label>
+                <label><input type="radio" name="q6" value="c"> You mustn't to be late.</label>
+            </div>
+
+            <div class="question" id="q7-box">
+                <p>7. "Сен көбірек демалуың керек" (кеңес) сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q7" value="a"> You should rest more.</label>
+                <label><input type="radio" name="q7" value="b"> You should to rest more.</label>
+                <label><input type="radio" name="q7" value="c"> You shoulds rest more.</label>
+            </div>
+
+            <div class="question" id="q8-box">
+                <p>8. "Ертең жаңбыр жаууы мүмкін" (ықтималдық) мағынасында қай етістік қолданылады?</p>
+                <label><input type="radio" name="q8" value="a"> may</label>
+                <label><input type="radio" name="q8" value="b"> must</label>
+                <label><input type="radio" name="q8" value="c"> should</label>
+            </div>
+
+            <div class="question" id="q9-box">
+                <p>9. Модаль етістіктермен сұраулы сөйлем жасағанда не істейміз?</p>
+                <label><input type="radio" name="q9" value="a"> Модаль етістікті бастауыштың алдына қоямыз (Can you swim?)</label>
+                <label><input type="radio" name="q9" value="b"> Алдына міндетті түрде 'does' қоямыз</label>
+                <label><input type="radio" name="q9" value="c"> Сөйлемді өзгеріссіз қалдырамыз</label>
+            </div>
+
+            <div class="question" id="q10-box">
+                <p>10. "Ол тез жүгіре алады" сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q10" value="a"> He can run fast.</label>
+                <label><input type="radio" name="q10" value="b"> He cans run fast.</label>
+                <label><input type="radio" name="q10" value="c"> He can to run fast.</label>
+            </div>
+
+            <div class="question" id="q11-box">
+                <p>11. "could" етістігі "can"-мен салыстырғанда қандай реңк береді?</p>
+                <label><input type="radio" name="q11" value="a"> Сыпайырақ немесе өткен шақтағы мүмкіндікті білдіреді</label>
+                <label><input type="radio" name="q11" value="b"> Тек келер шақтағы қатаң бұйрықты білдіреді</label>
+                <label><input type="radio" name="q11" value="c"> Зат есімнің көпше түрін жасайды</label>
+            </div>
+
+            <div class="question" id="q12-box">
+                <p>12. "Біз үй тапсырмасын уақытында орындауымыз керек" сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q12" value="a"> We must do our homework on time.</label>
+                <label><input type="radio" name="q12" value="b"> We musts do our homework on time.</label>
+                <label><input type="radio" name="q12" value="c"> We must doing our homework on time.</label>
+            </div>
+
+            <div class="question" id="q13-box">
+                <p>13. "Олар көмектесе алмайды" болымсыз сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q13" value="a"> They cannot (can't) help.</label>
+                <label><input type="radio" name="q13" value="b"> They don't can help.</label>
+                <label><input type="radio" name="q13" value="c"> They not can help.</label>
+            </div>
+
+            <div class="question" id="q14-box">
+                <p>14. Қазақ тіліндегі "керек / жөн" сөздері ағылшындағы қай модаль етістікке жақын?</p>
+                <label><input type="radio" name="q14" value="a"> should / must</label>
+                <label><input type="radio" name="q14" value="b"> may</label>
+                <label><input type="radio" name="q14" value="c"> could</label>
+            </div>
+
+            <div class="question" id="q15-box">
+                <p>15. "Сен маған көмектесе аласың ба?" сұраулы сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q15" value="a"> Can you help me?</label>
+                <label><input type="radio" name="q15" value="b"> Do you can help me?</label>
+                <label><input type="radio" name="q15" value="c"> You can help me?</label>
+            </div>
+
+            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function checkQuiz() {
+            const answers = {
+                q1: "a", q2: "a", q3: "a", q4: "a", q5: "a",
+                q6: "a", q7: "a", q8: "a", q9: "a", q10: "a",
+                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
+            };
+
+            const explanations = {
+                q1: "can етістігінен кейін 'to'-сыз негізгі етістік тұрады: I can speak English.",
+                q2: "Кеңес пен ұсыныс үшін 'should' қолданылады.",
+                q3: "Сыпайы рұқсат сұрауда 'May I...?' қолданылады.",
+                q4: "Күшті міндет пен қажеттілік үшін 'must' қолданылады.",
+                q5: "Модаль етістіктерден кейін етістік бастапқы формасында тұрады.",
+                q6: "Болымсыз түрі: must not / mustn't + етістік.",
+                q7: "Кеңес беру үшін 'should rest' қолданылады.",
+                q8: "Ықтималдықты білдіру үшін 'may' қолданылады.",
+                q9: "Сұрауда модаль етістік бастауыштың алдына шығады: Can you swim?",
+                q10: "Модаль етістікке 3-жақта -s жалғанбайды: He can run fast.",
+                q11: "could — сыпайылық немесе өткен шақтағы мүмкіндік формасы.",
+                q12: "Дұрыс құрылым: We must do...",
+                q13: "Болымсыз түрі: cannot / can't.",
+                q14: "should және must міндет пен кеңес/қажеттілік мағыналарына сәйкес келеді.",
+                q15: "Сұраулы сөйлем: Can you help me?"
+            };
+
+            let score = 0;
+            const total = Object.keys(answers).length;
+
+            for (let key in answers) {
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const box = document.getElementById(`${key}-box`);
+                const oldNote = box.querySelector(".note");
+                if (oldNote) oldNote.remove();
+
+                const note = document.createElement("div");
+                note.className = "note";
+                note.style.marginTop = "8px";
+                note.style.fontWeight = "bold";
+
+                if (selected && selected.value === answers[key]) {
+                    score++;
+                    note.classList.add("correct");
+                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
+                } else {
+                    note.classList.add("wrong");
+                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
+                }
+                box.appendChild(note);
+            }
+
+            const resultDiv = document.getElementById("result");
+            resultDiv.style.display = "block";
+            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
+        }
+    </script>
+</body>
+</html>

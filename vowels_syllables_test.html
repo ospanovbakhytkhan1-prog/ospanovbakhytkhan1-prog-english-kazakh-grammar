@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Дауысты дыбыстардың 4 буында оқылуы және Қосарланған дауыстылар</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #1f2937;
+            margin: 0;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 920px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        h1, h2 {
+            color: #1a56db;
+            margin-top: 0;
+        }
+        .nav-top {
+            margin-bottom: 18px;
+        }
+        .nav-top a {
+            color: #1a56db;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 14px;
+        }
+        .nav-top a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 24px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eff6ff;
+            color: #1e3a8a;
+        }
+        .examples-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #1a56db;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 28px;
+        }
+        .examples-box p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .question p {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        button {
+            background-color: #1a56db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e429f;
+        }
+        #result {
+            margin-top: 24px;
+            padding: 18px;
+            border-radius: 10px;
+            background-color: #eff6ff;
+            font-size: 17px;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            color: #047857;
+        }
+        .wrong {
+            color: #b91c1c;
+        }
+        .explain {
+            font-weight: normal;
+            font-size: 14px;
+            color: #374151;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-top">
+            <a href="index.html">← Басты бет</a>
+            <a href="nouns_test.html">Зат есімдер тесті →</a>
+            <a href="verbs_test.html">Етістіктер тесті →</a>
+            <a href="predicates_test.html">Баяндауыш тесті →</a>
+            <a href="modifiers_test.html">Анықтауыш тесті →</a>
+            <a href="adjectives_test.html">Сын есім тесті →</a>
+            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
+        </div>
+
+        <h1>Дауысты дыбыстардың 4 буында оқылуы және Қосарланған дауыстылар</h1>
+        <p>4 буын түрі мен қосарланған дауысты дыбыстардың (vowel digraphs) оқылу ережесі және 15 сұрақтық тест.</p>
+
+        <h2>Салыстырмалы кесте</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Түрі / Тіркесі</th>
+                    <th>Ағылшын тілі</th>
+                    <th>Қазақ тілімен салыстыру</th>
+                    <th>Мысалдар</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>1-буын (Ашық)</strong></td>
+                    <td>Дауыстымен аяқталады (көбіне <code>-e</code>); әріптің атынша (ұзақ) оқылады</td>
+                    <td>Ашық буынға (<em>ба-ла</em>) жақын, бірақ дыбыс сапасы өзгереді</td>
+                    <td><em>name, he, time, go, student</em></td>
+                </tr>
+                <tr>
+                    <td><strong>2-буын (Жабық)</strong></td>
+                    <td>Дауыссызға аяқталады; дауысты қысқа оқылады</td>
+                    <td>Тұйық/бітеу буынға (<em>қол, тас</em>) жақын, айтылуы бөлек</td>
+                    <td><em>man, pen, sit, dog, cup</em></td>
+                </tr>
+                <tr>
+                    <td><strong>3-буын (<code>V + r</code>)</strong></td>
+                    <td>Дауыстыдан кейін <code>r</code> тұрады; созылыңқы дыбыс шығады</td>
+                    <td>Қазақта <em>р</em> дірілді, ағылшында <code>r</code> дауыстыға әсер етеді</td>
+                    <td><em>car, her, bird, turn, for</em></td>
+                </tr>
+                <tr>
+                    <td><strong>4-буын (<code>V + r + e</code>)</strong></td>
+                    <td><code>r</code> дыбысынан кейін тағы дауысты (<code>e</code>) келеді</td>
+                    <td>Қазақта мұндай тіркес жоқ, <code>-re</code> оқылуын есте сақтау керек</td>
+                    <td><em>care, here, fire, more, pure</em></td>
+                </tr>
+                <tr>
+                    <td><strong>Қосарланған <code>ee / ea</code></strong></td>
+                    <td>Көбіне ұзақ <code>[iː]</code> (кейбір <code>ea</code> сөзінде қысқа <code>[e]</code>)</td>
+                    <td>Созылыңқы <em>і</em> дыбысына жақын</td>
+                    <td><em>see, tree, read, tea</em> (<em>bread</em> — [e])</td>
+                </tr>
+                <tr>
+                    <td><strong>Қосарланған <code>oo</code></strong></td>
+                    <td>Ұзақ <code>[uː]</code> немесе қысқа <code>[ʊ]</code></td>
+                    <td>Қазақтағы <em>ұ/ү/у</em> дыбыстарымен салыстырылады</td>
+                    <td><em>moon, school</em> ([uː]); <em>book, look</em> ([ʊ])</td>
+                </tr>
+                <tr>
+                    <td><strong>Қосарланған <code>ai / ay</code></strong></td>
+                    <td>Көбіне <code>[eɪ]</code> (ортада <code>ai</code>, соңында <code>ay</code>)</td>
+                    <td>Ашық буындағы <em>a</em> дыбысымен бірдей естіледі</td>
+                    <td><em>rain, train, day, play</em></td>
+                </tr>
+                <tr>
+                    <td><strong>Қосарланған <code>oa / ow / au / aw</code></strong></td>
+                    <td><code>oa, ow</code> — көбіне <code>[əʊ]</code> (<code>ow</code> кейде <code>[aʊ]</code>); <code>au, aw</code> — <code>[ɔː]</code></td>
+                    <td>Жуан <em>о</em> және дифтонгтық дыбыстармен салыстырылады</td>
+                    <td><em>boat, snow, cow, saw, August</em></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="examples-box">
+            <h2>Салыстыру мысалдары</h2>
+            <p><strong>1.</strong> <em>c<strong>a</strong>t</em> (2-буын: [æ]) → <em>c<strong>a</strong>ke</em> (1-буын: [eɪ]) → <em>c<strong>ar</strong>t</em> (3-буын: [ɑː]) → <em>c<strong>are</strong></em> (4-буын: [eə]).</p>
+            <p><strong>2.</strong> <em>We s<strong>ee</strong> a bright m<strong>oo</strong>n and read a b<strong>oo</strong>k.</em> (<em>see</em> — [iː], <em>moon</em> — ұзақ [uː], <em>book</em> — қысқа [ʊ]).</p>
+            <p><strong>3.</strong> <em>They pl<strong>ay</strong> on a r<strong>ai</strong>ny day and dr<strong>aw</strong> a b<strong>oa</strong>t.</em> (<em>play, rainy, day</em> — [eɪ]; <em>draw</em> — [ɔː]; <em>boat</em> — [əʊ]).</p>
+        </div>
+
+        <form id="quizForm">
+            <div class="question" id="q1-box">
+                <p>1. "name" сөзіндегі "a" әрпі қай буын түріне жатады және қалай оқылады?</p>
+                <label><input type="radio" name="q1" value="a"> 1-буын (ашық буын, [eɪ] деп оқылады)</label>
+                <label><input type="radio" name="q1" value="b"> 2-буын (жабық буын, қысқа [æ])</label>
+                <label><input type="radio" name="q1" value="c"> 4-буын (vowel + r + e)</label>
+            </div>
+
+            <div class="question" id="q2-box">
+                <p>2. "pen" сөзіндегі "e" әрпі қандай буында тұр?</p>
+                <label><input type="radio" name="q2" value="a"> 2-буын (жабық буын, дауыссызға аяқталады)</label>
+                <label><input type="radio" name="q2" value="b"> 1-буын (ашық буын)</label>
+                <label><input type="radio" name="q2" value="c"> 3-буын (vowel + r)</label>
+            </div>
+
+            <div class="question" id="q3-box">
+                <p>3. Қай сөз 3-буын (дауысты + r) ережесіне мысал бола алады?</p>
+                <label><input type="radio" name="q3" value="a"> car</label>
+                <label><input type="radio" name="q3" value="b"> cat</label>
+                <label><input type="radio" name="q3" value="c"> care</label>
+            </div>
+
+            <div class="question" id="q4-box">
+                <p>4. Қай сөз 4-буын (дауысты + r + e) ережесіне жатады?</p>
+                <label><input type="radio" name="q4" value="a"> more</label>
+                <label><input type="radio" name="q4" value="b"> for</label>
+                <label><input type="radio" name="q4" value="c"> hot</label>
+            </div>
+
+            <div class="question" id="q5-box">
+                <p>5. "see" және "tree" сөздеріндегі қосарланған "ee" қалай оқылады?</p>
+                <label><input type="radio" name="q5" value="a"> Ұзақ [iː] дыбысымен</label>
+                <label><input type="radio" name="q5" value="b"> Қысқа [e] дыбысымен</label>
+                <label><input type="radio" name="q5" value="c"> [ɔː] дыбысымен</label>
+            </div>
+
+            <div class="question" id="q6-box">
+                <p>6. Қай сөзде қосарланған "oo" ұзақ [uː] дыбысын береді?</p>
+                <label><input type="radio" name="q6" value="a"> moon</label>
+                <label><input type="radio" name="q6" value="b"> book</label>
+                <label><input type="radio" name="q6" value="c"> look</label>
+            </div>
+
+            <div class="question" id="q7-box">
+                <p>7. Қай сөзде қосарланған "oo" қысқа [ʊ] дыбысын береді?</p>
+                <label><input type="radio" name="q7" value="a"> book</label>
+                <label><input type="radio" name="q7" value="b"> school</label>
+                <label><input type="radio" name="q7" value="c"> moon</label>
+            </div>
+
+            <div class="question" id="q8-box">
+                <p>8. "rain" және "day" сөздеріндегі "ai" мен "ay" қалай оқылады?</p>
+                <label><input type="radio" name="q8" value="a"> [eɪ]</label>
+                <label><input type="radio" name="q8" value="b"> [ɑː]</label>
+                <label><input type="radio" name="q8" value="c"> [ʊ]</label>
+            </div>
+
+            <div class="question" id="q9-box">
+                <p>9. "bird" және "turn" сөздері қай буын түріне жатады?</p>
+                <label><input type="radio" name="q9" value="a"> 3-буын (дауысты + r)</label>
+                <label><input type="radio" name="q9" value="b"> 2-буын (жабық буын)</label>
+                <label><input type="radio" name="q9" value="c"> 1-буын (ашық буын)</label>
+            </div>
+
+            <div class="question" id="q10-box">
+                <p>10. "fire" сөзі қай буын түріне жатады?</p>
+                <label><input type="radio" name="q10" value="a"> 4-буын (дауысты + r + e)</label>
+                <label><input type="radio" name="q10" value="b"> 2-буын (жабық буын)</label>
+                <label><input type="radio" name="q10" value="c"> 1-буын (ашық буын)</label>
+            </div>
+
+            <div class="question" id="q11-box">
+                <p>11. "boat" және "snow" сөздеріндегі "oa" мен "ow" көбіне қандай дыбыс береді?</p>
+                <label><input type="radio" name="q11" value="a"> [əʊ]</label>
+                <label><input type="radio" name="q11" value="b"> [iː]</label>
+                <label><input type="radio" name="q11" value="c"> [æ]</label>
+            </div>
+
+            <div class="question" id="q12-box">
+                <p>12. "saw" және "August" сөздеріндегі "aw" мен "au" қалай оқылады?</p>
+                <label><input type="radio" name="q12" value="a"> [ɔː]</label>
+                <label><input type="radio" name="q12" value="b"> [eɪ]</label>
+                <label><input type="radio" name="q12" value="c"> [ɪ]</label>
+            </div>
+
+            <div class="question" id="q13-box">
+                <p>13. "time" сөзіндегі соңғы "e" әрпінің қызметі қандай?</p>
+                <label><input type="radio" name="q13" value="a"> Оқылмайды, бірақ алдыңғы 'i' әрпін ашық буындағыдай оқуға көмектеседі</label>
+                <label><input type="radio" name="q13" value="b"> [e] деп анық естілетін жеке буын жасайды</label>
+                <label><input type="radio" name="q13" value="c"> Сөзді көпше түрге айналдырады</label>
+            </div>
+
+            <div class="question" id="q14-box">
+                <p>14. "cup" сөзіндегі "u" әрпі қай буын түріне жатады?</p>
+                <label><input type="radio" name="q14" value="a"> 2-буын (жабық буын, [ʌ])</label>
+                <label><input type="radio" name="q14" value="b"> 1-буын (ашық буын, [juː])</label>
+                <label><input type="radio" name="q14" value="c"> 4-буын ([jʊə])</label>
+            </div>
+
+            <div class="question" id="q15-box">
+                <p>15. Қосарланған "ea" тіркесі қысқа [e] дыбысын беретін мысалды табыңыз:</p>
+                <label><input type="radio" name="q15" value="a"> bread</label>
+                <label><input type="radio" name="q15" value="b"> tea</label>
+                <label><input type="radio" name="q15" value="c"> read (оқу — осы шақ)</label>
+            </div>
+
+            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function checkQuiz() {
+            const answers = {
+                q1: "a", q2: "a", q3: "a", q4: "a", q5: "a",
+                q6: "a", q7: "a", q8: "a", q9: "a", q10: "a",
+                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
+            };
+
+            const explanations = {
+                q1: "name — ашық буын (1-буын), 'a' әрпі [eɪ] дыбысын береді.",
+                q2: "pen — 'n' дауыссызына бітетін жабық буын (2-буын).",
+                q3: "car — 'a + r' тіркесі, 3-буынға жатады.",
+                q4: "more — 'o + r + e' тіркесі, 4-буынға жатады.",
+                q5: "ee қосарланған дауыстысы көбіне ұзақ [iː] болып оқылады.",
+                q6: "moon — ұзақ [uː] дыбысы.",
+                q7: "book — қысқа [ʊ] дыбысы.",
+                q8: "ai және ay тіркестері көбіне [eɪ] дыбысын береді.",
+                q9: "bird, turn — дауысты + r құрылымы (3-буын).",
+                q10: "fire — 'i + r + e' тіркесі, 4-буынға жатады.",
+                q11: "boat, snow сөздерінде [əʊ] дыбысы естіледі.",
+                q12: "saw, August сөздерінде [ɔː] дыбысы естіледі.",
+                q13: "Соңғы 'e' оқылмайды, бірақ 'i' дыбысының ашық буындағыдай оқылуын қамтамасыз етеді.",
+                q14: "cup — жабық буын (2-буын), қысқа [ʌ] дыбысы.",
+                q15: "bread сөзінде 'ea' қысқа [e] дыбысын береді."
+            };
+
+            let score = 0;
+            const total = Object.keys(answers).length;
+
+            for (let key in answers) {
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const box = document.getElementById(`${key}-box`);
+                const oldNote = box.querySelector(".note");
+                if (oldNote) oldNote.remove();
+
+                const note = document.createElement("div");
+                note.className = "note";
+                note.style.marginTop = "8px";
+                note.style.fontWeight = "bold";
+
+                if (selected && selected.value === answers[key]) {
+                    score++;
+                    note.classList.add("correct");
+                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
+                } else {
+                    note.classList.add("wrong");
+                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
+                }
+                box.appendChild(note);
+            }
+
+            const resultDiv = document.getElementById("result");
+            resultDiv.style.display = "block";
+            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
+        }
+    </script>
+</body>
+</html>

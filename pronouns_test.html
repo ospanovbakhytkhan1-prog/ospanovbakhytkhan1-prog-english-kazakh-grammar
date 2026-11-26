@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ағылшын және Қазақ тіліндегі Есімдіктер: Ереже және Тест</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #1f2937;
+            margin: 0;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 940px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        h1, h2 {
+            color: #1a56db;
+            margin-top: 0;
+        }
+        .nav-top {
+            margin-bottom: 18px;
+        }
+        .nav-top a {
+            color: #1a56db;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+        .nav-top a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0 24px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eff6ff;
+            color: #1e3a8a;
+        }
+        .examples-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #1a56db;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 28px;
+        }
+        .examples-box p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .question p {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        button {
+            background-color: #1a56db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e429f;
+        }
+        #result {
+            margin-top: 24px;
+            padding: 18px;
+            border-radius: 10px;
+            background-color: #eff6ff;
+            font-size: 17px;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            color: #047857;
+        }
+        .wrong {
+            color: #b91c1c;
+        }
+        .explain {
+            font-weight: normal;
+            font-size: 14px;
+            color: #374151;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-top">
+            <a href="index.html">← Басты бет</a>
+            <a href="nouns_test.html">Зат есімдер тесті →</a>
+            <a href="verbs_test.html">Етістіктер тесті →</a>
+            <a href="predicates_test.html">Баяндауыш тесті →</a>
+            <a href="modifiers_test.html">Анықтауыш тесті →</a>
+            <a href="vowels_syllables_test.html">4 буын тесті →</a>
+            <a href="adjectives_test.html">Сын есім тесті →</a>
+            <a href="prepositions_test.html">Предлогтар тесті →</a>
+            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
+        </div>
+
+        <h1>Ағылшын және Қазақ тіліндегі Есімдіктер</h1>
+        <p>Салыстырмалы ереже және білімді тексеруге арналған 15 сұрақтық жаттығу.</p>
+
+        <h2>Салыстырмалы кесте</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Түрі</th>
+                    <th>Ағылшын тілі</th>
+                    <th>Қазақ тілі</th>
+                    <th>Назар аударатын тұс</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Жіктеу (Бастауыш)</strong></td>
+                    <td><code>I, you, he, she, it, we, they</code></td>
+                    <td><em>Мен, сен/сіз, ол, біз, олар</em></td>
+                    <td>3-жақ жекешеде <em>he / she / it</em> ажыратылады</td>
+                </tr>
+                <tr>
+                    <td><strong>Толықтауыш</strong></td>
+                    <td><code>me, you, him, her, it, us, them</code></td>
+                    <td><em>Маған/мені, оған/оны, бізге/бізді</em></td>
+                    <td>Етістік пен предлогтан кейін келеді</td>
+                </tr>
+                <tr>
+                    <td><strong>Тәуелдік</strong></td>
+                    <td><code>my, your, his, her, its, our, their</code> / <code>mine, yours...</code></td>
+                    <td>Тәуелдік жалғаулары / <em>менің, сенің, оның</em></td>
+                    <td><code>my book</code> vs <code>This book is mine</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Сілтеу</strong></td>
+                    <td><code>this / these</code> (жақын), <code>that / those</code> (алыс)</td>
+                    <td><em>Мынау/бұл</em>, <em>анау/сол</em></td>
+                    <td>Жекеше және көпше формалары бар</td>
+                </tr>
+                <tr>
+                    <td><strong>Сұрау</strong></td>
+                    <td><code>who, what, where, when, why</code></td>
+                    <td><em>Кім? Не? Қайда? Қашан? Неге?</em></td>
+                    <td>Көбіне сұраулы сөйлем басында қолданылады</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="examples-box">
+            <h2>Салыстыру мысалдары</h2>
+            <p><strong>1.</strong> <em>Ол өз сабағына дайындалып жатыр.</em> → <strong>She is preparing for her lesson.</strong></p>
+            <p><strong>2.</strong> <em>Олар бізді ертең шақырады.</em> → <strong>They will invite us tomorrow.</strong> (<em>us</em> — толықтауыш есімдігі).</p>
+            <p><strong>3.</strong> <em>Мынау — менің дәптерім, ал анау — сенікі.</em> → <strong>This is my notebook, and that is yours.</strong></p>
+        </div>
+
+        <form id="quizForm">
+            <div class="question" id="q1-box">
+                <p>1. "Маған көмектес" сөйлеміндегі толықтауыш есімдіктің дұрыс нұсқасы қайсы?</p>
+                <label><input type="radio" name="q1" value="a"> Help me.</label>
+                <label><input type="radio" name="q1" value="b"> Help I.</label>
+                <label><input type="radio" name="q1" value="c"> Help my.</label>
+            </div>
+
+            <div class="question" id="q2-box">
+                <p>2. "Бұл — менің кітабым" сөйлемінің дұрыс аудармасы:</p>
+                <label><input type="radio" name="q2" value="a"> This is my book.</label>
+                <label><input type="radio" name="q2" value="b"> This is me book.</label>
+                <label><input type="radio" name="q2" value="c"> This is mine book.</label>
+            </div>
+
+            <div class="question" id="q3-box">
+                <p>3. "Бұл кітап — менікі" (зат есімсіз дербес тәуелдік) дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q3" value="a"> This book is mine.</label>
+                <label><input type="radio" name="q3" value="b"> This book is my.</label>
+                <label><input type="radio" name="q3" value="c"> This book is I.</label>
+            </div>
+
+            <div class="question" id="q4-box">
+                <p>4. Жақын тұрған көпше заттарға ("мына кітаптар") қай сілтеу есімдігі қолданылады?</p>
+                <label><input type="radio" name="q4" value="a"> these</label>
+                <label><input type="radio" name="q4" value="b"> this</label>
+                <label><input type="radio" name="q4" value="c"> that</label>
+            </div>
+
+            <div class="question" id="q5-box">
+                <p>5. Алыс тұрған көпше заттарға ("анау оқушылар") қай есімдік дұрыс?</p>
+                <label><input type="radio" name="q5" value="a"> those</label>
+                <label><input type="radio" name="q5" value="b"> these</label>
+                <label><input type="radio" name="q5" value="c"> this</label>
+            </div>
+
+            <div class="question" id="q6-box">
+                <p>6. Қазақ тіліндегі "ол" есімдігі ағылшын тілінде қандай есімдіктермен беріледі?</p>
+                <label><input type="radio" name="q6" value="a"> he / she / it (мағынасы мен жынысына/түріне қарай)</label>
+                <label><input type="radio" name="q6" value="b"> Тек 'they' сөзімен</label>
+                <label><input type="radio" name="q6" value="c"> Тек 'we' сөзімен</label>
+            </div>
+
+            <div class="question" id="q7-box">
+                <p>7. "Олар бізбен бірге келді" сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q7" value="a"> They came with us.</label>
+                <label><input type="radio" name="q7" value="b"> They came with we.</label>
+                <label><input type="radio" name="q7" value="c"> They came with our.</label>
+            </div>
+
+            <div class="question" id="q8-box">
+                <p>8. "Кім?" сұрағына сәйкес келетін ағылшынша сұрау есімдігі:</p>
+                <label><input type="radio" name="q8" value="a"> Who?</label>
+                <label><input type="radio" name="q8" value="b"> Where?</label>
+                <label><input type="radio" name="q8" value="c"> When?</label>
+            </div>
+
+            <div class="question" id="q9-box">
+                <p>9. "Қайда?" мағынасындағы сұрау есімдігі қайсы?</p>
+                <label><input type="radio" name="q9" value="a"> Where?</label>
+                <label><input type="radio" name="q9" value="b"> Why?</label>
+                <label><input type="radio" name="q9" value="c"> Who?</label>
+            </div>
+
+            <div class="question" id="q10-box">
+                <p>10. "Ол (ер адам) өз жұмысын жақсы істейді" сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q10" value="a"> He does his work well.</label>
+                <label><input type="radio" name="q10" value="b"> He does her work well.</label>
+                <label><input type="radio" name="q10" value="c"> He does my work well.</label>
+            </div>
+
+            <div class="question" id="q11-box">
+                <p>11. "Біздің мектебіміз" тіркесінің дұрыс ағылшынша нұсқасы:</p>
+                <label><input type="radio" name="q11" value="a"> our school</label>
+                <label><input type="radio" name="q11" value="b"> us school</label>
+                <label><input type="radio" name="q11" value="c"> we school</label>
+            </div>
+
+            <div class="question" id="q12-box">
+                <p>12. "Мынау — жаңа кітап" (жекеше жақын) сөйлемінің дұрыс нұсқасы:</p>
+                <label><input type="radio" name="q12" value="a"> This is a new book.</label>
+                <label><input type="radio" name="q12" value="b"> These is a new book.</label>
+                <label><input type="radio" name="q12" value="c"> Those is a new book.</label>
+            </div>
+
+            <div class="question" id="q13-box">
+                <p>13. "Оған (ер адамға) хат жаз" мағынасындағы дұрыс тіркес:</p>
+                <label><input type="radio" name="q13" value="a"> write to him</label>
+                <label><input type="radio" name="q13" value="b"> write to he</label>
+                <label><input type="radio" name="q13" value="c"> write to his</label>
+            </div>
+
+            <div class="question" id="q14-box">
+                <p>14. "Қашан?" мағынасындағы сұрау есімдігі қайсы?</p>
+                <label><input type="radio" name="q14" value="a"> When?</label>
+                <label><input type="radio" name="q14" value="b"> What?</label>
+                <label><input type="radio" name="q14" value="c"> Who?</label>
+            </div>
+
+            <div class="question" id="q15-box">
+                <p>15. "Олардың үйі" тіркесінің дұрыс ағылшынша нұсқасы:</p>
+                <label><input type="radio" name="q15" value="a"> their house</label>
+                <label><input type="radio" name="q15" value="b"> them house</label>
+                <label><input type="radio" name="q15" value="c"> they house</label>
+            </div>
+
+            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function checkQuiz() {
+            const answers = {
+                q1: "a", q2: "a", q3: "a", q4: "a", q5: "a",
+                q6: "a", q7: "a", q8: "a", q9: "a", q10: "a",
+                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
+            };
+
+            const explanations = {
+                q1: "Етістіктен кейін толықтауыш есімдігі 'me' қолданылады: Help me.",
+                q2: "Зат есімнің алдында 'my' қолданылады: my book.",
+                q3: "Соңында зат есім келмесе, 'mine' қолданылады: This book is mine.",
+                q4: "Жақын көпше заттар үшін 'these' қолданылады.",
+                q5: "Алыс көпше заттар үшін 'those' қолданылады.",
+                q6: "Ағылшында 'ол' мағынасы жағдайға қарай he, she немесе it болып беріледі.",
+                q7: "Предлог 'with' кейін 'us' тұрады: with us.",
+                q8: "Who? — Кім?",
+                q9: "Where? — Қайда?",
+                q10: "Ер адамға қатысты тәуелдік есімдік — his: his work.",
+                q11: "Біздің — our: our school.",
+                q12: "Жекеше жақын зат үшін 'This is' қолданылады.",
+                q13: "Ер адамға қатысты толықтауыш есімдік — him: to him.",
+                q14: "When? — Қашан?",
+                q15: "Олардың — their: their house."
+            };
+
+            let score = 0;
+            const total = Object.keys(answers).length;
+
+            for (let key in answers) {
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const box = document.getElementById(`${key}-box`);
+                const oldNote = box.querySelector(".note");
+                if (oldNote) oldNote.remove();
+
+                const note = document.createElement("div");
+                note.className = "note";
+                note.style.marginTop = "8px";
+                note.style.fontWeight = "bold";
+
+                if (selected && selected.value === answers[key]) {
+                    score++;
+                    note.classList.add("correct");
+                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
+                } else {
+                    note.classList.add("wrong");
+                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
+                }
+                box.appendChild(note);
+            }
+
+            const resultDiv = document.getElementById("result");
+            resultDiv.style.display = "block";
+            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
+        }
+    </script>
+</body>
+</html>
