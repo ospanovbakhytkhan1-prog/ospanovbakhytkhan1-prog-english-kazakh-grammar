@@ -342,5 +342,65 @@
             resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
         }
     </script>
-</body>
+</body><div id="grammarAccessModal" style="position:fixed;inset:0;background:rgba(15,23,42,0.88);display:none;align-items:center;justify-content:center;z-index:99999;padding:16px;font-family:sans-serif;">
+  <div style="background:#ffffff;color:#0f172a;max-width:400px;width:100%;padding:24px;border-radius:14px;box-shadow:0 20px 45px rgba(0,0,0,0.35);text-align:center;">
+    <h3 style="margin:0 0 8px;font-size:20px;">Grammar Test</h3>
+    <p style="margin:0 0 16px;font-size:14px;color:#475569;">Тестке кіру үшін құпиясөзді енгізіңіз:</p>
+    <input id="grammarPassInput" type="password" placeholder="Құпиясөз" style="width:100%;box-sizing:border-box;padding:10px 12px;font-size:15px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:12px;" />
+    <button id="grammarPassBtn" type="button" style="width:100%;padding:10px 14px;font-size:15px;font-weight:600;background:#2563eb;color:#ffffff;border:none;border-radius:8px;cursor:pointer;">Кіру</button>
+    <p id="grammarPassError" style="margin:10px 0 0;font-size:13px;color:#dc2626;min-height:18px;"></p>
+  </div>
+</div>
+
+<script>
+(function () {
+  var STORAGE_KEY = "grammar_access_ok";
+  var CORRECT_PASS = "GRAMMAR2026";
+  var modal = document.getElementById("grammarAccessModal");
+  var input = document.getElementById("grammarPassInput");
+  var btn = document.getElementById("grammarPassBtn");
+  var err = document.getElementById("grammarPassError");
+
+  function hasAccess() {
+    try {
+      return localStorage.getItem(STORAGE_KEY) === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function grantAccess() {
+    try {
+      localStorage.setItem(STORAGE_KEY, "1");
+    } catch (e) {}
+    if (modal) modal.style.display = "none";
+  }
+
+  function checkPassword() {
+    var val = (input.value || "").trim();
+    if (val === CORRECT_PASS) {
+      err.textContent = "";
+      grantAccess();
+    } else {
+      err.textContent = "Құпиясөз қате. Қайта теріңіз.";
+      input.focus();
+      input.select();
+    }
+  }
+
+  if (!hasAccess()) {
+    if (modal) modal.style.display = "flex";
+    setTimeout(function () {
+      if (input) input.focus();
+    }, 50);
+  }
+
+  if (btn) btn.addEventListener("click", checkPassword);
+  if (input) {
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") checkPassword();
+    });
+  }
+})();
+</script><script src="whatsapp_send.js"></script>
 </html>

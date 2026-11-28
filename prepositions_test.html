@@ -1,350 +1,236 @@
 <!DOCTYPE html>
 <html lang="kk">
 <head>
-    <meta charset="UTF-8">
-    <title>Ағылшын және Қазақ тіліндегі Предлогтар: Ереже және Тест</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f4f8;
-            color: #1f2937;
-            margin: 0;
-            padding: 30px 15px;
-        }
-        .container {
-            max-width: 920px;
-            margin: auto;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-        }
-        h1, h2 {
-            color: #1a56db;
-            margin-top: 0;
-        }
-        .nav-top {
-            margin-bottom: 18px;
-        }
-        .nav-top a {
-            color: #1a56db;
-            text-decoration: none;
-            font-weight: bold;
-            margin-right: 12px;
-        }
-        .nav-top a:hover {
-            text-decoration: underline;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 18px 0 24px 0;
-            font-size: 14px;
-        }
-        th, td {
-            border: 1px solid #cbd5e1;
-            padding: 10px 12px;
-            text-align: left;
-            vertical-align: top;
-        }
-        th {
-            background-color: #eff6ff;
-            color: #1e3a8a;
-        }
-        .examples-box {
-            background-color: #f8fafc;
-            border-left: 4px solid #1a56db;
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin-bottom: 28px;
-        }
-        .examples-box p {
-            margin: 8px 0;
-            line-height: 1.5;
-        }
-        .question {
-            margin-bottom: 20px;
-            padding-bottom: 14px;
-            border-bottom: 1px solid #e5e7eb;
-        }
-        .question p {
-            font-weight: bold;
-            margin-bottom: 8px;
-        }
-        label {
-            display: block;
-            margin: 5px 0;
-            cursor: pointer;
-        }
-        button {
-            background-color: #1a56db;
-            color: white;
-            border: none;
-            padding: 12px 24px;
-            font-size: 16px;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #1e429f;
-        }
-        #result {
-            margin-top: 24px;
-            padding: 18px;
-            border-radius: 10px;
-            background-color: #eff6ff;
-            font-size: 17px;
-            font-weight: bold;
-            display: none;
-        }
-        .correct {
-            color: #047857;
-        }
-        .wrong {
-            color: #b91c1c;
-        }
-        .explain {
-            font-weight: normal;
-            font-size: 14px;
-            color: #374151;
-            margin-top: 4px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Ағылшын және Қазақ тіліндегі Предлогтар: Ереже және Тест</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #1f2937;
+      margin: 0;
+      padding: 30px 15px;
+    }
+    .container {
+      max-width: 920px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    h1, h2 {
+      color: #1a56db;
+      margin-top: 0;
+    }
+    .nav-top {
+      margin-bottom: 18px;
+    }
+    .nav-top a {
+      color: #1a56db;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .rule-box {
+      background: #eff6ff;
+      border-left: 4px solid #1a56db;
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+    .question {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 15px 18px;
+      margin-bottom: 14px;
+    }
+    .question p {
+      margin: 0 0 10px 0;
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin: 6px 0;
+      cursor: pointer;
+    }
+    button {
+      background: #1a56db;
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+    #result {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 8px;
+      background: #ecfdf5;
+      border: 1px solid #10b981;
+      display: none;
+      font-size: 16px;
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="nav-top">
-            <a href="index.html">← Басты бет</a>
-            <a href="nouns_test.html">Зат есімдер тесті →</a>
-            <a href="verbs_test.html">Етістіктер тесті →</a>
-            <a href="predicates_test.html">Баяндауыш тесті →</a>
-            <a href="modifiers_test.html">Анықтауыш тесті →</a>
-            <a href="vowels_syllables_test.html">4 буын тесті →</a>
-            <a href="adjectives_test.html">Сын есім тесті →</a>
-            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
-        </div>
-
-        <h1>Ағылшын және Қазақ тіліндегі Предлогтар</h1>
-        <p>Салыстырмалы ереже және білімді тексеруге арналған 15 сұрақтық жаттығу.</p>
-
-        <h2>Салыстырмалы кесте</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Ерекшелігі</th>
-                    <th>Ағылшын тілі</th>
-                    <th>Қазақ тілі</th>
-                    <th>Назар аударатын тұс</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Құрылымы</strong></td>
-                    <td>Сөздің алдында тұратын бөлек сөз (<em>in the room</em>)</td>
-                    <td>Көбіне жалғанатын септік жалғаулары немесе шылау/септеуліктер (<em>бөлмеде</em>)</td>
-                    <td>Ағылшында бөлек сөз, қазақта көбіне жалғау</td>
-                </tr>
-                <tr>
-                    <td><strong>Орын (in / on / at)</strong></td>
-                    <td><code>in</code> (ішінде/қалада), <code>on</code> (үстінде), <code>at</code> (нақты орында)</td>
-                    <td>Жатыс септік (<em>-да/-де</em>) немесе <em>ішінде, үстінде</em></td>
-                    <td>Контекст пен орын сипатына қарай таңдалады</td>
-                </tr>
-                <tr>
-                    <td><strong>Уақыт (in / on / at)</strong></td>
-                    <td><code>in</code> (ай/жыл/маусым), <code>on</code> (күн/апта күні), <code>at</code> (сағат/түн)</td>
-                    <td>Мезгіл/уақыт мағынасы (<em>мамырда, дүйсенбіде, сағат 9-да</em>)</td>
-                    <td>Апта күні мен нақты күн алдында <code>on</code> қолданылады</td>
-                </tr>
-                <tr>
-                    <td><strong>Бағыт (to / from)</strong></td>
-                    <td><code>to</code> (қозғалыс бағыты), <code>from</code> (басталу нүктесі)</td>
-                    <td>Барыс септік (<em>-ға/-ге</em>), Шығыс септік (<em>-дан/-ден</em>)</td>
-                    <td>Қайда бағытталғанын немесе қайдан шыққанын көрсетеді</td>
-                </tr>
-                <tr>
-                    <td><strong>Біргелік (with)</strong></td>
-                    <td><code>with</code> (бірге немесе құралмен)</td>
-                    <td>Көмектес септік (<em>-мен/-бен/-пен</em>) / <em>бірге</em></td>
-                    <td>Адаммен бірге жүруді де, затпен әрекет етуді де білдіреді</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <div class="examples-box">
-            <h2>Салыстыру мысалдары</h2>
-            <p><strong>1.</strong> <em>Кітап үстелдің үстінде тұр.</em> → <strong>The book is on the table.</strong> (Бетінде/үстінде — <em>on</em>).</p>
-            <p><strong>2.</strong> <em>Біз сабақты дүйсенбіде сағат 10-да бастаймыз.</em> → <strong>We start the lesson on Monday at 10 o'clock.</strong> (Апта күні — <em>on</em>, нақты сағат — <em>at</em>).</p>
-            <p><strong>3.</strong> <em>Ол Астанадан келді және досымен сөйлесті.</em> → <strong>He came from Astana and spoke with his friend.</strong> (<em>from</em> — шығу нүктесі, <em>with</em> — бірге).</p>
-        </div>
-
-        <form id="quizForm">
-            <div class="question" id="q1-box">
-                <p>1. "Кітап үстелдің үстінде жатыр" сөйлемінде қай предлог дұрыс?</p>
-                <label><input type="radio" name="q1" value="a"> on</label>
-                <label><input type="radio" name="q1" value="b"> in</label>
-                <label><input type="radio" name="q1" value="c"> from</label>
-            </div>
-
-            <div class="question" id="q2-box">
-                <p>2. "Дүйсенбі күні" (Monday) мағынасында уақыт алдында қай предлог қолданылады?</p>
-                <label><input type="radio" name="q2" value="a"> on</label>
-                <label><input type="radio" name="q2" value="b"> in</label>
-                <label><input type="radio" name="q2" value="c"> from</label>
-            </div>
-
-            <div class="question" id="q3-box">
-                <p>3. "Сағат 8-де" (8 o'clock) мағынасында қай предлог дұрыс?</p>
-                <label><input type="radio" name="q3" value="a"> at</label>
-                <label><input type="radio" name="q3" value="b"> on</label>
-                <label><input type="radio" name="q3" value="c"> with</label>
-            </div>
-
-            <div class="question" id="q4-box">
-                <p>4. "Мектепке бару" бағытын білдіретін дұрыс тіркес:</p>
-                <label><input type="radio" name="q4" value="a"> go to school</label>
-                <label><input type="radio" name="q4" value="b"> go from school</label>
-                <label><input type="radio" name="q4" value="c"> go on school</label>
-            </div>
-
-            <div class="question" id="q5-box">
-                <p>5. "Алматыдан" (шығу нүктесі) мағынасында қай предлог қолданылады?</p>
-                <label><input type="radio" name="q5" value="a"> from</label>
-                <label><input type="radio" name="q5" value="b"> to</label>
-                <label><input type="radio" name="q5" value="c"> at</label>
-            </div>
-
-            <div class="question" id="q6-box">
-                <p>6. "Досыммен бірге" мағынасындағы дұрыс ағылшынша тіркес:</p>
-                <label><input type="radio" name="q6" value="a"> with my friend</label>
-                <label><input type="radio" name="q6" value="b"> at my friend</label>
-                <label><input type="radio" name="q6" value="c"> from my friend</label>
-            </div>
-
-            <div class="question" id="q7-box">
-                <p>7. Ай және жыл алдында (мысалы: "мамырда", "2026 жылы") қай предлог қолданылады?</p>
-                <label><input type="radio" name="q7" value="a"> in</label>
-                <label><input type="radio" name="q7" value="b"> on</label>
-                <label><input type="radio" name="q7" value="c"> to</label>
-            </div>
-
-            <div class="question" id="q8-box">
-                <p>8. Қазақ тіліндегі ағылшын предлогтарының қызметі көбіне не арқылы беріледі?</p>
-                <label><input type="radio" name="q8" value="a"> Септік жалғаулары немесе септеулік/шылау сөздер арқылы</label>
-                <label><input type="radio" name="q8" value="b"> Тек көптік жалғау арқылы</label>
-                <label><input type="radio" name="q8" value="c"> Тек сұраулық шылау арқылы</label>
-            </div>
-
-            <div class="question" id="q9-box">
-                <p>9. "Сөмкенің ішінде" мағынасындағы дұрыс тіркес:</p>
-                <label><input type="radio" name="q9" value="a"> in the bag</label>
-                <label><input type="radio" name="q9" value="b"> on the bag</label>
-                <label><input type="radio" name="q9" value="c"> to the bag</label>
-            </div>
-
-            <div class="question" id="q10-box">
-                <p>10. "Түнде" (at night) тіркесінде қай предлог тұр?</p>
-                <label><input type="radio" name="q10" value="a"> at</label>
-                <label><input type="radio" name="q10" value="b"> in</label>
-                <label><input type="radio" name="q10" value="c"> on</label>
-            </div>
-
-            <div class="question" id="q11-box">
-                <p>11. "Қыста" (in winter) мағынасында қай предлог дұрыс?</p>
-                <label><input type="radio" name="q11" value="a"> in</label>
-                <label><input type="radio" name="q11" value="b"> on</label>
-                <label><input type="radio" name="q11" value="c"> from</label>
-            </div>
-
-            <div class="question" id="q12-box">
-                <p>12. Ағылшын тілінде предлог әдетте қай жерде тұрады?</p>
-                <label><input type="radio" name="q12" value="a"> Зат есімнің/есімдіктің алдында</label>
-                <label><input type="radio" name="q12" value="b"> Әрқашан сөйлемнің ең басындағы бастауыштан бұрын</label>
-                <label><input type="radio" name="q12" value="c"> Тек сын есімнің ортасында</label>
-            </div>
-
-            <div class="question" id="q13-box">
-                <p>13. "Қаламмен жазу" мағынасындағы дұрыс тіркес:</p>
-                <label><input type="radio" name="q13" value="a"> write with a pen</label>
-                <label><input type="radio" name="q13" value="b"> write from a pen</label>
-                <label><input type="radio" name="q13" value="c"> write on a pen</label>
-            </div>
-
-            <div class="question" id="q14-box">
-                <p>14. "Ол мектепте" (нақты орында) сөйлемінің дұрыс нұсқасы:</p>
-                <label><input type="radio" name="q14" value="a"> He is at school.</label>
-                <label><input type="radio" name="q14" value="b"> He is to school.</label>
-                <label><input type="radio" name="q14" value="c"> He is on school.</label>
-            </div>
-
-            <div class="question" id="q15-box">
-                <p>15. "1 мамырда" (нақты күн) уақыт предлогы қалай қойылады?</p>
-                <label><input type="radio" name="q15" value="a"> on May 1</label>
-                <label><input type="radio" name="q15" value="b"> in May 1</label>
-                <label><input type="radio" name="q15" value="c"> at May 1</label>
-            </div>
-
-            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
-        </form>
-
-        <div id="result"></div>
+  <div class="container">
+    <div class="nav-top">
+      <a href="index.html">← Басты бетке оралу</a>
     </div>
 
-    <script>
-        function checkQuiz() {
-            const answers = {
-                q1: "a", q2: "a", q3: "a", q4: "a", q5: "a",
-                q6: "a", q7: "a", q8: "a", q9: "a", q10: "a",
-                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
-            };
+    <h1>Предлогтар (Prepositions) — Салыстырмалы ереже және Тест</h1>
 
-            const explanations = {
-                q1: "Заттың бетінде/үстінде тұрғанын білдіру үшін 'on' қолданылады: on the table.",
-                q2: "Апта күндерінің алдында 'on' предлогы қолданылады: on Monday.",
-                q3: "Нақты сағат алдында 'at' қолданылады: at 8 o'clock.",
-                q4: "Қозғалыс бағыты үшін 'to' қолданылады: go to school.",
-                q5: "Шығу/басталу нүктесін көрсету үшін 'from' қолданылады: from Almaty.",
-                q6: "Біргелік мағынасында 'with' қолданылады: with my friend.",
-                q7: "Ай, жыл, маусым алдында 'in' қолданылады: in May, in 2026.",
-                q8: "Қазақ тілінде бұл мағыналар көбіне септік жалғаулары мен септеуліктер арқылы беріледі.",
-                q9: "Ішінде екенін көрсету үшін 'in' қолданылады: in the bag.",
-                q10: "'at night' — тұрақты уақыт тіркесі.",
-                q11: "Жыл мезгілдерінің алдында 'in' қолданылады: in winter.",
-                q12: "Предлог зат есімнің/есімдіктің алдында қойылады.",
-                q13: "Құралмен әрекет ету мағынасында 'with' қолданылады: with a pen.",
-                q14: "Орынды көрсету үшін 'at school' қолданылады.",
-                q15: "Нақты күндердің алдында 'on' қолданылады: on May 1."
-            };
+    <div class="rule-box">
+      <h2>Негізгі ереже</h2>
+      <p>Ағылшын тілінде <strong>предлогтар</strong> (<em>in, on, at, under, to, from</em>) зат есімнің немесе есімдіктің алдында тұрып, орын, уақыт және бағыт қатынастарын білдіреді. Қазақ тілінде бұл мағыналар көбіне <strong>септік жалғаулары</strong> (<em>-да/-де, -та/-те, -ға/-ге, -қа/-ке, -дан/-ден, -тан/-тен</em>) және <strong>септеулік шылаулар</strong> арқылы беріледі.</p>
+    </div>
 
-            let score = 0;
-            const total = Object.keys(answers).length;
+    <form id="quizForm">
+      <div class="question">
+        <p>1. "Столдың үстінде" мағынасын білдіретін дұрыс тіркес қайсы?</p>
+        <label><input type="radio" name="q1" value="a"> in the table</label>
+        <label><input type="radio" name="q1" value="b"> on the table</label>
+        <label><input type="radio" name="q1" value="c"> at the table</label>
+      </div>
 
-            for (let key in answers) {
-                const selected = document.querySelector(`input[name="${key}"]:checked`);
-                const box = document.getElementById(`${key}-box`);
-                const oldNote = box.querySelector(".note");
-                if (oldNote) oldNote.remove();
+      <div class="question">
+        <p>2. "Мектепте" сөзіне қазақ тілінде қандай септік жалғауы жалғанған?</p>
+        <label><input type="radio" name="q2" value="a"> Жатыс септік (-те)</label>
+        <label><input type="radio" name="q2" value="b"> Барыс септік (-ке)</label>
+        <label><input type="radio" name="q2" value="c"> Шығыс септік (-тен)</label>
+      </div>
 
-                const note = document.createElement("div");
-                note.className = "note";
-                note.style.marginTop = "8px";
-                note.style.fontWeight = "bold";
+      <div class="question">
+        <p>3. Нақты уақытпен (мысалы, сағат 8-де) қолданылатын предлог:</p>
+        <label><input type="radio" name="q3" value="a"> in</label>
+        <label><input type="radio" name="q3" value="b"> on</label>
+        <label><input type="radio" name="q3" value="c"> at</label>
+      </div>
 
-                if (selected && selected.value === answers[key]) {
-                    score++;
-                    note.classList.add("correct");
-                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
-                } else {
-                    note.classList.add("wrong");
-                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
-                }
-                box.appendChild(note);
-            }
+      <div class="question">
+        <p>4. "Үстелдің астында" тіркесінің ағылшыншасы қайсы?</p>
+        <label><input type="radio" name="q4" value="a"> under the table</label>
+        <label><input type="radio" name="q4" value="b"> into the table</label>
+        <label><input type="radio" name="q4" value="c"> from the table</label>
+      </div>
 
-            const resultDiv = document.getElementById("result");
-            resultDiv.style.display = "block";
-            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
+      <div class="question">
+        <p>5. Қазақ тілінде "үйге" сөзі қай септікте тұр?</p>
+        <label><input type="radio" name="q5" value="a"> Ілік септік</label>
+        <label><input type="radio" name="q5" value="b"> Барыс септік</label>
+        <label><input type="radio" name="q5" value="c"> Жатыс септік</label>
+      </div>
+
+      <div class="question">
+        <p>6. Апта күндерінің алдында қандай предлог қолданылады?</p>
+        <label><input type="radio" name="q6" value="a"> in Monday</label>
+        <label><input type="radio" name="q6" value="b"> on Monday</label>
+        <label><input type="radio" name="q6" value="c"> at Monday</label>
+      </div>
+
+      <div class="question">
+        <p>7. "Қаладан" мағынасына сәйкес келетін ағылшын предлогы:</p>
+        <label><input type="radio" name="q7" value="a"> from the city</label>
+        <label><input type="radio" name="q7" value="b"> to the city</label>
+        <label><input type="radio" name="q7" value="c"> on the city</label>
+      </div>
+
+      <div class="question">
+        <p>8. Айлар мен жылдардың алдында қай предлог қойылады?</p>
+        <label><input type="radio" name="q8" value="a"> at</label>
+        <label><input type="radio" name="q8" value="b"> on</label>
+        <label><input type="radio" name="q8" value="c"> in</label>
+      </div>
+
+      <div class="question">
+        <p>9. Қазақ тілінде шығыс септік жалғауы бар сөзді табыңыз:</p>
+        <label><input type="radio" name="q9" value="a"> сыныпқа</label>
+        <label><input type="radio" name="q9" value="b"> сыныптан</label>
+        <label><input type="radio" name="q9" value="c"> сыныпта</label>
+      </div>
+
+      <div class="question">
+        <p>10. "Бөлменің ішінде" тіркесінің дұрыс нұсқасы:</p>
+        <label><input type="radio" name="q10" value="a"> on the room</label>
+        <label><input type="radio" name="q10" value="b"> in the room</label>
+        <label><input type="radio" name="q10" value="c"> at the room</label>
+      </div>
+
+      <div class="question">
+        <p>11. Бағытты білдіретін "мектепке (бару)" тіркесі:</p>
+        <label><input type="radio" name="q11" value="a"> go to school</label>
+        <label><input type="radio" name="q11" value="b"> go from school</label>
+        <label><input type="radio" name="q11" value="c"> go in school</label>
+      </div>
+
+      <div class="question">
+        <p>12. Қазақ тілінде көмектес септік жалғауы қайсы?</p>
+        <label><input type="radio" name="q12" value="a"> -мен / -бен / -пен</label>
+        <label><input type="radio" name="q12" value="b"> -да / -де</label>
+        <label><input type="radio" name="q12" value="c"> -нан / -нен</label>
+      </div>
+
+      <div class="question">
+        <p>13. "Досыммен бірге" тіркесіне сай ағылшын предлогы:</p>
+        <label><input type="radio" name="q13" value="a"> without my friend</label>
+        <label><input type="radio" name="q13" value="b"> with my friend</label>
+        <label><input type="radio" name="q13" value="c"> after my friend</label>
+      </div>
+
+      <div class="question">
+        <p>14. "Сабақтан кейін" мағынасын беретін тіркес:</p>
+        <label><input type="radio" name="q14" value="a"> after the lesson</label>
+        <label><input type="radio" name="q14" value="b"> before the lesson</label>
+        <label><input type="radio" name="q14" value="c"> under the lesson</label>
+      </div>
+
+      <div class="question">
+        <p>15. Қазақ тілінде септеулік шылау қатысқан тіркесті табыңыз:</p>
+        <label><input type="radio" name="q15" value="a"> үлкен үй</label>
+        <label><input type="radio" name="q15" value="b"> кітап туралы</label>
+        <label><input type="radio" name="q15" value="c"> жаңа дәптер</label>
+      </div>
+
+      <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function checkQuiz() {
+      const answers = {
+        q1: "b", q2: "a", q3: "c", q4: "a", q5: "b",
+        q6: "b", q7: "a", q8: "c", q9: "b", q10: "b",
+        q11: "a", q12: "a", q13: "b", q14: "a", q15: "b"
+      };
+
+      let score = 0;
+      const total = Object.keys(answers).length;
+
+      for (let key in answers) {
+        const selected = document.querySelector(`input[name="${key}"]:checked`);
+        if (selected && selected.value === answers[key]) {
+          score++;
         }
-    </script>
+      }
+
+      const percent = Math.round((score / total) * 100);
+      const resultBox = document.getElementById("result");
+      resultBox.style.display = "block";
+      resultBox.innerHTML = `<strong>Нәтиже:</strong> ${total} сұрақтың <strong>${score}</strong>-і дұрыс (${percent}%).`;
+
+      if (typeof window.sendTestResultToWhatsApp === "function") {
+        window.sendTestResultToWhatsApp("Предлогтар (Prepositions)", score, total);
+      }
+    }
+  </script>
+  <script src="whatsapp_send.js"></script>
 </body>
 </html>
