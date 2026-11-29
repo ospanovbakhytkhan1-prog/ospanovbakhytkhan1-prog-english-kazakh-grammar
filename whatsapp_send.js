@@ -1,66 +1,79 @@
 (function () {
-  const PHONE = "77759758836"; // Өзіңіздің нөміріңізді жазыңыз (7-мен басталатын, + белгісінсіз)
+  const PHONE = "77759758836";
 
-  function getTestTitle() {
+  function askStudentInfo() {
+    const rawName = prompt("Оқушының аты-жөнін жазыңыз:");
+    if (rawName === null) return null;
+    const name = rawName.trim();
+
+    if (!name) {
+      alert("Аты-жөні жазылмады.");
+      return null;
+    }
+
+    const rawClass = prompt("Сыныбын жазыңыз (мысалы: 9-сынып):");
+    const studentClass = rawClass === null ? "" : rawClass.trim();
+
+    return { name, studentClass };
+  }
+
+  function getTestTitleFromPage() {
     const h1 = document.querySelector("h1");
     if (h1 && h1.textContent.trim()) return h1.textContent.trim();
     return document.title.trim() || "Грамматика тесті";
   }
 
-  function getResultText() {
-    const candidates = [
-      document.getElementById("result"),
-      document.getElementById("score"),
-      document.querySelector(".result"),
-      document.querySelector("#quiz-result")
-    ];
-    for (const el of candidates) {
-      if (el && el.textContent.trim()) return el.textContent.trim();
+  function getResultLineFromPage() {
+    const resEl = document.getElementById("result") || document.querySelector(".result");
+    if (resEl && resEl.textContent.trim()) {
+      return resEl.textContent.replace(/\s+/g, " ").trim();
     }
-    const allText = document.body.innerText || "";
-    const line = allText.split("\n").find((l) => l.includes("Нәтиже:"));
-    return line ? line.trim() : "Нәтиже көрсетілмеді";
+    return "Нәтиже көрсетілмеді";
   }
 
-  function getStudentInfo() {
-    const nameEl =
-      document.getElementById("student-name") ||
-      document.querySelector('input[name*="name" i]') ||
-      document.querySelector('input[placeholder*="аты" i]');
-    const classEl =
-      document.getElementById("student-class") ||
-      document.querySelector('input[name*="class" i]') ||
-      document.querySelector('input[placeholder*="сынып" i]');
-
-    return {
-      name: nameEl ? nameEl.value.trim() : "",
-      studentClass: classEl ? classEl.value.trim() : "",
-      nameEl,
-      classEl
-    };
+  function openWhatsAppWithText(text) {
+    const url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text);
+    window.open(url, "_blank", "noopener,noreferrer");
   }
 
-  function sendToWhatsApp() {
-    const info = getStudentInfo();
-    if (!info.name) {
-      alert("Алдымен аты-жөніңізді жазыңыз.");
-      if (info.nameEl) info.nameEl.focus();
-      return;
-    }
+  // Егер беттегі код window.sendTestResultToWhatsApp(title, score, total) шақырса
+  window.sendTestResultToWhatsApp = function (testTitle, score, total) {
+    const info = askStudentInfo();
+    if (!info) return;
 
-    const testTitle = getTestTitle();
-    const currentResult = getResultText();
+    const percent = total > 0 ? Math.round((score / total) * 100) : 0;
+    const cleanTitle = (testTitle || getTestTitleFromPage()).trim();
+    const resultLine = "Нәтиже: " + total + " сұрақтың " + score + "-і дұрыс (" + percent + "%).";
 
     const lines = [
       "Сәлемтсіз бе, Бахытхан ағай!",
       "Оқушы: " + info.name + (info.studentClass ? " (" + info.studentClass + ")" : ""),
-      "Тест: " + testTitle,
-      currentResult
+      "Тест: " + cleanTitle,
+      resultLine
     ];
 
-    const message = encodeURIComponent(lines.join("\n"));
-    const url = "https://wa.me/" + PHONE + "?text=" + message;
-    window.open(url, "_blank", "noopener,noreferrer");
+    openWhatsAppWithText(lines.join("\n"));
+  };
+
+  // Бетте батырма болса да дұрыс жұмыс істеуі үшін
+  function handleButtonClick() {
+    const info = askStudentInfo();
+    if (!info) return;
+
+    const title = getTestTitleFromPage();
+    let resultLine = getResultLineFromPage();
+    if (!/^Нәтиже:/i.test(resultLine)) {
+      resultLine = "Нәтиже: " + resultLine;
+    }
+
+    const lines = [
+      "Сәлемтсіз бе, Бахытхан ағай!",
+      "Оқушы: " + info.name + (info.studentClass ? " (" + info.studentClass + ")" : ""),
+      "Тест: " + title,
+      resultLine
+    ];
+
+    openWhatsAppWithText(lines.join("\n"));
   }
 
   function ensureWhatsAppButton() {
@@ -73,30 +86,17 @@
     btn.style.marginTop = "12px";
     btn.style.padding = "10px 16px";
     btn.style.cursor = "pointer";
-    btn.addEventListener("click", sendToWhatsApp);
+    btn.addEventListener("click", handleButtonClick);
 
-    const infoBox = document.getElementById("student-info-box");
     const resultEl = document.getElementById("result") || document.querySelector(".result");
-
-    if (infoBox && infoBox.parentNode) {
-      infoBox.parentNode.insertBefore(btn, infoBox.nextSibling);
-    } else if (resultEl && resultEl.parentNode) {
+    if (resultEl && resultEl.parentNode) {
       resultEl.parentNode.insertBefore(btn, resultEl.nextSibling);
     } else {
       document.body.appendChild(btn);
     }
   }
 
-  const observer = new MutationObserver(function () {
-    ensureWhatsAppButton();
-  });
-
   document.addEventListener("DOMContentLoaded", function () {
     ensureWhatsAppButton();
-    observer.observe(document.body, {
-      childList: true,
-      subtree: true,
-      characterData: true
-    });
   });
 })();
