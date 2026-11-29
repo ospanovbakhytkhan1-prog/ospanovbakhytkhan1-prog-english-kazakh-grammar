@@ -2,20 +2,21 @@
 <html lang="kk">
 <head>
   <meta charset="UTF-8">
-  <title>Ағылшын және Қазақ тіліндегі Етістіктер: Ереже және Тест</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ағылшын және Қазақ тіліндегі Етістіктер (Verbs): Ереже және Тест</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       background-color: #f0f4f8;
       color: #1f2937;
       margin: 0;
-      padding: 30px 15px;
+      padding: 24px 14px;
     }
     .container {
       max-width: 860px;
-      margin: auto;
+      margin: 0 auto;
       background: #ffffff;
-      padding: 30px;
+      padding: 28px;
       border-radius: 12px;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     }
@@ -23,194 +24,114 @@
       color: #1a56db;
       margin-top: 0;
     }
-    .nav-top {
-      margin-bottom: 18px;
-    }
-    .nav-top a {
-      color: #1a56db;
-      text-decoration: none;
-      font-weight: bold;
-    }
     .rule-box {
-      background: #eff6ff;
+      background: #f8fafc;
       border-left: 4px solid #1a56db;
-      padding: 15px 20px;
-      border-radius: 8px;
-      margin-bottom: 25px;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin-bottom: 24px;
     }
     .question {
-      background: #f9fafb;
-      border: 1px solid #e5e7eb;
-      border-radius: 8px;
-      padding: 15px 18px;
-      margin-bottom: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
     }
     .question p {
-      margin: 0 0 10px 0;
       font-weight: bold;
+      margin-bottom: 8px;
     }
     label {
       display: block;
-      margin: 6px 0;
+      margin: 5px 0;
       cursor: pointer;
     }
     button {
       background: #1a56db;
       color: #ffffff;
       border: none;
-      padding: 12px 22px;
-      font-size: 16px;
-      border-radius: 8px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 15px;
       cursor: pointer;
-      margin-top: 10px;
+      margin-right: 10px;
     }
     button:hover {
       background: #1e40af;
     }
     #result {
-      margin-top: 20px;
-      padding: 16px;
-      border-radius: 8px;
-      background: #ecfdf5;
-      border: 1px solid #10b981;
       display: none;
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
       font-size: 16px;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="nav-top">
-      <a href="index.html">← Басты бетке оралу</a>
-    </div>
-
-    <h1>Етістіктер (Verbs) — Салыстырмалы ереже және Тест</h1>
+    <h1>Етістіктер (Verbs) — Ереже және Тест</h1>
 
     <div class="rule-box">
-      <h2>Негізгі ереже</h2>
-      <p><strong>Етістік (Verbs)</strong> заттың қимылын, іс-әрекетін немесе күйін білдіреді. Ағылшын тілінде етістік шақ, жақ және көмекші етістіктер арқылы түрленеді (мысалы, Present Simple-де <em>he/she/it</em> үшін <strong>-s / -es</strong> жалғанады). Қазақ тілінде етістік шақ, рай, етіс және жақтық жалғаулармен түрленеді.</p>
+      <h2>Қысқаша салыстырмалы ереже</h2>
+      <p><strong>Ағылшын тілінде:</strong> Етістік іс-әрекетті немесе күйді білдіреді және шаққа, жаққа байланысты түрленеді. Дұрыс етістіктер (<em>regular verbs</em>) өткен шақта <strong>-ed</strong> жалғауын алады (<em>play → played</em>), ал бұрыс етістіктер (<em>irregular verbs</em>) өз формасын өзгертеді (<em>go → went → gone</em>).</p>
+      <p><strong>Қазақ тілінде:</strong> Етістік қимылды білдіріп, шақ, рай, етіс, жақ категориялары бойынша түрленеді (мысалы: <em>оқиды, оқыды, оқып отыр, оқитын болады</em>). Сөйлемде көбіне соңында келеді.</p>
     </div>
 
+    <h2>Тест тапсырмалары</h2>
     <form id="quizForm">
       <div class="question">
-        <p>1. Present Simple шағында "He ... to school every day" сөйлеміне дұрыс етістік:</p>
-        <label><input type="radio" name="q1" value="a"> go</label>
-        <label><input type="radio" name="q1" value="b"> goes</label>
-        <label><input type="radio" name="q1" value="c"> going</label>
+        <p>1. Choose the correct Past Simple form of "go":</p>
+        <label><input type="radio" name="q1" value="a"> goed</label>
+        <label><input type="radio" name="q1" value="b"> went</label>
+        <label><input type="radio" name="q1" value="c"> gone</label>
       </div>
 
       <div class="question">
-        <p>2. Қазақ тілінде "оқимын" етістігі қай жақта тұр?</p>
-        <label><input type="radio" name="q2" value="a"> I жақ, жекеше түр</label>
-        <label><input type="radio" name="q2" value="b"> II жақ, сыпайы түр</label>
-        <label><input type="radio" name="q2" value="c"> III жақ, көпше түр</label>
+        <p>2. Which verb is regular in Past Simple?</p>
+        <label><input type="radio" name="q2" value="a"> write</label>
+        <label><input type="radio" name="q2" value="b"> work</label>
+        <label><input type="radio" name="q2" value="c"> see</label>
       </div>
 
       <div class="question">
-        <p>3. "go" етістігінің өткен шақтағы (Past Simple) дұрыс формасы қайсы?</p>
-        <label><input type="radio" name="q3" value="a"> goed</label>
-        <label><input type="radio" name="q3" value="b"> gone</label>
-        <label><input type="radio" name="q3" value="c"> went</label>
+        <p>3. «Ол кеше кітап оқыды» сөйлемінің дұрыс ағылшынша аудармасы қайсы?</p>
+        <label><input type="radio" name="q3" value="a"> She read a book yesterday.</label>
+        <label><input type="radio" name="q3" value="b"> She reads a book yesterday.</label>
+        <label><input type="radio" name="q3" value="c"> She is read a book yesterday.</label>
       </div>
 
       <div class="question">
-        <p>4. "They ... football now" сөйлеміне дұрыс нұсқаны табыңыз:</p>
-        <label><input type="radio" name="q4" value="a"> are playing</label>
-        <label><input type="radio" name="q4" value="b"> is playing</label>
-        <label><input type="radio" name="q4" value="c"> play</label>
+        <p>4. Choose the correct Present Simple form: "They ___ English every day."</p>
+        <label><input type="radio" name="q4" value="a"> study</label>
+        <label><input type="radio" name="q4" value="b"> studies</label>
+        <label><input type="radio" name="q4" value="c"> studying</label>
       </div>
 
       <div class="question">
-        <p>5. Қазақ тілінде болымсыз етістік қандай жұрнақ арқылы жасалады?</p>
-        <label><input type="radio" name="q5" value="a"> -у</label>
-        <label><input type="radio" name="q5" value="b"> -ма / -ме / -ба / -бе / -па / -пе</label>
-        <label><input type="radio" name="q5" value="c"> -ып / -іп</label>
+        <p>5. Қазақ тіліндегі «жазды» етістігі қай шақта тұр?</p>
+        <label><input type="radio" name="q5" value="a"> Жедел өткен шақ</label>
+        <label><input type="radio" name="q5" value="b"> Ауыспалы осы шақ</label>
+        <label><input type="radio" name="q5" value="c"> Болжалды келер шақ</label>
       </div>
 
-      <div class="question">
-        <p>6. "play" етістігінің дұрыс өткен шақ (Past Simple) түрі:</p>
-        <label><input type="radio" name="q6" value="a"> playd</label>
-        <label><input type="radio" name="q6" value="b"> played</label>
-        <label><input type="radio" name="q6" value="c"> plaied</label>
-      </div>
-
-      <div class="question">
-        <p>7. "I ... a book yesterday" сөйлеміне дұрыс сөзді қойыңыз:</p>
-        <label><input type="radio" name="q7" value="a"> read</label>
-        <label><input type="radio" name="q7" value="b"> reading</label>
-        <label><input type="radio" name="q7" value="c"> reads</label>
-      </div>
-
-      <div class="question">
-        <p>8. Қазақ тілінде ауыспалы осы шақта тұрған етістікті табыңыз:</p>
-        <label><input type="radio" name="q8" value="a"> жазды</label>
-        <label><input type="radio" name="q8" value="b"> жазбақ</label>
-        <label><input type="radio" name="q8" value="c"> жазады</label>
-      </div>
-
-      <div class="question">
-        <p>9. "She ... English well" (болымсыз сөйлем, Present Simple):</p>
-        <label><input type="radio" name="q9" value="a"> don't speak</label>
-        <label><input type="radio" name="q9" value="b"> doesn't speak</label>
-        <label><input type="radio" name="q9" value="c"> isn't speak</label>
-      </div>
-
-      <div class="question">
-        <p>10. "see" етістігінің дұрыс өткен шақ (Past Simple) формасы:</p>
-        <label><input type="radio" name="q10" value="a"> seed</label>
-        <label><input type="radio" name="q10" value="b"> seen</label>
-        <label><input type="radio" name="q10" value="c"> saw</label>
-      </div>
-
-      <div class="question">
-        <p>11. Қазақ тілінде бұйрық райда тұрған етістікті көрсетіңіз:</p>
-        <label><input type="radio" name="q11" value="a"> Оқы!</label>
-        <label><input type="radio" name="q11" value="b"> Оқыды</label>
-        <label><input type="radio" name="q11" value="c"> Оқитын</label>
-      </div>
-
-      <div class="question">
-        <p>12. Келер шақты білдіретін дұрыс тіркес:</p>
-        <label><input type="radio" name="q12" value="a"> will come</label>
-        <label><input type="radio" name="q12" value="b"> came</label>
-        <label><input type="radio" name="q12" value="c"> comes</label>
-      </div>
-
-      <div class="question">
-        <p>13. "have" етістігінің "he/she/it" үшін дұрыс формасы:</p>
-        <label><input type="radio" name="q13" value="a"> haves</label>
-        <label><input type="radio" name="q13" value="b"> has</label>
-        <label><input type="radio" name="q13" value="c"> having</label>
-      </div>
-
-      <div class="question">
-        <p>14. Қазақ тілінде тұйық етістікті табыңыз:</p>
-        <label><input type="radio" name="q14" value="a"> бару</label>
-        <label><input type="radio" name="q14" value="b"> барды</label>
-        <label><input type="radio" name="q14" value="c"> барар</label>
-      </div>
-
-      <div class="question">
-        <p>15. "write" етістігінің дұрыс өткен шақ (Past Simple) формасы:</p>
-        <label><input type="radio" name="q15" value="a"> writed</label>
-        <label><input type="radio" name="q15" value="b"> written</label>
-        <label><input type="radio" name="q15" value="c"> wrote</label>
-      </div>
-
-      <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+      <button type="button" onclick="checkVerbsTest()">Нәтижені тексеру</button>
     </form>
 
     <div id="result"></div>
   </div>
 
   <script>
-    function checkQuiz() {
-      const answers = {
-        q1: "b", q2: "a", q3: "c", q4: "a", q5: "b",
-        q6: "b", q7: "a", q8: "c", q9: "b", q10: "c",
-        q11: "a", q12: "a", q13: "b", q14: "a", q15: "c"
-      };
+    const answers = {
+      q1: "b",
+      q2: "b",
+      q3: "a",
+      q4: "a",
+      q5: "a"
+    };
 
+    function checkVerbsTest() {
       let score = 0;
       const total = Object.keys(answers).length;
 
@@ -230,3 +151,7 @@
         window.sendTestResultToWhatsApp("Етістіктер (Verbs)", score, total);
       }
     }
+  </script>
+  <script src="whatsapp_send.js?v=3"></script>
+</body>
+</html>

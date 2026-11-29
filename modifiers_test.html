@@ -2,20 +2,21 @@
 <html lang="kk">
 <head>
   <meta charset="UTF-8">
-  <title>Ағылшын және Қазақ тіліндегі Анықтауыш: Ереже және Тест</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ағылшын және Қазақ тіліндегі Анықтауыштар (Modifiers): Ереже және Тест</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       background-color: #f0f4f8;
       color: #1f2937;
       margin: 0;
-      padding: 30px 15px;
+      padding: 24px 14px;
     }
     .container {
       max-width: 860px;
-      margin: auto;
+      margin: 0 auto;
       background: #ffffff;
-      padding: 30px;
+      padding: 28px;
       border-radius: 12px;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     }
@@ -24,181 +25,113 @@
       margin-top: 0;
     }
     .rule-box {
-      background: #eff6ff;
+      background: #f8fafc;
       border-left: 4px solid #1a56db;
-      padding: 15px 20px;
-      border-radius: 8px;
-      margin-bottom: 25px;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin-bottom: 24px;
     }
     .question {
-      background: #f9fafb;
-      border: 1px solid #e5e7eb;
-      border-radius: 8px;
-      padding: 15px 18px;
-      margin-bottom: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
     }
     .question p {
-      margin: 0 0 10px 0;
       font-weight: bold;
+      margin-bottom: 8px;
     }
     label {
       display: block;
-      margin: 6px 0;
+      margin: 5px 0;
       cursor: pointer;
     }
     button {
       background: #1a56db;
       color: #ffffff;
       border: none;
-      padding: 12px 22px;
-      font-size: 16px;
-      border-radius: 8px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 15px;
       cursor: pointer;
-      margin-top: 10px;
+      margin-right: 10px;
     }
     button:hover {
       background: #1e40af;
     }
     #result {
-      margin-top: 20px;
-      padding: 16px;
-      border-radius: 8px;
-      background: #ecfdf5;
-      border: 1px solid #10b981;
       display: none;
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
       font-size: 16px;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>Анықтауыш (Modifiers) — Қысқаша ереже және Тест</h1>
+    <h1>Анықтауыштар (Modifiers) — Ереже және Тест</h1>
 
     <div class="rule-box">
-      <h2>Негізгі ереже</h2>
-      <p><strong>Анықтауыш</strong> зат есімнің алдында келіп, оның сапасын, түрін, меншігін немесе санын білдіреді. Ағылшын тілінде анықтауыш тұрақты түрде зат есімнің алдында тұрады (<em>a red apple, school teacher</em>), ал қазақ тілінде анықтауыш анықталатын сөздің алдында тұрып, көбіне тәуелденбейді және септелмейді (<em>қызыл алма, мектеп мұғалімі</em>).</p>
+      <h2>Қысқаша салыстырмалы ереже</h2>
+      <p><strong>Ағылшын тілінде:</strong> Анықтауыштар (<em>modifiers</em> — сын есімдер, сілтеу/тәуелдік есімдіктер, артикльдер немесе анықтауыш зат есімдер) көбінесе анықталатын сөздің <strong>алдында</strong> тұрады (мысалы: <em>a smart student, this old book, English grammar</em>). Егер бірнеше сын есім қатар келсе, ретіне назар аударылады (пікір/баға → өлшем → жас → түс → тегі/материалы).</p>
+      <p><strong>Қазақ тілінде:</strong> Анықтауыш та көбіне анықталатын мүшенің <strong>алдында</strong> тұрып, оның сапасын, белгісін, меншігін немесе санын білдіреді (мысалы: <em>ақылды оқушы, мына ескі кітап, ағылшын грамматикасы</em>). Қазақ тілінде анықтауыштар көбіне түрленбей, тұрақты түрде тұрады.</p>
     </div>
 
+    <h2>Тест тапсырмалары</h2>
     <form id="quizForm">
       <div class="question">
-        <p>1. "Қызыл алма" тіркесінің ағылшынша дұрыс нұсқасы қайсы?</p>
-        <label><input type="radio" name="q1" value="a"> apple red</label>
-        <label><input type="radio" name="q1" value="b"> a red apple</label>
-        <label><input type="radio" name="q1" value="c"> red a apple</label>
+        <p>1. Choose the correct order of modifiers: "She bought a ___ dress."</p>
+        <label><input type="radio" name="q1" value="a"> red nice silk</label>
+        <label><input type="radio" name="q1" value="b"> nice red silk</label>
+        <label><input type="radio" name="q1" value="c"> silk nice red</label>
       </div>
 
       <div class="question">
-        <p>2. Ағылшын тілінде анықтауыш болып тұрған сын есім көптеле ме?</p>
-        <label><input type="radio" name="q2" value="a"> Жоқ, көптелмейді</label>
-        <label><input type="radio" name="q2" value="b"> Иә, -s жалғанады</label>
-        <label><input type="radio" name="q2" value="c"> Тек көпше түрде</label>
+        <p>2. Which word modifies the noun in "We read an interesting article"?</p>
+        <label><input type="radio" name="q2" value="a"> read</label>
+        <label><input type="radio" name="q2" value="b"> interesting</label>
+        <label><input type="radio" name="q2" value="c"> article</label>
       </div>
 
       <div class="question">
-        <p>3. "Мектеп мұғалімі" тіркесіндегі анықтауыш сөз қайсы?</p>
-        <label><input type="radio" name="q3" value="a"> мұғалімі</label>
-        <label><input type="radio" name="q3" value="b"> -і</label>
-        <label><input type="radio" name="q3" value="c"> мектеп</label>
+        <p>3. «Жаңа ағылшын сөздігі» тіркесінің дұрыс ағылшынша аудармасы қайсы?</p>
+        <label><input type="radio" name="q3" value="a"> a new English dictionary</label>
+        <label><input type="radio" name="q3" value="b"> an English new dictionary</label>
+        <label><input type="radio" name="q3" value="c"> a dictionary new English</label>
       </div>
 
       <div class="question">
-        <p>4. Ағылшын тілінде бірнеше сын есім қатар келгенде реті қандай болады?</p>
-        <label><input type="radio" name="q4" value="a"> Зат есімнен кейін тұрады</label>
-        <label><input type="radio" name="q4" value="b"> Зат есімнің алдында белгілі ретпен тұрады</label>
-        <label><input type="radio" name="q4" value="c"> Еркін ауыса береді</label>
+        <p>4. Choose the correct demonstrative modifier for plural near objects:</p>
+        <label><input type="radio" name="q4" value="a"> this</label>
+        <label><input type="radio" name="q4" value="b"> these</label>
+        <label><input type="radio" name="q4" value="c"> that</label>
       </div>
 
       <div class="question">
-        <p>5. "Үлкен қара үй" тіркесінің ағылшынша нұсқасын табыңыз:</p>
-        <label><input type="radio" name="q5" value="a"> a big black house</label>
-        <label><input type="radio" name="q5" value="b"> a black big house</label>
-        <label><input type="radio" name="q5" value="c"> big black a house</label>
+        <p>5. Қазақ тілінде «биік тау» тіркесіндегі «биік» сөзі сөйлемнің қандай мүшесі?</p>
+        <label><input type="radio" name="q5" value="a"> Бастауыш</label>
+        <label><input type="radio" name="q5" value="b"> Анықтауыш</label>
+        <label><input type="radio" name="q5" value="c"> Пысықтауыш</label>
       </div>
 
-      <div class="question">
-        <p>6. Қазақ тілінде анықтауыш пен бастауыштың орны қалай?</p>
-        <label><input type="radio" name="q6" value="a"> Анықтауыш соңында тұрады</label>
-        <label><input type="radio" name="q6" value="b"> Екеуінің орны әрдайым бірдей</label>
-        <label><input type="radio" name="q6" value="c"> Анықтауыш анықталатын сөздің алдында тұрады</label>
-      </div>
-
-      <div class="question">
-        <p>7. "Қызықты кітап" тіркесінің дұрыс ағылшыншасы:</p>
-        <label><input type="radio" name="q7" value="a"> an interesting book</label>
-        <label><input type="radio" name="q7" value="b"> a interesting book</label>
-        <label><input type="radio" name="q7" value="c"> interesting an book</label>
-      </div>
-
-      <div class="question">
-        <p>8. Зат есімнің алдында келген анықтауыш зат есімге мысал:</p>
-        <label><input type="radio" name="q8" value="a"> run fast</label>
-        <label><input type="radio" name="q8" value="b"> school bus</label>
-        <label><input type="radio" name="q8" value="c"> very good</label>
-      </div>
-
-      <div class="question">
-        <p>9. Қазақ тілінде ілік септікті анықтауышқа мысал:</p>
-        <label><input type="radio" name="q9" value="a"> жаңа кітап</label>
-        <label><input type="radio" name="q9" value="b"> биік тау</label>
-        <label><input type="radio" name="q9" value="c"> оқушының дәптері</label>
-      </div>
-
-      <div class="question">
-        <p>10. "Тас қабырға" тіркесінің ағылшыншасы:</p>
-        <label><input type="radio" name="q10" value="a"> stone a wall</label>
-        <label><input type="radio" name="q10" value="b"> stone wall</label>
-        <label><input type="radio" name="q10" value="c"> stones wall</label>
-      </div>
-
-      <div class="question">
-        <p>11. "Жаңа дос" тіркесінің дұрыс нұсқасы:</p>
-        <label><input type="radio" name="q11" value="a"> a new friend</label>
-        <label><input type="radio" name="q11" value="b"> new friend a</label>
-        <label><input type="radio" name="q11" value="c"> an new friend</label>
-      </div>
-
-      <div class="question">
-        <p>12. Ағылшын тілінде "an" артиклі ненің алдында қойылады?</p>
-        <label><input type="radio" name="q12" value="a"> Тек көпше сөздің алдында</label>
-        <label><input type="radio" name="q12" value="b"> Тек етістіктің алдында</label>
-        <label><input type="radio" name="q12" value="c"> Дауысты дыбыспен басталатын жекеше сөздің алдында</label>
-      </div>
-
-      <div class="question">
-        <p>13. Қазақ тілінде сын есім анықтауыш септеле ме?</p>
-        <label><input type="radio" name="q13" value="a"> Әрдайым септеледі</label>
-        <label><input type="radio" name="q13" value="b"> Анықтауыш күйінде септелмейді</label>
-        <label><input type="radio" name="q13" value="c"> Тек ілік септікте тұрады</label>
-      </div>
-
-      <div class="question">
-        <p>14. "Кітап дүкені" тіркесінің дұрыс ағылшыншасы:</p>
-        <label><input type="radio" name="q14" value="a"> bookshop</label>
-        <label><input type="radio" name="q14" value="b"> books shop</label>
-        <label><input type="radio" name="q14" value="c"> shop book</label>
-      </div>
-
-      <div class="question">
-        <p>15. "Ағылшын грамматикасы" тіркесінің дұрыс ағылшынша нұсқасы:</p>
-        <label><input type="radio" name="q15" value="a"> grammar English</label>
-        <label><input type="radio" name="q15" value="b"> Englishes grammar</label>
-        <label><input type="radio" name="q15" value="c"> English grammar</label>
-      </div>
-
-      <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
+      <button type="button" onclick="checkModifiersTest()">Нәтижені тексеру</button>
     </form>
 
     <div id="result"></div>
   </div>
 
   <script>
-    function checkQuiz() {
-      const answers = {
-        q1: "b", q2: "a", q3: "c", q4: "b", q5: "a",
-        q6: "c", q7: "a", q8: "b", q9: "c", q10: "b",
-        q11: "a", q12: "c", q13: "b", q14: "a", q15: "c"
-      };
+    const answers = {
+      q1: "b",
+      q2: "b",
+      q3: "a",
+      q4: "b",
+      q5: "b"
+    };
 
+    function checkModifiersTest() {
       let score = 0;
       const total = Object.keys(answers).length;
 
@@ -215,10 +148,10 @@
       resultBox.innerHTML = `<strong>Нәтиже:</strong> ${total} сұрақтың <strong>${score}</strong>-і дұрыс (${percent}%).`;
 
       if (typeof window.sendTestResultToWhatsApp === "function") {
-        window.sendTestResultToWhatsApp("Анықтауыш (Modifiers)", score, total);
+        window.sendTestResultToWhatsApp("Анықтауыштар (Modifiers)", score, total);
       }
     }
   </script>
-  <script src="whatsapp_send.js"></script>
+  <script src="whatsapp_send.js?v=3"></script>
 </body>
 </html>

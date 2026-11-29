@@ -1,406 +1,159 @@
+
+
 <!DOCTYPE html>
 <html lang="kk">
 <head>
-    <meta charset="UTF-8">
-    <title>Ағылшын және Қазақ тіліндегі Баяндауыш: Ереже және Тест</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f4f8;
-            color: #1f2937;
-            margin: 0;
-            padding: 30px 15px;
-        }
-        .container {
-            max-width: 860px;
-            margin: auto;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-        }
-        h1, h2 {
-            color: #1a56db;
-            margin-top: 0;
-        }
-        .nav-top {
-            margin-bottom: 18px;
-        }
-        .nav-top a {
-            color: #1a56db;
-            text-decoration: none;
-            font-weight: bold;
-            margin-right: 16px;
-        }
-        .nav-top a:hover {
-            text-decoration: underline;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 18px 0 24px 0;
-            font-size: 14.5px;
-        }
-        th, td {
-            border: 1px solid #cbd5e1;
-            padding: 10px 12px;
-            text-align: left;
-            vertical-align: top;
-        }
-        th {
-            background-color: #eff6ff;
-            color: #1e3a8a;
-        }
-        .examples-box {
-            background-color: #f8fafc;
-            border-left: 4px solid #1a56db;
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin-bottom: 28px;
-        }
-        .examples-box p {
-            margin: 8px 0;
-            line-height: 1.5;
-        }
-        .question {
-            margin-bottom: 20px;
-            padding-bottom: 14px;
-            border-bottom: 1px solid #e5e7eb;
-        }
-        .question p {
-            font-weight: bold;
-            margin-bottom: 8px;
-        }
-        label {
-            display: block;
-            margin: 5px 0;
-            cursor: pointer;
-        }
-        button {
-            background-color: #1a56db;
-            color: white;
-            border: none;
-            padding: 12px 24px;
-            font-size: 16px;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #1e429f;
-        }
-        #result {
-            margin-top: 24px;
-            padding: 18px;
-            border-radius: 10px;
-            background-color: #eff6ff;
-            font-size: 17px;
-            font-weight: bold;
-            display: none;
-        }
-        .correct {
-            color: #047857;
-        }
-        .wrong {
-            color: #b91c1c;
-        }
-        .explain {
-            font-weight: normal;
-            font-size: 14px;
-            color: #374151;
-            margin-top: 4px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ағылшын және Қазақ тіліндегі Баяндауыштар (Predicates): Ереже және Тест</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #1f2937;
+      margin: 0;
+      padding: 24px 14px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    h1, h2 {
+      color: #1a56db;
+      margin-top: 0;
+    }
+    .rule-box {
+      background: #f8fafc;
+      border-left: 4px solid #1a56db;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+    .question {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .question p {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    label {
+      display: block;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+    button {
+      background: #1a56db;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+    #result {
+      display: none;
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="nav-top">
-            <a href="index.html">← Басты бет</a>
-            <a href="nouns_test.html">Зат есімдер тесті →</a>
-            <a href="verbs_test.html">Етістіктер тесті →</a>
-            <a href="test.html">Жалпы 20 сұрақтық тест →</a>
-        </div>
+  <div class="container">
+    <h1>Баяндауыштар (Predicates) — Ереже және Тест</h1>
 
-        <h1>Ағылшын және Қазақ тіліндегі Баяндауыш</h1>
-        <p>Салыстырмалы ереже және білімді тексеруге арналған 15 сұрақтық жаттығу.</p>
-
-        <h2>Салыстырмалы кесте</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Ерекшелігі</th>
-                    <th>Қазақ тілі</th>
-                    <th>Ағылшын тілі</th>
-                    <th>Назар аударатын тұс</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Орны</strong></td>
-                    <td>Көбіне сөйлемнің соңында (<em>Оқушы сабақ оқып отыр</em>)</td>
-                    <td>Бастауыштан кейін (<em>The student is studying</em>)</td>
-                    <td>Ағылшын сөйлемінде баяндауышты соңына апармаймыз</td>
-                </tr>
-                <tr>
-                    <td><strong>Есімді баяндауыш</strong></td>
-                    <td>Жіктік жалғауымен жасалады (<em>мұғаліммін, дайын</em>)</td>
-                    <td><em>am / is / are / was / were</em> + есім сөз (<em>is a teacher, is ready</em>)</td>
-                    <td>Ағылшында <em>to be</em> байланыстырушы етістігін түсіріп алмаңыз</td>
-                </tr>
-                <tr>
-                    <td><strong>Күрделі түрі</strong></td>
-                    <td><em>Жатыр, отыр, тұр, жүр, болды</em> көмекшілерімен келеді</td>
-                    <td><em>have/has + V3, be + V-ing, will + V1, can + V1</em></td>
-                    <td>Күрделі баяндауышта бірінші бөлік шақ/жаққа бейімделеді</td>
-                </tr>
-                <tr>
-                    <td><strong>Болымсыз түрі</strong></td>
-                    <td><em>-ма/-ме</em> жұрнағы немесе <em>емес</em> сөзі (<em>білмеймін, емес</em>)</td>
-                    <td><em>not</em> / <em>don't, doesn't, didn't, isn't, aren't</em></td>
-                    <td>Болымсыз түрде шақ пен көмекші етістікті дұрыс үйлестіру керек</td>
-                </tr>
-                <tr>
-                    <td><strong>Үйлесуі</strong></td>
-                    <td>Бастауыштың жағы мен санына қарай өзгереді</td>
-                    <td>Бастауышпен жекеше/көпше және жақ бойынша үйлеседі</td>
-                    <td>Көпше бастауышқа көпше баяндауыш (<em>are, have, go</em>) қойылады</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <div class="examples-box">
-            <h2>Салыстыру мысалдары</h2>
-            <p><strong>1.</strong> <em>Оқушылар мәтінді аударып жатыр.</em> → <strong>The students are translating the text.</strong> (Баяндауыш <em>are translating</em> бастауыштан кейін).</p>
-            <p><strong>2.</strong> <em>Бұл тапсырма өте қиын емес.</em> → <strong>This task is not very difficult.</strong> (Есімді баяндауышта <em>is not</em> тұр).</p>
-            <p><strong>3.</strong> <em>Ол ертең Астанаға ұшады.</em> → <strong>She will fly to Astana tomorrow.</strong> (Күрделі баяндауыш <em>will fly</em>).</p>
-        </div>
-
-        <form id="quizForm">
-            <div class="question" id="q1-box">
-                <p>1. "The teacher explains the rule clearly." сөйлеміндегі баяндауыш қайсы?</p>
-                <label><input type="radio" name="q1" value="a"> The teacher</label>
-                <label><input type="radio" name="q1" value="b"> explains the rule clearly</label>
-                <label><input type="radio" name="q1" value="c"> clearly</label>
-            </div>
-
-            <div class="question" id="q2-box">
-                <p>2. "Ол — біздің жаңа мұғаліміміз" сөйлемінің дұрыс ағылшынша нұсқасы:</p>
-                <label><input type="radio" name="q2" value="a"> He is our new teacher.</label>
-                <label><input type="radio" name="q2" value="b"> He our new teacher.</label>
-                <label><input type="radio" name="q2" value="c"> He are our new teacher.</label>
-            </div>
-
-            <div class="question" id="q3-box">
-                <p>3. Қазақ тілінде баяндауыш көбіне сөйлемнің қай жерінде тұрады?</p>
-                <label><input type="radio" name="q3" value="a"> Сөйлемнің соңында</label>
-                <label><input type="radio" name="q3" value="b"> Әрқашан сөйлемнің ең басында</label>
-                <label><input type="radio" name="q3" value="c"> Тек пысықтауыштың алдында</label>
-            </div>
-
-            <div class="question" id="q4-box">
-                <p>4. "Біз жаңа сөздерді қайталадық" сөйлемінің дұрыс аудармасы:</p>
-                <label><input type="radio" name="q4" value="a"> We reviewed the new words.</label>
-                <label><input type="radio" name="q4" value="b"> We the new words reviewed.</label>
-                <label><input type="radio" name="q4" value="c"> Reviewed we the new words.</label>
-            </div>
-
-            <div class="question" id="q5-box">
-                <p>5. Есімді баяндауышта (мысалы: "дайынмын", "мұғалім") ағылшын тілінде қандай етістік қолданылады?</p>
-                <label><input type="radio" name="q5" value="a"> to be (am / is / are / was / were)</label>
-                <label><input type="radio" name="q5" value="b"> to have (have / has)</label>
-                <label><input type="radio" name="q5" value="c"> to do (do / does)</label>
-            </div>
-
-            <div class="question" id="q6-box">
-                <p>6. "They have completed the project." сөйлеміндегі күрделі баяндауышты табыңыз:</p>
-                <label><input type="radio" name="q6" value="a"> They</label>
-                <label><input type="radio" name="q6" value="b"> have completed</label>
-                <label><input type="radio" name="q6" value="c"> the project</label>
-            </div>
-
-            <div class="question" id="q7-box">
-                <p>7. "Кітаптар сөреде тұр" (немесе "сөреде") мағынасындағы дұрыс сөйлем:</p>
-                <label><input type="radio" name="q7" value="a"> The books are on the shelf.</label>
-                <label><input type="radio" name="q7" value="b"> The books is on the shelf.</label>
-                <label><input type="radio" name="q7" value="c"> The books on the shelf.</label>
-            </div>
-
-            <div class="question" id="q8-box">
-                <p>8. "Ол бүгін сабаққа келген жоқ" сөйлемінің дұрыс нұсқасы:</p>
-                <label><input type="radio" name="q8" value="a"> She didn't come to class today.</label>
-                <label><input type="radio" name="q8" value="b"> She no came to class today.</label>
-                <label><input type="radio" name="q8" value="c"> She doesn't came to class today.</label>
-            </div>
-
-            <div class="question" id="q9-box">
-                <p>9. Қазақ тіліндегі "оқып отырмын" күрделі баяндауышы қандай мағынаға жақын?</p>
-                <label><input type="radio" name="q9" value="a"> Іс-әрекеттің үстінде тұрған процеске (I am reading)</label>
-                <label><input type="radio" name="q9" value="b"> Болған істің нәтижесіздігіне</label>
-                <label><input type="radio" name="q9" value="c"> Мезгіл пысықтауышына</label>
-            </div>
-
-            <div class="question" id="q10-box">
-                <p>10. "Біз ертең жаңа бөлімді бастаймыз" сөйлемінің дұрыс баяндауышы:</p>
-                <label><input type="radio" name="q10" value="a"> will start</label>
-                <label><input type="radio" name="q10" value="b"> started</label>
-                <label><input type="radio" name="q10" value="c"> starting</label>
-            </div>
-
-            <div class="question" id="q11-box">
-                <p>11. "Бұл ереже өте түсінікті" сөйлемінің дұрыс ағылшынша нұсқасы:</p>
-                <label><input type="radio" name="q11" value="a"> This rule is very clear.</label>
-                <label><input type="radio" name="q11" value="b"> This rule are very clear.</label>
-                <label><input type="radio" name="q11" value="c"> This rule very clear.</label>
-            </div>
-
-            <div class="question" id="q12-box">
-                <p>12. Ағылшын тілінде баяндауыш бастауышпен қалай үйлеседі?</p>
-                <label><input type="radio" name="q12" value="a"> Жекеше/көпше саны мен жағына қарай үйлеседі</label>
-                <label><input type="radio" name="q12" value="b"> Мүлде өзгермейді</label>
-                <label><input type="radio" name="q12" value="c"> Тек сөйлем соңындағы сөзге қарай өзгереді</label>
-            </div>
-
-            <div class="question" id="q13-box">
-                <p>13. "Оқушылар жаттығуды тез орындады" сөйлемінің дұрыс аудармасы:</p>
-                <label><input type="radio" name="q13" value="a"> The students did the exercise quickly.</label>
-                <label><input type="radio" name="q13" value="b"> The students the exercise did quickly.</label>
-                <label><input type="radio" name="q13" value="c"> Quickly the students exercise did.</label>
-            </div>
-
-            <div class="question" id="q14-box">
-                <p>14. "They are not ready for the test." сөйлеміндегі болымсыз баяндауыш:</p>
-                <label><input type="radio" name="q14" value="a"> are not ready</label>
-                <label><input type="radio" name="q14" value="b"> They</label>
-                <label><input type="radio" name="q14" value="c"> for the test</label>
-            </div>
-
-            <div class="question" id="q15-box">
-                <p>15. "Мен ағылшын тілін жақсы көремін" сөйлемінің дұрыс нұсқасы:</p>
-                <label><input type="radio" name="q15" value="a"> I like English.</label>
-                <label><input type="radio" name="q15" value="b"> I English like.</label>
-                <label><input type="radio" name="q15" value="c"> Like I English.</label>
-            </div>
-
-            <button type="button" onclick="checkQuiz()">Нәтижені тексеру</button>
-        </form>
-
-        <div id="result"></div>
+    <div class="rule-box">
+      <h2>Қысқаша салыстырмалы ереже</h2>
+      <p><strong>Ағылшын тілінде:</strong> Баяндауыш (<em>predicate</em>) бастауыштың іс-әрекетін, күйін немесе белгісін білдіреді және міндетті түрде шақпен, жақпен үйлескен етістіктен тұрады (мысалы: <em>She reads books. They are students.</em>). Ағылшын сөйлемінде баяндауыш түсіп қалмайды.</p>
+      <p><strong>Қазақ тілінде:</strong> Баяндауыш көбінесе сөйлемнің <strong>соңында</strong> тұрып, жіктік жалғаулары арқылы бастауышпен жақ жағынан үйлеседі (мысалы: <em>Ол кітап оқиды. Мен оқушымын.</em>). Баяндауыш етістіктен де, есім сөздерден де (зат есім, сын есім, сан есім) жасала береді.</p>
     </div>
 
-    <script>
-        function checkQuiz() {
-            const answers = {
-                q1: "b", q2: "a", q3: "a", q4: "a", q5: "a",
-                q6: "b", q7: "a", q8: "a", q9: "a", q10: "a",
-                q11: "a", q12: "a", q13: "a", q14: "a", q15: "a"
-            };
+    <h2>Тест тапсырмалары</h2>
+    <form id="quizForm">
+      <div class="question">
+        <p>1. Identify the predicate in: "The students write essays every week."</p>
+        <label><input type="radio" name="q1" value="a"> The students</label>
+        <label><input type="radio" name="q1" value="b"> write essays every week</label>
+        <label><input type="radio" name="q1" value="c"> every week</label>
+      </div>
 
-            const explanations = {
-                q1: "Баяндауыш тобы: explains the rule clearly (негізгі етістік + толықтауыш/пысықтауыш).",
-                q2: "Жекеше 'He' бастауышымен 'is' байланыстырушы етістігі қолданылады.",
-                q3: "Қазақ тілінде баяндауыш көбіне сөйлемнің соңында тұрады.",
-                q4: "Ағылшында баяндауыш (reviewed) бастауыштан кейін тұрады.",
-                q5: "Есімді баяндауышта 'to be' етістігі қолданылады.",
-                q6: "Күрделі баяндауыш: have completed.",
-                q7: "The books көпше түрде тұрғандықтан, 'are' қолданылады.",
-                q8: "Өткен шақтағы болымсыз түр: didn't + бастапқы етістік (come).",
-                q9: "Созылмалы процесті білдіреді (I am reading).",
-                q10: "Келер шақтағы іс-әрекет үшін 'will start' қолданылады.",
-                q11: "Жекеше 'This rule' үшін 'is' қолданылады.",
-                q12: "Баяндауыш бастауыштың жағы мен санына қарай өзгереді.",
-                q13: "Дұрыс сөз тәртібі: The students + did + the exercise + quickly.",
-                q14: "Болымсыз баяндауыш бөлігі: are not ready.",
-                q15: "Дұрыс сөз тәртібі: I + like + English."
-            };
+      <div class="question">
+        <p>2. Which sentence has a linking verb predicate ("to be")?</p>
+        <label><input type="radio" name="q2" value="a"> He runs fast.</label>
+        <label><input type="radio" name="q2" value="b"> She is a teacher.</label>
+        <label><input type="radio" name="q2" value="c"> We play football.</label>
+      </div>
 
-            let score = 0;
-            const total = Object.keys(answers).length;
+      <div class="question">
+        <p>3. «Ол мектепке ерте келді» сөйлеміндегі баяндауыш қайсы?</p>
+        <label><input type="radio" name="q3" value="a"> Ол</label>
+        <label><input type="radio" name="q3" value="b"> мектепке</label>
+        <label><input type="radio" name="q3" value="c"> келді</label>
+      </div>
 
-            for (let key in answers) {
-                const selected = document.querySelector(`input[name="${key}"]:checked`);
-                const box = document.getElementById(`${key}-box`);
-                const oldNote = box.querySelector(".note");
-                if (oldNote) oldNote.remove();
+      <div class="question">
+        <p>4. Choose the correct 3rd person singular predicate in Present Simple:</p>
+        <label><input type="radio" name="q4" value="a"> goes</label>
+        <label><input type="radio" name="q4" value="b"> go</label>
+        <label><input type="radio" name="q4" value="c"> going</label>
+      </div>
 
-                const note = document.createElement("div");
-                note.className = "note";
-                note.style.marginTop = "8px";
-                note.style.fontWeight = "bold";
+      <div class="question">
+        <p>5. «Мен дайынмын» сөйлеміндегі баяндауыш қай сөз табынан жасалған?</p>
+        <label><input type="radio" name="q5" value="a"> Сын есім (жіктік жалғаулы)</label>
+        <label><input type="radio" name="q5" value="b"> Сан есім</label>
+        <label><input type="radio" name="q5" value="c"> Шылау</label>
+      </div>
 
-                if (selected && selected.value === answers[key]) {
-                    score++;
-                    note.classList.add("correct");
-                    note.innerHTML = `✓ Дұрыс!<div class="explain">${explanations[key]}</div>`;
-                } else {
-                    note.classList.add("wrong");
-                    note.innerHTML = `✗ Қате. Дұрыс жауап: ${answers[key].toUpperCase()}<div class="explain">${explanations[key]}</div>`;
-                }
-                box.appendChild(note);
-            }
+      <button type="button" onclick="checkPredicatesTest()">Нәтижені тексеру</button>
+    </form>
 
-            const resultDiv = document.getElementById("result");
-            resultDiv.style.display = "block";
-            resultDiv.textContent = `Нәтиже: ${total} сұрақтың ${score}-еуіне дұрыс жауап берілді.`;
-        }
-    </script>
-</body><div id="grammarAccessModal" style="position:fixed;inset:0;background:rgba(15,23,42,0.88);display:none;align-items:center;justify-content:center;z-index:99999;padding:16px;font-family:sans-serif;">
-  <div style="background:#ffffff;color:#0f172a;max-width:400px;width:100%;padding:24px;border-radius:14px;box-shadow:0 20px 45px rgba(0,0,0,0.35);text-align:center;">
-    <h3 style="margin:0 0 8px;font-size:20px;">Grammar Test</h3>
-    <p style="margin:0 0 16px;font-size:14px;color:#475569;">Тестке кіру үшін құпиясөзді енгізіңіз:</p>
-    <input id="grammarPassInput" type="password" placeholder="Құпиясөз" style="width:100%;box-sizing:border-box;padding:10px 12px;font-size:15px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:12px;" />
-    <button id="grammarPassBtn" type="button" style="width:100%;padding:10px 14px;font-size:15px;font-weight:600;background:#2563eb;color:#ffffff;border:none;border-radius:8px;cursor:pointer;">Кіру</button>
-    <p id="grammarPassError" style="margin:10px 0 0;font-size:13px;color:#dc2626;min-height:18px;"></p>
+    <div id="result"></div>
   </div>
-</div>
 
-<script>
-(function () {
-  var STORAGE_KEY = "grammar_access_ok";
-  var CORRECT_PASS = "GRAMMAR2026";
-  var modal = document.getElementById("grammarAccessModal");
-  var input = document.getElementById("grammarPassInput");
-  var btn = document.getElementById("grammarPassBtn");
-  var err = document.getElementById("grammarPassError");
+  <script>
+    const answers = {
+      q1: "b",
+      q2: "b",
+      q3: "c",
+      q4: "a",
+      q5: "a"
+    };
 
-  function hasAccess() {
-    try {
-      return localStorage.getItem(STORAGE_KEY) === "1";
-    } catch (e) {
-      return false;
+    function checkPredicatesTest() {
+      let score = 0;
+      const total = Object.keys(answers).length;
+
+      for (let key in answers) {
+        const selected = document.querySelector(`input[name="${key}"]:checked`);
+        if (selected && selected.value === answers[key]) {
+          score++;
+        }
+      }
+
+      const percent = Math.round((score / total) * 100);
+      const resultBox = document.getElementById("result");
+      resultBox.style.display = "block";
+      resultBox.innerHTML = `<strong>Нәтиже:</strong> ${total} сұрақтың <strong>${score}</strong>-і дұрыс (${percent}%).`;
+
+      if (typeof window.sendTestResultToWhatsApp === "function") {
+        window.sendTestResultToWhatsApp("Баяндауыштар (Predicates)", score, total);
+      }
     }
-  }
-
-  function grantAccess() {
-    try {
-      localStorage.setItem(STORAGE_KEY, "1");
-    } catch (e) {}
-    if (modal) modal.style.display = "none";
-  }
-
-  function checkPassword() {
-    var val = (input.value || "").trim();
-    if (val === CORRECT_PASS) {
-      err.textContent = "";
-      grantAccess();
-    } else {
-      err.textContent = "Құпиясөз қате. Қайта теріңіз.";
-      input.focus();
-      input.select();
-    }
-  }
-
-  if (!hasAccess()) {
-    if (modal) modal.style.display = "flex";
-    setTimeout(function () {
-      if (input) input.focus();
-    }, 50);
-  }
-
-  if (btn) btn.addEventListener("click", checkPassword);
-  if (input) {
-    input.addEventListener("keydown", function (e) {
-      if (e.key === "Enter") checkPassword();
-    });
-  }
-})();
-</script><script src="whatsapp_send.js"></script>
+  </script>
+  <script src="whatsapp_send.js?v=3"></script>
+</body>
 </html>
