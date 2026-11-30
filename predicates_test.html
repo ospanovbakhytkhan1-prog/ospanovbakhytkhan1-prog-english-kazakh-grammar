@@ -1,159 +1,229 @@
 
-
 <!DOCTYPE html>
 <html lang="kk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ағылшын және Қазақ тіліндегі Баяндауыштар (Predicates): Ереже және Тест</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f0f4f8;
-      color: #1f2937;
-      margin: 0;
-      padding: 24px 14px;
-    }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: #ffffff;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-    }
-    h1, h2 {
-      color: #1a56db;
-      margin-top: 0;
-    }
-    .rule-box {
-      background: #f8fafc;
-      border-left: 4px solid #1a56db;
-      padding: 14px 18px;
-      border-radius: 6px;
-      margin-bottom: 24px;
-    }
-    .question {
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-    .question p {
-      font-weight: bold;
-      margin-bottom: 8px;
-    }
-    label {
-      display: block;
-      margin: 5px 0;
-      cursor: pointer;
-    }
-    button {
-      background: #1a56db;
-      color: #ffffff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 6px;
-      font-size: 15px;
-      cursor: pointer;
-      margin-right: 10px;
-    }
-    button:hover {
-      background: #1e40af;
-    }
-    #result {
-      display: none;
-      margin-top: 20px;
-      padding: 14px 16px;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 8px;
-      font-size: 16px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Баяндауыштар (Predicates) — Ағылшын және Қазақ тілі</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { margin: 0; padding: 16px; background: #eef2f7; color: #1e293b; }
+  .box { max-width: 820px; margin: 0 auto; background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  h1 { font-size: 21px; margin: 0 0 12px; color: #0f172a; }
+  h2 { font-size: 18px; margin: 18px 0 10px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+  .rule-box { background: #f8fafc; border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 8px; margin-bottom: 18px; line-height: 1.55; font-size: 14.5px; }
+  .rule-box p { margin: 0 0 10px; }
+  .rule-box p:last-child { margin-bottom: 0; }
+  .q-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 14px; background: #fafcff; }
+  .q-title { font-weight: bold; margin-bottom: 10px; font-size: 15px; line-height: 1.45; }
+  .opt { display: block; padding: 8px 10px; margin: 5px 0; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; background: #fff; font-size: 14px; }
+  .opt:hover { background: #eff6ff; }
+  .opt input { width: auto; margin-right: 8px; }
+  button { width: 100%; padding: 13px; font-size: 16px; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; margin-top: 8px; }
+  .btn-check { background: #16a34a; color: #fff; }
+  .btn-wa { background: #0284c7; color: #fff; display: none; }
+  #result { margin-top: 18px; padding: 14px; border-radius: 10px; background: #f8fafc; border: 1px solid #cbd5e1; display: none; }
+  .item-ok { color: #15803d; margin: 8px 0; padding: 8px 10px; background: #f0fdf4; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .item-bad { color: #b91c1c; margin: 8px 0; padding: 8px 10px; background: #fef2f2; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .exp-text { display: block; color: #334155; font-size: 13px; margin-top: 4px; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>Баяндауыштар (Predicates) — Ереже және Тест</h1>
+<div class="box">
+  <h1>Баяндауыштар (Predicates) — Ағылшын және Қазақ тілі</h1>
 
-    <div class="rule-box">
-      <h2>Қысқаша салыстырмалы ереже</h2>
-      <p><strong>Ағылшын тілінде:</strong> Баяндауыш (<em>predicate</em>) бастауыштың іс-әрекетін, күйін немесе белгісін білдіреді және міндетті түрде шақпен, жақпен үйлескен етістіктен тұрады (мысалы: <em>She reads books. They are students.</em>). Ағылшын сөйлемінде баяндауыш түсіп қалмайды.</p>
-      <p><strong>Қазақ тілінде:</strong> Баяндауыш көбінесе сөйлемнің <strong>соңында</strong> тұрып, жіктік жалғаулары арқылы бастауышпен жақ жағынан үйлеседі (мысалы: <em>Ол кітап оқиды. Мен оқушымын.</em>). Баяндауыш етістіктен де, есім сөздерден де (зат есім, сын есім, сан есім) жасала береді.</p>
-    </div>
-
-    <h2>Тест тапсырмалары</h2>
-    <form id="quizForm">
-      <div class="question">
-        <p>1. Identify the predicate in: "The students write essays every week."</p>
-        <label><input type="radio" name="q1" value="a"> The students</label>
-        <label><input type="radio" name="q1" value="b"> write essays every week</label>
-        <label><input type="radio" name="q1" value="c"> every week</label>
-      </div>
-
-      <div class="question">
-        <p>2. Which sentence has a linking verb predicate ("to be")?</p>
-        <label><input type="radio" name="q2" value="a"> He runs fast.</label>
-        <label><input type="radio" name="q2" value="b"> She is a teacher.</label>
-        <label><input type="radio" name="q2" value="c"> We play football.</label>
-      </div>
-
-      <div class="question">
-        <p>3. «Ол мектепке ерте келді» сөйлеміндегі баяндауыш қайсы?</p>
-        <label><input type="radio" name="q3" value="a"> Ол</label>
-        <label><input type="radio" name="q3" value="b"> мектепке</label>
-        <label><input type="radio" name="q3" value="c"> келді</label>
-      </div>
-
-      <div class="question">
-        <p>4. Choose the correct 3rd person singular predicate in Present Simple:</p>
-        <label><input type="radio" name="q4" value="a"> goes</label>
-        <label><input type="radio" name="q4" value="b"> go</label>
-        <label><input type="radio" name="q4" value="c"> going</label>
-      </div>
-
-      <div class="question">
-        <p>5. «Мен дайынмын» сөйлеміндегі баяндауыш қай сөз табынан жасалған?</p>
-        <label><input type="radio" name="q5" value="a"> Сын есім (жіктік жалғаулы)</label>
-        <label><input type="radio" name="q5" value="b"> Сан есім</label>
-        <label><input type="radio" name="q5" value="c"> Шылау</label>
-      </div>
-
-      <button type="button" onclick="checkPredicatesTest()">Нәтижені тексеру</button>
-    </form>
-
-    <div id="result"></div>
+  <h2>Қысқаша салыстырмалы ереже</h2>
+  <div class="rule-box">
+    <p><strong>Ағылшын тілінде:</strong> Баяндауыш (<em>predicate</em>) сөйлемдегі бастауыштың іс-әрекетін, күйін немесе белгісін білдіреді және көбіне бастауыштан кейін тұрады. Ол <em>жай етістікті</em> (<em>She sings</em>), <em>күрделі етістікті</em> (<em>has been working, can solve, was written</em>) немесе <em>дәнекер етістік + есім бөлігінен</em> тұратын <em>есімді баяндауыш</em> (<em>is a student, tastes good, became cold</em>) түрінде келеді.</p>
+    <p><strong>Қазақ тілінде:</strong> Баяндауыш сөйлемнің соңында орналасып, ойды тиянақтайды. Ол <em>етістік баяндауыш</em> (<em>оқыды, жазып отыр, келеді</em>) немесе <em>есімді баяндауыш</em> (<em>мұғаліммін, дәрігер, жылы</em>) болуы мүмкін; есімді баяндауыш көбіне жіктік жалғауларымен түрленіп, сөйлемді аяқтайды.</p>
   </div>
 
-  <script>
-    const answers = {
-      q1: "b",
-      q2: "b",
-      q3: "c",
-      q4: "a",
-      q5: "a"
-    };
+  <h2>Тест тапсырмалары (20 сұрақ)</h2>
+  <form id="quizForm"></form>
 
-    function checkPredicatesTest() {
-      let score = 0;
-      const total = Object.keys(answers).length;
+  <button type="button" class="btn-check" onclick="checkQuiz()">Нәтижені тексеру</button>
+  <button type="button" id="waBtn" class="btn-wa" onclick="sendToWhatsApp()">WhatsApp-қа жіберу</button>
 
-      for (let key in answers) {
-        const selected = document.querySelector(`input[name="${key}"]:checked`);
-        if (selected && selected.value === answers[key]) {
-          score++;
-        }
-      }
+  <div id="result"></div>
+</div>
 
-      const percent = Math.round((score / total) * 100);
-      const resultBox = document.getElementById("result");
-      resultBox.style.display = "block";
-      resultBox.innerHTML = `<strong>Нәтиже:</strong> ${total} сұрақтың <strong>${score}</strong>-і дұрыс (${percent}%).`;
+<script>
+const questions = [
+  {
+    q: "1. What is the predicate in the sentence: «The students read books every evening.»?",
+    opts: ["The students", "read books every evening", "every evening", "books"],
+    ans: 1,
+    exp: "Баяндауыш бастауыштың іс-әрекетін білдіреді: мұнда «read books every evening» баяндауыш тобы («read» — негізгі етістік)."
+  },
+  {
+    q: "2. Which word is the simple predicate in: «She sings beautifully.»?",
+    opts: ["She", "sings", "beautifully", "sings beautifully"],
+    ans: 1,
+    exp: "Жай баяндауыш — жақтық формадағы бір етістік («sings»). «Beautifully» — пысықтауыш."
+  },
+  {
+    q: "3. Identify the compound predicate in: «He has been working since morning.»",
+    opts: ["He", "has been working", "since morning", "working since"],
+    ans: 1,
+    exp: "«Has been working» — көмекші және негізгі етістіктен тұратын күрделі етістікті баяндауыш (Present Perfect Continuous)."
+  },
+  {
+    q: "4. Which sentence has a compound nominal predicate (есімді баяндауыш)?",
+    opts: ["They play football.", "Aruzhan is a clever student.", "We bought apples.", "The dog barked loudly."],
+    ans: 1,
+    exp: "«Is a clever student» — дәнекер етістік («is») мен зат есім тіркесінен жасалған есімді баяндауыш."
+  },
+  {
+    q: "5. In «The soup tastes delicious», what type of verb is «tastes»?",
+    opts: ["Linking verb (дәнекер етістік)", "Action verb", "Modal verb", "Auxiliary verb"],
+    ans: 0,
+    exp: "«Taste, look, seem, become, feel» етістіктері бастауыштың белгісін байланыстыратын дәнекер етістік қызметін атқарады."
+  },
+  {
+    q: "6. Қазақ тіліндегі «Мұғалім түсіндірді» сөйлеміндегі баяндауышты табыңыз.",
+    opts: ["Мұғалім", "түсіндірді", "Мұғалім түсіндірді", "Жоқ"],
+    ans: 1,
+    exp: "«Не істеді?» сұрағына жауап беретін «түсіндірді» — етістік баяндауыш."
+  },
+  {
+    q: "7. Қазақ тіліндегі «Ол — дәрігер» сөйлеміндегі баяндауыш қандай сөз табынан жасалған?",
+    opts: ["Етістік", "Зат есім (есімді баяндауыш)", "Үстеу", "Шылау"],
+    ans: 1,
+    exp: "«Кім?» сұрағына жауап беретін «дәрігер» — зат есімнен жасалған есімді баяндауыш."
+  },
+  {
+    q: "8. Choose the correct verb form: «My brother ___ to school every day.»",
+    opts: ["go", "goes", "going", "gone"],
+    ans: 1,
+    exp: "Жекеше 3-жақ («my brother») және тұрақты әрекет («every day») болғандықтан Present Simple-де «goes» қолданылады."
+  },
+  {
+    q: "9. Which part is the predicate in: «The weather became cold yesterday.»?",
+    opts: ["The weather", "became cold", "yesterday", "cold yesterday"],
+    ans: 1,
+    exp: "«Became cold» — дәнекер етістік («became») мен сын есімнен («cold») тұратын есімді баяндауыш."
+  },
+  {
+    q: "10. Identify the predicate in: «We can solve this problem together.»",
+    opts: ["We", "can solve", "this problem", "together"],
+    ans: 1,
+    exp: "Модаль етістік пен етістіктің негізгі формасынан құралған «can solve» — күрделі баяндауыш."
+  },
+  {
+    q: "11. In «The children are sleeping in the room», what is the tense of the predicate?",
+    opts: ["Past Simple", "Present Continuous", "Future Simple", "Present Simple"],
+    ans: 1,
+    exp: "«Are sleeping» (am/is/are + V-ing) — Present Continuous шағындағы баяндауыш."
+  },
+  {
+    q: "12. Which sentence has two predicates for one subject?",
+    opts: ["She woke up and smiled.", "The sun shines brightly.", "I like tea.", "They live in Karaspan."],
+    ans: 0,
+    exp: "Бір бастауышқа («She») қатысты қатар келген екі баяндауыш: «woke up» және «smiled»."
+  },
+  {
+    q: "13. Қазақ тілінде жіктік жалғау арқылы жасалған баяндауышты табыңыз: «Мен оқушымын.»",
+    opts: ["Мен", "оқушымын", "оқушы", "-мын"],
+    ans: 1,
+    exp: "«Оқушымын» — 1-жақ жіктік жалғауы (-мын) жалғанған есімді баяндауыш."
+  },
+  {
+    q: "14. What is the predicate in the passive sentence: «The letter was written by Arman.»?",
+    opts: ["The letter", "was written", "by Arman", "written by"],
+    ans: 1,
+    exp: "Ырықсыз етістегі (Passive Voice) баяндауыш: «was written» (was + V3)."
+  },
+  {
+    q: "15. Choose the correct negative predicate: «They ___ know the answer.»",
+    opts: ["doesn't", "don't", "isn't", "aren't"],
+    ans: 1,
+    exp: "«They» көпше бастауышымен болымсыз баяндауыш «don't know» болып жасалады."
+  },
+  {
+    q: "16. In «He started running quickly», «started running» functions as:",
+    opts: ["Subject", "Compound verbal predicate", "Object", "Adverbial modifier"],
+    ans: 1,
+    exp: "Іс-әрекеттің басталуын білдіретін «started» етістігі мен «running» бірігіп күрделі етістікті баяндауыш құрайды."
+  },
+  {
+    q: "17. Қазақ тілінде «Күн жылы» сөйлеміндегі баяндауыш қай сөз табынан жасалған?",
+    opts: ["Етістік", "Сын есім", "Сан есім", "Есімдік"],
+    ans: 1,
+    exp: "«Қандай?» сұрағына жауап беретін «жылы» — сын есімнен жасалған есімді баяндауыш."
+  },
+  {
+    q: "18. Which word completes the predicate in Future Simple: «Tomorrow we ___ visit our grandparents.»?",
+    opts: ["will", "did", "are", "were"],
+    ans: 0,
+    exp: "Келер шақтағы (Future Simple) баяндауыш «will + V1» формуласымен жасалады: «will visit»."
+  },
+  {
+    q: "19. What is the main difference between a subject (бастауыш) and a predicate (баяндауыш)?",
+    opts: [
+      "Subject names who/what; predicate tells what they do or are",
+      "Subject is always a verb; predicate is always a noun",
+      "There is no difference",
+      "Predicate only comes at the beginning"
+    ],
+    ans: 0,
+    exp: "Бастауыш кім/не екенін атайды, ал баяндауыш сол тұлғаның/заттың іс-әрекетін немесе күйін білдіреді."
+  },
+  {
+    q: "20. Identify the full predicate group in: «The old man has lived here for ten years.»",
+    opts: ["The old man", "has lived here for ten years", "for ten years", "old man"],
+    ans: 1,
+    exp: "«Has lived here for ten years» — баяндауыш («has lived») және оған бағыныңқы мүшелер тобы."
+  }
+];
 
-      if (typeof window.sendTestResultToWhatsApp === "function") {
-        window.sendTestResultToWhatsApp("Баяндауыштар (Predicates)", score, total);
-      }
+const formEl = document.getElementById("quizForm");
+questions.forEach((item, idx) => {
+  const card = document.createElement("div");
+  card.className = "q-card";
+  let html = `<div class="q-title">${item.q}</div>`;
+  item.opts.forEach((opt, oIdx) => {
+    html += `<label class="opt"><input type="radio" name="q${idx}" value="${oIdx}"> ${opt}</label>`;
+  });
+  card.innerHTML = html;
+  formEl.appendChild(card);
+});
+
+function checkQuiz() {
+  let correctCount = 0;
+  let detailsHtml = "";
+
+  questions.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+    const chosenIdx = selected ? Number(selected.value) : -1;
+    const chosenText = chosenIdx >= 0 ? item.opts[chosenIdx] : "Жауап берілмеген";
+    const rightText = item.opts[item.ans];
+    const isRight = chosenIdx === item.ans;
+
+    if (isRight) {
+      correctCount++;
+      detailsHtml += `
+        <div class="item-ok">
+          ✅ ${idx + 1}-сұрақ: Дұрыс (${chosenText})
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    } else {
+      detailsHtml += `
+        <div class="item-bad">
+          ❌ ${idx + 1}-сұрақ: Қате — Сіз: «${chosenText}» | Дұрысы: «${rightText}»
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
     }
-  </script>
-  <script src="whatsapp_send.js?v=3"></script>
+  });
+
+  const percent = Math.round((correctCount / questions.length) * 100);
+  const resEl = document.getElementById("result");
+  resEl.style.display = "block";
+  resEl.innerHTML = `<p><strong>Нәтиже: 20 сұрақтың ${correctCount}-і дұрыс (${percent}%).</strong></p>` + detailsHtml;
+
+  document.getElementById("waBtn").style.display = "block";
+  resEl.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+<script src="whatsapp_send.js"></script>
 </body>
 </html>
