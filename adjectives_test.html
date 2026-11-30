@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сын есімдер және шырайлары (Adjectives & Degrees) — Ағылшын және Қазақ тілі</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { margin: 0; padding: 16px; background: #eef2f7; color: #1e293b; }
+  .box { max-width: 820px; margin: 0 auto; background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  h1 { font-size: 21px; margin: 0 0 12px; color: #0f172a; }
+  h2 { font-size: 18px; margin: 18px 0 10px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+  .rule-box { background: #f8fafc; border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 8px; margin-bottom: 18px; line-height: 1.55; font-size: 14.5px; }
+  .rule-box p { margin: 0 0 10px; }
+  .rule-box p:last-child { margin-bottom: 0; }
+  .q-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 14px; background: #fafcff; }
+  .q-title { font-weight: bold; margin-bottom: 10px; font-size: 15px; line-height: 1.45; }
+  .opt { display: block; padding: 8px 10px; margin: 5px 0; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; background: #fff; font-size: 14px; }
+  .opt:hover { background: #eff6ff; }
+  .opt input { width: auto; margin-right: 8px; }
+  button { width: 100%; padding: 13px; font-size: 16px; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; margin-top: 8px; }
+  .btn-check { background: #16a34a; color: #fff; }
+  .btn-wa { background: #0284c7; color: #fff; display: none; }
+  #result { margin-top: 18px; padding: 14px; border-radius: 10px; background: #f8fafc; border: 1px solid #cbd5e1; display: none; }
+  .item-ok { color: #15803d; margin: 8px 0; padding: 8px 10px; background: #f0fdf4; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .item-bad { color: #b91c1c; margin: 8px 0; padding: 8px 10px; background: #fef2f2; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .exp-text { display: block; color: #334155; font-size: 13px; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Сын есімдер және шырайлары (Adjectives & Degrees) — Ағылшын және Қазақ тілі</h1>
+
+  <h2>Қысқаша салыстырмалы ереже</h2>
+  <div class="rule-box">
+    <p><strong>Ағылшын тілінде:</strong> Сын есімдер (<em>adjectives</em>) сапалық белгіні білдіріп, көбіне зат есімнің алдында немесе дәнекер етістіктен кейін тұрады (<em>a tall boy, the sky is blue</em>). Шырайлары: <em>жай шырай</em> (<em>tall</em>), <em>салыстырмалы шырай</em> (қысқа сөзге <em>-er</em>: <em>taller</em>; көп буынды сөзге <em>more</em>: <em>more interesting</em>) және <em>күшейтпелі шырай</em> (<em>the + -est</em>: <em>the tallest</em>; немесе <em>the most</em>: <em>the most interesting</em>).</p>
+    <p><strong>Қазақ тілінде:</strong> Сын есімдер <em>сапалық</em> (<em>ақ, үлкен, жақсы</em>) және <em>қатыстық</em> (<em>ағаш, қалалық, тарихи</em>) болып бөлінеді. Шырай түрлері: <em>жай шырай</em> (<em>биік</em>), <em>салыстырмалы шырай</em> (<em>-рақ/-рек, -ырақ/-ірек</em>: <em>биігірек</em>), <em>күшейтпелі шырай</em> (буын қайталануы арқылы: <em>қып-қызыл, жап-жарық</em> немесе <em>өте, тым, аса</em> сөздерімен) және <em>асырмалы шырай</em> (<em>ең, нағыз, тіпті</em> сөздерімен: <em>ең биік</em>).</p>
+  </div>
+
+  <h2>Тест тапсырмалары (20 сұрақ)</h2>
+  <form id="quizForm"></form>
+
+  <button type="button" class="btn-check" onclick="checkQuiz()">Нәтижені тексеру</button>
+  <button type="button" id="waBtn" class="btn-wa" onclick="sendToWhatsApp()">WhatsApp-қа жіберу</button>
+
+  <div id="result"></div>
+</div>
+
+<script>
+const questions = [
+  {
+    q: "1. Choose the correct comparative form: «My house is ___ than yours.»",
+    opts: ["big", "bigger", "biggest", "more big"],
+    ans: 1,
+    exp: "Бір буынды жабық буынды «big» сын есімінің салыстырмалы шырайы «-er» жалғанып, «bigger» болады."
+  },
+  {
+    q: "2. This is the ___ book in our school library.",
+    opts: ["more interesting", "most interesting", "interesting", "interestinger"],
+    ans: 1,
+    exp: "Көп буынды «interesting» сөзінің күшейтпелі шырайы «the most + adjective» арқылы жасалады: «the most interesting»."
+  },
+  {
+    q: "3. Choose the irregular comparative of «good»:",
+    opts: ["gooder", "more good", "better", "best"],
+    ans: 2,
+    exp: "«Good» — ерекше түрленетін сын есім: good — better (салыстырмалы) — the best (күшейтпелі)."
+  },
+  {
+    q: "4. Қазақ тіліндегі «жап-жасыл» сөзі қай шырай түріне жатады?",
+    opts: ["Жай шырай", "Салыстырмалы шырай", "Күшейтпелі шырай", "Асырмалы шырай"],
+    ans: 2,
+    exp: "Алдыңғы буыны қосарланып (жап-) келген «жап-жасыл» — күшейтпелі шырай."
+  },
+  {
+    q: "5. Today is ___ than yesterday.",
+    opts: ["cold", "colder", "coldest", "more cold"],
+    ans: 1,
+    exp: "«Than» (қарағанда) сөзі салыстырмалы шырайды көрсетеді: «colder»."
+  },
+  {
+    q: "6. Which is the superlative form of «bad»?",
+    opts: ["badder", "worse", "the worst", "most bad"],
+    ans: 2,
+    exp: "«Bad» сөзінің ерекше шырайлары: bad — worse — the worst."
+  },
+  {
+    q: "7. Қазақ тіліндегі «үлкенірек» сөзіндегі «-ірек» — қандай шырай қосымшасы?",
+    opts: ["Салыстырмалы шырай", "Күшейтпелі шырай", "Асырмалы шырай", "Жай шырай"],
+    ans: 0,
+    exp: "«-рақ/-рек, -ырақ/-ірек» — қазақ тіліндегі салыстырмалы шырай жұрнақтары."
+  },
+  {
+    q: "8. English is ___ than French for me.",
+    opts: ["easy", "easier", "easiest", "more easy"],
+    ans: 1,
+    exp: "Дауыссыздан кейінгі «-y» әрпі «-ier» болып өзгереді: «easier»."
+  },
+  {
+    q: "9. Mount Everest is the ___ mountain in the world.",
+    opts: ["high", "higher", "highest", "most high"],
+    ans: 2,
+    exp: "Әлемдегі ең биік тау туралы айтылғандықтан күшейтпелі шырай «the highest» қолданылады."
+  },
+  {
+    q: "10. Қазақ тіліндегі «ең жақсы» тіркесі қай шырайға жатады?",
+    opts: ["Асырмалы шырай", "Салыстырмалы шырай", "Жай шырай", "Тәуелдік шырай"],
+    ans: 0,
+    exp: "«Ең» күшейткіш үстеуі арқылы жасалған «ең жақсы» — асырмалы шырай."
+  },
+  {
+    q: "11. This exercise is ___ than the previous one.",
+    opts: ["more difficult", "most difficult", "difficulter", "difficult"],
+    ans: 0,
+    exp: "Көп буынды «difficult» сөзінің салыстырмалы шырайы «more difficult» болып жасалады."
+  },
+  {
+    q: "12. Aruzhan is as ___ as her sister.",
+    opts: ["tall", "taller", "tallest", "more tall"],
+    ans: 0,
+    exp: "«As ... as» (соншалықты ... сияқты) теңдік салыстыру құрылымында сын есімнің жай түрі («tall») қолданылады."
+  },
+  {
+    q: "13. Choose the correct sentence:",
+    opts: [
+      "He is the most smart boy.",
+      "He is the smartest boy.",
+      "He is more smartest boy.",
+      "He is smart boy than me."
+    ],
+    ans: 1,
+    exp: "Қысқа «smart» сын есімінің күшейтпелі шырайы «the smartest» болады."
+  },
+  {
+    q: "14. Қазақ тіліндегі «қатыстық сын есімді» табыңыз:",
+    opts: ["ақ", "жаман", "қалалық", "қызыл"],
+    ans: 2,
+    exp: "«Қалалық» (-лық жұрнағы арқылы зат есімнен жасалған) — қатыстық сын есім; ал ақ, жаман, қызыл — сапалық сын есімдер."
+  },
+  {
+    q: "15. Winter in the north is ___ than in Karaspan.",
+    opts: ["colder", "coldest", "more cold", "cold"],
+    ans: 0,
+    exp: "Екі аймақты салыстырғанда («than») «colder» қолданылады."
+  },
+  {
+    q: "16. That was the ___ day of my life.",
+    opts: ["happier", "happiest", "more happy", "happy"],
+    ans: 1,
+    exp: "«The happiest» — «happy» сөзінің күшейтпелі шырайы (-y → -iest)."
+  },
+  {
+    q: "17. «Little» сын есімінің салыстырмалы шырайы қайсысы?",
+    opts: ["littler", "less", "least", "more little"],
+    ans: 1,
+    exp: "Мөлшер/көлем мағынасындағы «little» сөзінің салыстырмалы шырайы — «less»."
+  },
+  {
+    q: "18. Қазақ тіліндегі «аппақ» сөзі қалай жасалған?",
+    opts: ["Сапалық сын есімнің күшейтпелі шырайы", "Етістік", "Сан есім", "Үстеу"],
+    ans: 0,
+    exp: "«Ақ» сын есімінің бірінші буыны қосарланып (ап- + ақ) күшейтпелі шырай жасаған."
+  },
+  {
+    q: "19. Which option is correct: «This car is ___ expensive than that one.»?",
+    opts: ["more", "most", "much", "very"],
+    ans: 0,
+    exp: "«More expensive than» — көп буынды сын есімнің салыстырмалы шырайы."
+  },
+  {
+    q: "20. Choose the correct superlative: «She is the ___ student in the class.»",
+    opts: ["better", "best", "good", "well"],
+    ans: 1,
+    exp: "Сыныптағы ең үздік оқушы туралы айтқанда «good» сын есімінің күшейтпелі шырайы «the best» қолданылады."
+  }
+];
+
+const formEl = document.getElementById("quizForm");
+questions.forEach((item, idx) => {
+  const card = document.createElement("div");
+  card.className = "q-card";
+  let html = `<div class="q-title">${item.q}</div>`;
+  item.opts.forEach((opt, oIdx) => {
+    html += `<label class="opt"><input type="radio" name="q${idx}" value="${oIdx}"> ${opt}</label>`;
+  });
+  card.innerHTML = html;
+  formEl.appendChild(card);
+});
+
+function checkQuiz() {
+  let correctCount = 0;
+  let detailsHtml = "";
+
+  questions.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+    const chosenIdx = selected ? Number(selected.value) : -1;
+    const chosenText = chosenIdx >= 0 ? item.opts[chosenIdx] : "Жауап берілмеген";
+    const rightText = item.opts[item.ans];
+    const isRight = chosenIdx === item.ans;
+
+    if (isRight) {
+      correctCount++;
+      detailsHtml += `
+        <div class="item-ok">
+          ✅ ${idx + 1}-сұрақ: Дұрыс (${chosenText})
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    } else {
+      detailsHtml += `
+        <div class="item-bad">
+          ❌ ${idx + 1}-сұрақ: Қате — Сіз: «${chosenText}» | Дұрысы: «${rightText}»
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    }
+  });
+
+  const percent = Math.round((correctCount / questions.length) * 100);
+  const resEl = document.getElementById("result");
+  resEl.style.display = "block";
+  resEl.innerHTML = `<p><strong>Нәтиже: 20 сұрақтың ${correctCount}-і дұрыс (${percent}%).</strong></p>` + detailsHtml;
+
+  document.getElementById("waBtn").style.display = "block";
+  resEl.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+<script src="whatsapp_send.js"></script>
