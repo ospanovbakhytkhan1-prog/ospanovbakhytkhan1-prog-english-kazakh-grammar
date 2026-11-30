@@ -1,157 +1,228 @@
 <!DOCTYPE html>
 <html lang="kk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ағылшын және Қазақ тіліндегі Анықтауыштар (Modifiers): Ереже және Тест</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f0f4f8;
-      color: #1f2937;
-      margin: 0;
-      padding: 24px 14px;
-    }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: #ffffff;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-    }
-    h1, h2 {
-      color: #1a56db;
-      margin-top: 0;
-    }
-    .rule-box {
-      background: #f8fafc;
-      border-left: 4px solid #1a56db;
-      padding: 14px 18px;
-      border-radius: 6px;
-      margin-bottom: 24px;
-    }
-    .question {
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-    .question p {
-      font-weight: bold;
-      margin-bottom: 8px;
-    }
-    label {
-      display: block;
-      margin: 5px 0;
-      cursor: pointer;
-    }
-    button {
-      background: #1a56db;
-      color: #ffffff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 6px;
-      font-size: 15px;
-      cursor: pointer;
-      margin-right: 10px;
-    }
-    button:hover {
-      background: #1e40af;
-    }
-    #result {
-      display: none;
-      margin-top: 20px;
-      padding: 14px 16px;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 8px;
-      font-size: 16px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Анықтауыштар (Modifiers) — Ағылшын және Қазақ тілі</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { margin: 0; padding: 16px; background: #eef2f7; color: #1e293b; }
+  .box { max-width: 820px; margin: 0 auto; background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  h1 { font-size: 21px; margin: 0 0 12px; color: #0f172a; }
+  h2 { font-size: 18px; margin: 18px 0 10px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+  .rule-box { background: #f8fafc; border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 8px; margin-bottom: 18px; line-height: 1.55; font-size: 14.5px; }
+  .rule-box p { margin: 0 0 10px; }
+  .rule-box p:last-child { margin-bottom: 0; }
+  .q-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 14px; background: #fafcff; }
+  .q-title { font-weight: bold; margin-bottom: 10px; font-size: 15px; line-height: 1.45; }
+  .opt { display: block; padding: 8px 10px; margin: 5px 0; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; background: #fff; font-size: 14px; }
+  .opt:hover { background: #eff6ff; }
+  .opt input { width: auto; margin-right: 8px; }
+  button { width: 100%; padding: 13px; font-size: 16px; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; margin-top: 8px; }
+  .btn-check { background: #16a34a; color: #fff; }
+  .btn-wa { background: #0284c7; color: #fff; display: none; }
+  #result { margin-top: 18px; padding: 14px; border-radius: 10px; background: #f8fafc; border: 1px solid #cbd5e1; display: none; }
+  .item-ok { color: #15803d; margin: 8px 0; padding: 8px 10px; background: #f0fdf4; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .item-bad { color: #b91c1c; margin: 8px 0; padding: 8px 10px; background: #fef2f2; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .exp-text { display: block; color: #334155; font-size: 13px; margin-top: 4px; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>Анықтауыштар (Modifiers) — Ереже және Тест</h1>
+<div class="box">
+  <h1>Анықтауыштар (Modifiers) — Ағылшын және Қазақ тілі</h1>
 
-    <div class="rule-box">
-      <h2>Қысқаша салыстырмалы ереже</h2>
-      <p><strong>Ағылшын тілінде:</strong> Анықтауыштар (<em>modifiers</em> — сын есімдер, сілтеу/тәуелдік есімдіктер, артикльдер немесе анықтауыш зат есімдер) көбінесе анықталатын сөздің <strong>алдында</strong> тұрады (мысалы: <em>a smart student, this old book, English grammar</em>). Егер бірнеше сын есім қатар келсе, ретіне назар аударылады (пікір/баға → өлшем → жас → түс → тегі/материалы).</p>
-      <p><strong>Қазақ тілінде:</strong> Анықтауыш та көбіне анықталатын мүшенің <strong>алдында</strong> тұрып, оның сапасын, белгісін, меншігін немесе санын білдіреді (мысалы: <em>ақылды оқушы, мына ескі кітап, ағылшын грамматикасы</em>). Қазақ тілінде анықтауыштар көбіне түрленбей, тұрақты түрде тұрады.</p>
-    </div>
-
-    <h2>Тест тапсырмалары</h2>
-    <form id="quizForm">
-      <div class="question">
-        <p>1. Choose the correct order of modifiers: "She bought a ___ dress."</p>
-        <label><input type="radio" name="q1" value="a"> red nice silk</label>
-        <label><input type="radio" name="q1" value="b"> nice red silk</label>
-        <label><input type="radio" name="q1" value="c"> silk nice red</label>
-      </div>
-
-      <div class="question">
-        <p>2. Which word modifies the noun in "We read an interesting article"?</p>
-        <label><input type="radio" name="q2" value="a"> read</label>
-        <label><input type="radio" name="q2" value="b"> interesting</label>
-        <label><input type="radio" name="q2" value="c"> article</label>
-      </div>
-
-      <div class="question">
-        <p>3. «Жаңа ағылшын сөздігі» тіркесінің дұрыс ағылшынша аудармасы қайсы?</p>
-        <label><input type="radio" name="q3" value="a"> a new English dictionary</label>
-        <label><input type="radio" name="q3" value="b"> an English new dictionary</label>
-        <label><input type="radio" name="q3" value="c"> a dictionary new English</label>
-      </div>
-
-      <div class="question">
-        <p>4. Choose the correct demonstrative modifier for plural near objects:</p>
-        <label><input type="radio" name="q4" value="a"> this</label>
-        <label><input type="radio" name="q4" value="b"> these</label>
-        <label><input type="radio" name="q4" value="c"> that</label>
-      </div>
-
-      <div class="question">
-        <p>5. Қазақ тілінде «биік тау» тіркесіндегі «биік» сөзі сөйлемнің қандай мүшесі?</p>
-        <label><input type="radio" name="q5" value="a"> Бастауыш</label>
-        <label><input type="radio" name="q5" value="b"> Анықтауыш</label>
-        <label><input type="radio" name="q5" value="c"> Пысықтауыш</label>
-      </div>
-
-      <button type="button" onclick="checkModifiersTest()">Нәтижені тексеру</button>
-    </form>
-
-    <div id="result"></div>
+  <h2>Қысқаша салыстырмалы ереже</h2>
+  <div class="rule-box">
+    <p><strong>Ағылшын тілінде:</strong> Анықтауыштар (<em>modifiers</em>) — зат есімнің немесе есімдіктің алдында (кейде кейін) тұрып, оның сапасын, белгісін, меншігін немесе санын нақтылайтын сөздер мен тіркестер (сын есімдер, сілтеу/тәуелдік есімдіктер, артикльдер, анықтауыш зат есімдер). Бірнеше сын есім қатар келсе, көбіне белгілі тәртіп сақталады: <em>пікір/баға → өлшем → жас → түс → тек/материал</em> (мысалы: <em>a nice small old red silk dress</em>).</p>
+    <p><strong>Қазақ тілінде:</strong> Анықтауыш анықталатын мүшенің (көбіне бастауыш немесе толықтауыштың) алдында тұрып, оның сапасын, сынын, көлемін, түсін немесе меншігін білдіреді. Қазақ тілінде анықтауыш көбіне түрленбей (септелмей, жіктелмей), қатаң түрде анықталатын сөздің алдында тұрады (мысалы: <em>ақылды оқушы, суық су, үлкен ауыл</em>).</p>
   </div>
 
-  <script>
-    const answers = {
-      q1: "b",
-      q2: "b",
-      q3: "a",
-      q4: "b",
-      q5: "b"
-    };
+  <h2>Тест тапсырмалары (20 сұрақ)</h2>
+  <form id="quizForm"></form>
 
-    function checkModifiersTest() {
-      let score = 0;
-      const total = Object.keys(answers).length;
+  <button type="button" class="btn-check" onclick="checkQuiz()">Нәтижені тексеру</button>
+  <button type="button" id="waBtn" class="btn-wa" onclick="sendToWhatsApp()">WhatsApp-қа жіберу</button>
 
-      for (let key in answers) {
-        const selected = document.querySelector(`input[name="${key}"]:checked`);
-        if (selected && selected.value === answers[key]) {
-          score++;
-        }
-      }
+  <div id="result"></div>
+</div>
 
-      const percent = Math.round((score / total) * 100);
-      const resultBox = document.getElementById("result");
-      resultBox.style.display = "block";
-      resultBox.innerHTML = `<strong>Нәтиже:</strong> ${total} сұрақтың <strong>${score}</strong>-і дұрыс (${percent}%).`;
+<script>
+const questions = [
+  {
+    q: "1. Choose the correct order of modifiers: «She bought a ___ dress.»",
+    opts: ["red nice silk", "nice red silk", "silk nice red", "red silk nice"],
+    ans: 1,
+    exp: "Анықтауыштар ретінде алдымен пікір/баға («nice»), сосын түс («red»), ең соңында материал («silk») тұрады: «nice red silk»."
+  },
+  {
+    q: "2. Which word modifies the noun «article» in: «We read an interesting article.»?",
+    opts: ["read", "interesting", "we", "article"],
+    ans: 1,
+    exp: "«Interesting» (қызықты) — «article» зат есімінің белгісін білдіретін анықтауыш."
+  },
+  {
+    q: "3. Қазақ тіліндегі «жаңа кітап» тіркесіндегі анықтауышты табыңыз.",
+    opts: ["жаңа", "кітап", "жаңа кітап", "жоқ"],
+    ans: 0,
+    exp: "«Қандай?» сұрағына жауап беретін «жаңа» сөзі «кітап» зат есімінің сапалық белгісін білдіретін анықтауыш."
+  },
+  {
+    q: "4. Choose the correct order: «He has a ___ table.»",
+    opts: ["wooden big round", "big round wooden", "round big wooden", "wooden round big"],
+    ans: 1,
+    exp: "Тәртіп бойынша: өлшем («big») → пішін/күй («round») → материал («wooden»): «big round wooden»."
+  },
+  {
+    q: "5. Which word acts as a noun modifier (анықтауыш зат есім) in: «English grammar is interesting.»?",
+    opts: ["English", "grammar", "is", "interesting"],
+    ans: 0,
+    exp: "«English» сөзі «grammar» зат есімінің алдында тұрып, оның қай тілге қатысты екенін білдіретін анықтауыш."
+  },
+  {
+    q: "6. Choose the correct order: «They live in a ___ house.»",
+    opts: ["new small", "small new", "newly small", "smalls new"],
+    ans: 1,
+    exp: "Өлшем («small») әдетте жас/жаңалықтан («new») бұрын тұрады: «a small new house»."
+  },
+  {
+    q: "7. Қазақ тіліндегі «биік тау» тіркесінде анықтауыш анықталатын сөзге қалай байланысқан?",
+    opts: ["Қабысу арқылы (түрленбей алдында тұр)", "Жіктелу арқылы", "Көптік жалғаумен", "Септік жалғаумен"],
+    ans: 0,
+    exp: "Қазақ тілінде анықтауыш («биік») анықталатын сөздің («тау») алдында қосымшасыз, қабыса байланысып тұрады."
+  },
+  {
+    q: "8. Identify the modifier in: «My younger brother likes football.»",
+    opts: ["younger", "likes", "football", "is"],
+    ans: 0,
+    exp: "«Younger» (кіші / жасы кішірек) — «brother» зат есімін анықтайтын салыстырмалы шырайдағы анықтауыш."
+  },
+  {
+    q: "9. Choose the correct order: «She wore a ___ hat.»",
+    opts: ["black cotton nice", "nice black cotton", "cotton black nice", "nice cotton black"],
+    ans: 1,
+    exp: "Реңк/баға («nice») → түс («black») → материал («cotton»): «a nice black cotton hat»."
+  },
+  {
+    q: "10. In «An old man sat on the bench», what is «old»?",
+    opts: ["Predicate", "Modifier (анықтауыш)", "Subject", "Verb"],
+    ans: 1,
+    exp: "«Old» — «man» зат есімінің жас ерекшелігін білдіретін анықтауыш."
+  },
+  {
+    q: "11. Қазақ тіліндегі «көк аспан» тіркесіндегі «көк» қандай қызметте тұр?",
+    opts: ["Бастауыш", "Анықтауыш", "Баяндауыш", "Толықтауыш"],
+    ans: 1,
+    exp: "«Қандай аспан?» — «көк аспан». «Көк» сөзі түс белгісін білдіретін анықтауыш."
+  },
+  {
+    q: "12. Choose the correct phrase:",
+    opts: ["a French old film", "an old French film", "a film old French", "an French film old"],
+    ans: 1,
+    exp: "Жас («old») ұлт/тектен («French») бұрын келеді: «an old French film»."
+  },
+  {
+    q: "13. Which sentence contains a possessive modifier (тәуелдік анықтауыш)?",
+    opts: ["Our school is in Karaspan.", "The sun is bright.", "Birds fly high.", "Water is cold."],
+    ans: 0,
+    exp: "«Our» (біздің) — «school» зат есімінің кімге тиесілі екенін көрсететін анықтауыш."
+  },
+  {
+    q: "14. Choose the correct order: «We bought two ___ apples.»",
+    opts: ["red big", "big red", "redly big", "bigs red"],
+    ans: 1,
+    exp: "Өлшем («big») түстен («red») бұрын тұрады: «two big red apples»."
+  },
+  {
+    q: "15. Қазақ тіліндегі «екінші орын» тіркесіндегі «екінші» қандай сөз табы және қандай мүше?",
+    opts: ["Реттік сан есім — анықтауыш", "Етістік — баяндауыш", "Есімдік — толықтауыш", "Шылау"],
+    ans: 0,
+    exp: "«Екінші» — реттік сан есім, сөйлемде «орын» сөзінің ретін білдіретін анықтауыш."
+  },
+  {
+    q: "16. In «A tall building stood near the river», which word is the modifier?",
+    opts: ["tall", "stood", "river", "near"],
+    ans: 0,
+    exp: "«Tall» (биік) — «building» зат есімінің биіктігін білдіретін анықтауыш."
+  },
+  {
+    q: "17. Choose the correct order: «He has a ___ car.»",
+    opts: ["fast expensive sports", "expensive fast sports", "sports expensive fast", "fast sports expensive"],
+    ans: 1,
+    exp: "Пікір/баға («expensive») → сапа/жылдамдық («fast») → мақсат/түр («sports»): «an expensive fast sports car»."
+  },
+  {
+    q: "18. Which word modifies «tea» in: «Would you like some hot tea?»?",
+    opts: ["would", "like", "hot", "you"],
+    ans: 2,
+    exp: "«Hot» (ыстық) — «tea» зат есімінің белгісін білдіретін анықтауыш."
+  },
+  {
+    q: "19. Ағылшын және қазақ тілдеріндегі анықтауыштың ортақ қызметі қандай?",
+    opts: [
+      "Заттың/ұғымның белгісін, сапасын немесе ерекшелігін нақтылау",
+      "Сөйлемнің соңында тек шақ жалғауын жалғау",
+      "Тек іс-әрекеттің уақытын көрсету",
+      "Сөйлемді сұраулы ету"
+    ],
+    ans: 0,
+    exp: "Екі тілде де анықтауыш зат есімнің сапасын, белгісін немесе ерекшелігін нақтылап айту үшін қолданылады."
+  },
+  {
+    q: "20. Choose the correct order: «She gave me a ___ bag.»",
+    opts: ["leather brown small", "small brown leather", "brown small leather", "small leather brown"],
+    ans: 1,
+    exp: "Өлшем («small») → түс («brown») → материал («leather»): «a small brown leather bag»."
+  }
+];
 
-      if (typeof window.sendTestResultToWhatsApp === "function") {
-        window.sendTestResultToWhatsApp("Анықтауыштар (Modifiers)", score, total);
-      }
+const formEl = document.getElementById("quizForm");
+questions.forEach((item, idx) => {
+  const card = document.createElement("div");
+  card.className = "q-card";
+  let html = `<div class="q-title">${item.q}</div>`;
+  item.opts.forEach((opt, oIdx) => {
+    html += `<label class="opt"><input type="radio" name="q${idx}" value="${oIdx}"> ${opt}</label>`;
+  });
+  card.innerHTML = html;
+  formEl.appendChild(card);
+});
+
+function checkQuiz() {
+  let correctCount = 0;
+  let detailsHtml = "";
+
+  questions.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+    const chosenIdx = selected ? Number(selected.value) : -1;
+    const chosenText = chosenIdx >= 0 ? item.opts[chosenIdx] : "Жауап берілмеген";
+    const rightText = item.opts[item.ans];
+    const isRight = chosenIdx === item.ans;
+
+    if (isRight) {
+      correctCount++;
+      detailsHtml += `
+        <div class="item-ok">
+          ✅ ${idx + 1}-сұрақ: Дұрыс (${chosenText})
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    } else {
+      detailsHtml += `
+        <div class="item-bad">
+          ❌ ${idx + 1}-сұрақ: Қате — Сіз: «${chosenText}» | Дұрысы: «${rightText}»
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
     }
-  </script>
-  <script src="whatsapp_send.js?v=3"></script>
+  });
+
+  const percent = Math.round((correctCount / questions.length) * 100);
+  const resEl = document.getElementById("result");
+  resEl.style.display = "block";
+  resEl.innerHTML = `<p><strong>Нәтиже: 20 сұрақтың ${correctCount}-і дұрыс (${percent}%).</strong></p>` + detailsHtml;
+
+  document.getElementById("waBtn").style.display = "block";
+  resEl.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+<script src="whatsapp_send.js"></script>
 </body>
 </html>
