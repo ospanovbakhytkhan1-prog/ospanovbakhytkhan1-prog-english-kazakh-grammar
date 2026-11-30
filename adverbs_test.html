@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Үстеулер (Adverbs) — Ағылшын және Қазақ тілі</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { margin: 0; padding: 16px; background: #eef2f7; color: #1e293b; }
+  .box { max-width: 820px; margin: 0 auto; background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  h1 { font-size: 21px; margin: 0 0 12px; color: #0f172a; }
+  h2 { font-size: 18px; margin: 18px 0 10px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+  .rule-box { background: #f8fafc; border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 8px; margin-bottom: 18px; line-height: 1.55; font-size: 14.5px; }
+  .rule-box p { margin: 0 0 10px; }
+  .rule-box p:last-child { margin-bottom: 0; }
+  .q-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 14px; background: #fafcff; }
+  .q-title { font-weight: bold; margin-bottom: 10px; font-size: 15px; line-height: 1.45; }
+  .opt { display: block; padding: 8px 10px; margin: 5px 0; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; background: #fff; font-size: 14px; }
+  .opt:hover { background: #eff6ff; }
+  .opt input { width: auto; margin-right: 8px; }
+  button { width: 100%; padding: 13px; font-size: 16px; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; margin-top: 8px; }
+  .btn-check { background: #16a34a; color: #fff; }
+  .btn-wa { background: #0284c7; color: #fff; display: none; }
+  #result { margin-top: 18px; padding: 14px; border-radius: 10px; background: #f8fafc; border: 1px solid #cbd5e1; display: none; }
+  .item-ok { color: #15803d; margin: 8px 0; padding: 8px 10px; background: #f0fdf4; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .item-bad { color: #b91c1c; margin: 8px 0; padding: 8px 10px; background: #fef2f2; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .exp-text { display: block; color: #334155; font-size: 13px; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Үстеулер (Adverbs) — Ағылшын және Қазақ тілі</h1>
+
+  <h2>Қысқаша салыстырмалы ереже</h2>
+  <div class="rule-box">
+    <p><strong>Ағылшын тілінде:</strong> Үстеулер (<em>adverbs</em>) етістіктің, сын есімнің немесе басқа үстеудің қалай, қашан, қайда немесе қаншалықты дәрежеде орындалатынын білдіреді (<em>quickly, yesterday, here, very, always</em>). Көптеген сын есімге <em>-ly</em> жалғау арқылы жасалады (<em>slow → slowly</em>), бірақ <em>fast, hard, late, early, well</em> сияқты ерекше немесе формасы бөлек үстеулер де бар.</p>
+    <p><strong>Қазақ тілінде:</strong> Үстеу іс-әрекеттің мезгілін, мекенін, сынын, бейнесін, мөлшерін, мақсатын немесе себебін білдіретін түрленбейтін сөз табы (<em>кеше, ертең, төмен, әрең, тез, бірден, әдейі</em>). Ол баяндауыштың алдында тұрып, көбіне пысықтауыш қызметін атқарады.</p>
+  </div>
+
+  <h2>Тест тапсырмалары (20 сұрақ)</h2>
+  <form id="quizForm"></form>
+
+  <button type="button" class="btn-check" onclick="checkQuiz()">Нәтижені тексеру</button>
+  <button type="button" id="waBtn" class="btn-wa" onclick="sendToWhatsApp()">WhatsApp-қа жіберу</button>
+
+  <div id="result"></div>
+</div>
+
+<script>
+const questions = [
+  {
+    q: "1. Choose the correct adverb: «She speaks English ___ .»",
+    opts: ["fluent", "fluently", "fluency", "more fluent"],
+    ans: 1,
+    exp: "«Speaks» етістігін сипаттау үшін сын есім емес («fluent»), үстеу («fluently») қолданылады."
+  },
+  {
+    q: "2. Which word is an adverb of frequency (жиілік үстеуі)?",
+    opts: ["always", "table", "green", "quickly"],
+    ans: 0,
+    exp: "«Always» (әрқашан) — іс-әрекеттің қаншалықты жиі болатынын білдіретін жиілік үстеуі."
+  },
+  {
+    q: "3. Қазақ тіліндегі «Кеше біз серуендедік» сөйлеміндегі «кеше» — қандай үстеу?",
+    opts: ["Мезгіл үстеуі", "Мекен үстеуі", "Себеп үстеуі", "Мақсат үстеуі"],
+    ans: 0,
+    exp: "«Қашан?» сұрағына жауап беретін «кеше» — мезгіл үстеуі."
+  },
+  {
+    q: "4. He runs very ___ .",
+    opts: ["fast", "fastly", "fasterly", "most fastly"],
+    ans: 0,
+    exp: "«Fast» сөзінің үстеу түрі де «fast» («fastly» деген сөз жоқ)."
+  },
+  {
+    q: "5. The tea is ___ hot to drink right now.",
+    opts: ["too", "to", "two", "many"],
+    ans: 0,
+    exp: "«Too hot» — шамадан тыс ыстық екенін білдіретін үстеу («too»)."
+  },
+  {
+    q: "6. Қазақ тіліндегі «төмен, жоғары, ілгері» сөздері қай үстеу тобына жатады?",
+    opts: ["Мекен үстеуі", "Мезгіл үстеуі", "Сын-бейне үстеуі", "Мөлшер үстеуі"],
+    ans: 0,
+    exp: "«Қайда?» сұрағына жауап беретін бұл сөздер — мекен үстеулері."
+  },
+  {
+    q: "7. Choose the correct adverb form of «good»:",
+    opts: ["goodly", "well", "betterly", "good"],
+    ans: 1,
+    exp: "«Good» сын есіміне сәйкес үстеу — «well» (жақсы)."
+  },
+  {
+    q: "8. They arrived ___ for the first lesson.",
+    opts: ["lately", "late", "laterly", "more late"],
+    ans: 1,
+    exp: "Уақытқа байланысты «кеш» мағынасындағы үстеу — «late» (ал «lately» — «соңғы кездері»)."
+  },
+  {
+    q: "9. I ___ forget to lock the door.",
+    opts: ["never", "ever", "yet", "ago"],
+    ans: 0,
+    exp: "«Never» (ешқашан) — іс-әрекеттің болмайтынын көрсететін үстеу."
+  },
+  {
+    q: "10. Қазақ тіліндегі «әрең, тез, бірден» сөздері қандай үстеу?",
+    opts: ["Сын-бейне үстеуі", "Мекен үстеуі", "Мезгіл үстеуі", "Сұрау есімдігі"],
+    ans: 0,
+    exp: "«Қалай? Қалайша?» сұрақтарына жауап беретін «әрең, тез, бірден» — сын-бейне үстеулері."
+  },
+  {
+    q: "11. Please drive ___ near the school.",
+    opts: ["careful", "carefully", "care", "carefulness"],
+    ans: 1,
+    exp: "«Drive» етістігінің орындалу тәсілін («абайлап») білдіретін үстеу — «carefully»."
+  },
+  {
+    q: "12. Where is Aruzhan? She went ___ .",
+    opts: ["outside", "out", "outdoors", "Any of these can fit in context"],
+    ans: 3,
+    exp: "Мәтінмәтінге қарай «outside» (сыртқа/сыртта) немесе «out» (сыртқа) үстеулері орынды қолданылады."
+  },
+  {
+    q: "13. He works ___ every day to achieve his goal.",
+    opts: ["hard", "hardly", "harder", "hardest"],
+    ans: 0,
+    exp: "«Work hard» — «тырысып/көп еңбек ету» («hardly» — «әзер / сирек» деген мүлде басқа мағына береді)."
+  },
+  {
+    q: "14. Қазақ тіліндегі «әдейі» сөзі қай үстеуге жатады?",
+    opts: ["Мақсат үстеуі", "Мекен үстеуі", "Мөлшер үстеуі", "Жалғаулық"],
+    ans: 0,
+    exp: "«Не мақсатпен?» сұрағына жауап беретін «әдейі» — мақсат үстеуі."
+  },
+  {
+    q: "15. This book is ___ interesting.",
+    opts: ["very", "many", "few", "several"],
+    ans: 0,
+    exp: "«Very» үстеуі «interesting» сын есімінің дәрежесін күшейтіп тұр («өте қызықты»)."
+  },
+  {
+    q: "16. Choose the adverb in: «The train arrived yesterday.»",
+    opts: ["train", "arrived", "yesterday", "the"],
+    ans: 2,
+    exp: "«Yesterday» (кеше) — «arrived» етістігінің мезгілін көрсететін үстеу."
+  },
+  {
+    q: "17. Қазақ тілінде үстеу сөз табының негізгі ерекшелігі қандай?",
+    opts: [
+      "Көбіне түрленбейтін сөз табы және іс-әрекеттің белгісін білдіреді",
+      "Тек сан есіммен тіркеседі",
+      "Әрдайым зат есімнің орнына жүреді",
+      "Тек көптік жалғаумен келеді"
+    ],
+    ans: 0,
+    exp: "Үстеу негізінен түрленбейді және іс-әрекеттің мезгілін, мекенін, сынын, мөлшерін т.б. білдіреді."
+  },
+  {
+    q: "18. She sang ___ at the school concert.",
+    opts: ["beautiful", "beautifully", "beauty", "beautify"],
+    ans: 1,
+    exp: "«Sang» етістігін сипаттау үшін «-ly» жалғаулы үстеу «beautifully» қолданылады."
+  },
+  {
+    q: "19. Have you ___ visited London?",
+    opts: ["ever", "never", "ago", "yesterday"],
+    ans: 0,
+    exp: "«Ever» (қашан да болса / өміріңізде) сұраулы сөйлемде жиі қолданылатын үстеу."
+  },
+  {
+    q: "20. Қазақ тіліндегі «едәуір, біраз, аз» сөздері қай үстеуге жатады?",
+    opts: ["Мөлшер үстеуі", "Мекен үстеуі", "Себеп үстеуі", "Мезгіл үстеуі"],
+    ans: 0,
+    exp: "«Қанша? Қаншалықты?» сұрақтарына жауап беретін «едәуір, біраз, аз» — мөлшер үстеулері."
+  }
+];
+
+const formEl = document.getElementById("quizForm");
+questions.forEach((item, idx) => {
+  const card = document.createElement("div");
+  card.className = "q-card";
+  let html = `<div class="q-title">${item.q}</div>`;
+  item.opts.forEach((opt, oIdx) => {
+    html += `<label class="opt"><input type="radio" name="q${idx}" value="${oIdx}"> ${opt}</label>`;
+  });
+  card.innerHTML = html;
+  formEl.appendChild(card);
+});
+
+function checkQuiz() {
+  let correctCount = 0;
+  let detailsHtml = "";
+
+  questions.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+    const chosenIdx = selected ? Number(selected.value) : -1;
+    const chosenText = chosenIdx >= 0 ? item.opts[chosenIdx] : "Жауап берілмеген";
+    const rightText = item.opts[item.ans];
+    const isRight = chosenIdx === item.ans;
+
+    if (isRight) {
+      correctCount++;
+      detailsHtml += `
+        <div class="item-ok">
+          ✅ ${idx + 1}-сұрақ: Дұрыс (${chosenText})
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    } else {
+      detailsHtml += `
+        <div class="item-bad">
+          ❌ ${idx + 1}-сұрақ: Қате — Сіз: «${chosenText}» | Дұрысы: «${rightText}»
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    }
+  });
+
+  const percent = Math.round((correctCount / questions.length) * 100);
+  const resEl = document.getElementById("result");
+  resEl.style.display = "block";
+  resEl.innerHTML = `<p><strong>Нәтиже: 20 сұрақтың ${correctCount}-і дұрыс (${percent}%).</strong></p>` + detailsHtml;
+
+  document.getElementById("waBtn").style.display = "block";
+  resEl.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+<script src="whatsapp_send.js"></script>
+</body>
