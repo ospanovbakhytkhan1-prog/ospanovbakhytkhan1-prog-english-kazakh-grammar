@@ -1,157 +1,228 @@
 <!DOCTYPE html>
 <html lang="kk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ағылшын және Қазақ тіліндегі Зат есім: Ереже және Тест</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f0f4f8;
-      color: #1f2937;
-      margin: 0;
-      padding: 24px 14px;
-    }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: #ffffff;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-    }
-    h1, h2 {
-      color: #1a56db;
-      margin-top: 0;
-    }
-    .rule-box {
-      background: #f8fafc;
-      border-left: 4px solid #1a56db;
-      padding: 14px 18px;
-      border-radius: 6px;
-      margin-bottom: 24px;
-    }
-    .question {
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-    .question p {
-      font-weight: bold;
-      margin-bottom: 8px;
-    }
-    label {
-      display: block;
-      margin: 5px 0;
-      cursor: pointer;
-    }
-    button {
-      background: #1a56db;
-      color: #ffffff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 6px;
-      font-size: 15px;
-      cursor: pointer;
-      margin-right: 10px;
-    }
-    button:hover {
-      background: #1e40af;
-    }
-    #result {
-      display: none;
-      margin-top: 20px;
-      padding: 14px 16px;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 8px;
-      font-size: 16px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Зат есімдер (Nouns) — Ағылшын және Қазақ тілі</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { margin: 0; padding: 16px; background: #eef2f7; color: #1e293b; }
+  .box { max-width: 820px; margin: 0 auto; background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  h1 { font-size: 21px; margin: 0 0 12px; color: #0f172a; }
+  h2 { font-size: 18px; margin: 18px 0 10px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+  .rule-box { background: #f8fafc; border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 8px; margin-bottom: 18px; line-height: 1.55; font-size: 14.5px; }
+  .rule-box p { margin: 0 0 10px; }
+  .rule-box p:last-child { margin-bottom: 0; }
+  .q-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin-bottom: 14px; background: #fafcff; }
+  .q-title { font-weight: bold; margin-bottom: 10px; font-size: 15px; line-height: 1.45; }
+  .opt { display: block; padding: 8px 10px; margin: 5px 0; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; background: #fff; font-size: 14px; }
+  .opt:hover { background: #eff6ff; }
+  .opt input { width: auto; margin-right: 8px; }
+  button { width: 100%; padding: 13px; font-size: 16px; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; margin-top: 8px; }
+  .btn-check { background: #16a34a; color: #fff; }
+  .btn-wa { background: #0284c7; color: #fff; display: none; }
+  #result { margin-top: 18px; padding: 14px; border-radius: 10px; background: #f8fafc; border: 1px solid #cbd5e1; display: none; }
+  .item-ok { color: #15803d; margin: 8px 0; padding: 8px 10px; background: #f0fdf4; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .item-bad { color: #b91c1c; margin: 8px 0; padding: 8px 10px; background: #fef2f2; border-radius: 8px; font-size: 14px; line-height: 1.45; }
+  .exp-text { display: block; color: #334155; font-size: 13px; margin-top: 4px; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>Зат есім (Nouns) — Ереже және Тест</h1>
+<div class="box">
+  <h1>Зат есімдер (Nouns) — Ағылшын және Қазақ тілі</h1>
 
-    <div class="rule-box">
-      <h2>Қысқаша салыстырмалы ереже</h2>
-      <p><strong>Ағылшын тілінде:</strong> Зат есімдер саналатын (<em>countable: a book / books</em>) және саналмайтын (<em>uncountable: water, milk, information</em>) болып бөлінеді. Көптік жалғауы негізінен <strong>-s / -es</strong> арқылы жасалады, ал тәуелдік септік <strong>'s</strong> немесе <strong>of</strong> арқылы беріледі.</p>
-      <p><strong>Қазақ тілінде:</strong> Зат есім заттың, құбылыстың атын білдіреді. Көптік жалғауы үндестік заңына сай <strong>-лар/-лер, -дар/-дер, -тар/-тер</strong> болып жалғанады, ал септік жалғаулары сөздің соңына тікелей тіркеледі.</p>
-    </div>
-
-    <h2>Тест тапсырмалары</h2>
-    <form id="quizForm">
-      <div class="question">
-        <p>1. Choose the plural form of "child":</p>
-        <label><input type="radio" name="q1" value="a"> childs</label>
-        <label><input type="radio" name="q1" value="b"> children</label>
-        <label><input type="radio" name="q1" value="c"> childrens</label>
-      </div>
-
-      <div class="question">
-        <p>2. Which noun is uncountable in English?</p>
-        <label><input type="radio" name="q2" value="a"> apple</label>
-        <label><input type="radio" name="q2" value="b"> water</label>
-        <label><input type="radio" name="q2" value="c"> pen</label>
-      </div>
-
-      <div class="question">
-        <p>3. «Кітаптар» сөзінің ағылшынша дұрыс аудармасы қайсы?</p>
-        <label><input type="radio" name="q3" value="a"> book</label>
-        <label><input type="radio" name="q3" value="b"> books</label>
-        <label><input type="radio" name="q3" value="c"> bookes</label>
-      </div>
-
-      <div class="question">
-        <p>4. Choose the correct form: "This is ___ bag."</p>
-        <label><input type="radio" name="q4" value="a"> Amina's</label>
-        <label><input type="radio" name="q4" value="b"> Aminas'</label>
-        <label><input type="radio" name="q4" value="c"> Amina</label>
-      </div>
-
-      <div class="question">
-        <p>5. Қазақ тілінде «оқушылар» сөзіндегі көптік жалғау қайсы?</p>
-        <label><input type="radio" name="q5" value="a"> -лар</label>
-        <label><input type="radio" name="q5" value="b"> -дар</label>
-        <label><input type="radio" name="q5" value="c"> -тар</label>
-      </div>
-
-      <button type="button" onclick="checkNounsTest()">Нәтижені тексеру</button>
-    </form>
-
-    <div id="result"></div>
+  <h2>Қысқаша салыстырмалы ереже</h2>
+  <div class="rule-box">
+    <p><strong>Ағылшын тілінде:</strong> Зат есімдер (<em>nouns</em>) адамды, затты, орынды немесе ұғымды білдіреді және <em>саналатын</em> (<em>book / books</em>) әрі <em>саналмайтын</em> (<em>water, advice, information</em>) болып бөлінеді. Саналатын зат есімдер көбіне артикльмен (<em>a/an, the</em>) және <em>-s / -es</em> көптік жалғауымен қолданылады, ал тәуелдік септік <em>'s</em> немесе <em>of</em> арқылы өрнектеледі.</p>
+    <p><strong>Қазақ тілінде:</strong> Зат есім заттың, құбылыстың, ұғымның атауын білдіріп, <em>көптік жалғау</em> (<em>-лар/-лер, -дар/-дер, -тар/-тер</em>), <em>тәуелдік жалғау</em> (<em>-м/-ым, -ң/-ың, -ы/-сі</em>), <em>септік жалғаулары</em> (7 септік) және <em>жіктік жалғаулары</em> арқылы түрленеді; ағылшын тіліндегідей артикль жоқ.</p>
   </div>
 
-  <script>
-    const answers = {
-      q1: "b",
-      q2: "b",
-      q3: "b",
-      q4: "a",
-      q5: "a"
-    };
+  <h2>Тест тапсырмалары (20 сұрақ)</h2>
+  <form id="quizForm"></form>
 
-    function checkNounsTest() {
-      let score = 0;
-      const total = Object.keys(answers).length;
+  <button type="button" class="btn-check" onclick="checkQuiz()">Нәтижені тексеру</button>
+  <button type="button" id="waBtn" class="btn-wa" onclick="sendToWhatsApp()">WhatsApp-қа жіберу</button>
 
-      for (let key in answers) {
-        const selected = document.querySelector(`input[name="${key}"]:checked`);
-        if (selected && selected.value === answers[key]) {
-          score++;
-        }
-      }
+  <div id="result"></div>
+</div>
 
-      const percent = Math.round((score / total) * 100);
-      const resultBox = document.getElementById("result");
-      resultBox.style.display = "block";
-      resultBox.innerHTML = `<strong>Нәтиже:</strong> ${total} сұрақтың <strong>${score}</strong>-і дұрыс (${percent}%).`;
+<script>
+const questions = [
+  {
+    q: "1. Which word is a proper noun (жалқы есім)?",
+    opts: ["city", "river", "Ordabasy", "mountain"],
+    ans: 2,
+    exp: "Жалқы есім (proper noun) нақты жер, адам немесе мекеме атауын білдіреді және бас әріппен жазылады («Ordabasy»)."
+  },
+  {
+    q: "2. Choose the correct plural form of «child»:",
+    opts: ["childs", "childes", "children", "childrens"],
+    ans: 2,
+    exp: "«Child» — ерекше (ережеден тыс) көптелетін зат есім, оның көпше түрі — «children»."
+  },
+  {
+    q: "3. Which noun is uncountable in English?",
+    opts: ["apple", "information", "chair", "pen"],
+    ans: 1,
+    exp: "«Information» ағылшын тілінде саналмайтын зат есім (uncountable noun), сондықтан көпше түрде «-s» жалғанбайды."
+  },
+  {
+    q: "4. Choose the correct plural form of «box»:",
+    opts: ["boxs", "boxes", "boxies", "boxen"],
+    ans: 1,
+    exp: "-x, -s, -ss, -sh, -ch әріптеріне аяқталатын зат есімдерге көптік жалғауы «-es» жалғанады: «boxes»."
+  },
+  {
+    q: "5. Which option shows the correct possessive form for a singular noun: «the bag of the girl»?",
+    opts: ["the girls' bag", "the girl's bag", "the bag's girl", "the girls bag"],
+    ans: 1,
+    exp: "Жекеше зат есімнің тәуелдік септігі «'s» арқылы жасалады: «the girl's bag»."
+  },
+  {
+    q: "6. Қазақ тіліндегі «кітаптар» сөзіндегі «-тар» — қандай жалғау?",
+    opts: ["Септік жалғау", "Көптік жалғау", "Тәуелдік жалғау", "Жіктік жалғау"],
+    ans: 1,
+    exp: "«-тар» — қазақ тіліндегі көптік жалғаудың бірі (қатаң дауыссызға аяқталған сөзге жалғанған)."
+  },
+  {
+    q: "7. Choose the correct plural form of «city»:",
+    opts: ["citys", "cities", "cityes", "cites"],
+    ans: 1,
+    exp: "Дауыссыз дыбыстан кейінгі «-y» әрпі көпше түрде «-ies» болып өзгереді: «cities»."
+  },
+  {
+    q: "8. Which noun is uncountable in English even though it may seem countable in Kazakh?",
+    opts: ["book", "advice", "student", "village"],
+    ans: 1,
+    exp: "«Advice» (кеңес) ағылшын тілінде саналмайтын зат есімге жатады."
+  },
+  {
+    q: "9. Choose the correct plural of «leaf»:",
+    opts: ["leafs", "leaves", "leavs", "leafes"],
+    ans: 1,
+    exp: "Көптеген «-f / -fe» әріптеріне бітетін зат есімдер көпше түрде «-ves» болады: «leaves»."
+  },
+  {
+    q: "10. Which sentence uses a collective noun (жинақтық зат есім)?",
+    opts: ["The team won the match.", "I drank cold milk.", "She bought a new dress.", "We saw tall trees."],
+    ans: 0,
+    exp: "«Team» (команда/ұжым) — бірнеше адамнан құралған топты білдіретін жинақтық зат есім."
+  },
+  {
+    q: "11. Қазақ тіліндегі «менің мектебім» тіркесіндегі «-ім» — қандай жалғау?",
+    opts: ["Ілік септік", "1-жақ тәуелдік жалғауы", "Көптік жалғау", "Жатыс септік"],
+    ans: 1,
+    exp: "«Мектебім» сөзіндегі «-ім» — заттың біреуге (1-жаққа) тиесілі екенін білдіретін тәуелдік жалғау."
+  },
+  {
+    q: "12. Choose the correct plural form of «tooth»:",
+    opts: ["tooths", "teeth", "toothes", "teethes"],
+    ans: 1,
+    exp: "«Tooth» сөзінің түбір ішіндегі дауысты дыбысы өзгеріп, көпше түрде «teeth» болады."
+  },
+  {
+    q: "13. Which noun is countable in English?",
+    opts: ["water", "sugar", "window", "money"],
+    ans: 2,
+    exp: "«Window» — саналатын зат есім (one window, two windows), ал water, sugar, money саналмайды."
+  },
+  {
+    q: "14. Choose the correct plural possessive for «the toys of the boys»:",
+    opts: ["the boy's toys", "the boys' toys", "the boys's toys", "the boy toys"],
+    ans: 1,
+    exp: "«-s»-пен аяқталатын көпше зат есімге тек апостроф («'») жалғанады: «the boys' toys»."
+  },
+  {
+    q: "15. Қазақ тіліндегі «ауылға» сөзі қай септікте тұр?",
+    opts: ["Атау септік", "Барыс септік (-ға)", "Табыс септік", "Шығыс септік"],
+    ans: 1,
+    exp: "«Қайда? Неге?» сұрағына жауап беретін «-ға» — барыс септік жалғауы."
+  },
+  {
+    q: "16. Choose the correct plural form of «man»:",
+    opts: ["mans", "men", "mens", "manes"],
+    ans: 1,
+    exp: "«Man» зат есімінің көпше түрі — «men»."
+  },
+  {
+    q: "17. Which word is an abstract noun (абстрактілі / дерексіз зат есім)?",
+    opts: ["friendship", "table", "apple", "car"],
+    ans: 0,
+    exp: "«Friendship» (достық) — қолмен ұстап болмайтын сезім/ұғымды білдіретін дерексіз зат есім."
+  },
+  {
+    q: "18. Complete the sentence: «There is some ___ in the glass.»",
+    opts: ["apples", "water", "books", "pencils"],
+    ans: 1,
+    exp: "«There is some...» (жекеше/саналмайтын формамен) «water» сияқты саналмайтын зат есім қолданылады."
+  },
+  {
+    q: "19. Қазақ тіліндегі «балалар» мен ағылшын тіліндегі «children» сөздерінің ортақ грамматикалық белгісі қандай?",
+    opts: [
+      "Екеуі де көптік мағынаны білдіреді",
+      "Екеуі де тек сан есім",
+      "Екеуі де өткен шақ етістігі",
+      "Екеуі де предлог"
+    ],
+    ans: 0,
+    exp: "«Балалар» да, «children» де заттың көптігін білдіретін көпше түрдегі зат есімдер."
+  },
+  {
+    q: "20. Choose the correct plural form of «watch»:",
+    opts: ["watchs", "watches", "watchies", "watch"],
+    ans: 1,
+    exp: "«-ch» әрпіне аяқталатын зат есімге «-es» жалғанып, «watches» болады."
+  }
+];
 
-      if (typeof window.sendTestResultToWhatsApp === "function") {
-        window.sendTestResultToWhatsApp("Зат есім (Nouns)", score, total);
-      }
+const formEl = document.getElementById("quizForm");
+questions.forEach((item, idx) => {
+  const card = document.createElement("div");
+  card.className = "q-card";
+  let html = `<div class="q-title">${item.q}</div>`;
+  item.opts.forEach((opt, oIdx) => {
+    html += `<label class="opt"><input type="radio" name="q${idx}" value="${oIdx}"> ${opt}</label>`;
+  });
+  card.innerHTML = html;
+  formEl.appendChild(card);
+});
+
+function checkQuiz() {
+  let correctCount = 0;
+  let detailsHtml = "";
+
+  questions.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+    const chosenIdx = selected ? Number(selected.value) : -1;
+    const chosenText = chosenIdx >= 0 ? item.opts[chosenIdx] : "Жауап берілмеген";
+    const rightText = item.opts[item.ans];
+    const isRight = chosenIdx === item.ans;
+
+    if (isRight) {
+      correctCount++;
+      detailsHtml += `
+        <div class="item-ok">
+          ✅ ${idx + 1}-сұрақ: Дұрыс (${chosenText})
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
+    } else {
+      detailsHtml += `
+        <div class="item-bad">
+          ❌ ${idx + 1}-сұрақ: Қате — Сіз: «${chosenText}» | Дұрысы: «${rightText}»
+          <span class="exp-text">Түсіндірме: ${item.exp}</span>
+        </div>`;
     }
-  </script>
-  <script src="whatsapp_send.js?v=3"></script>
+  });
+
+  const percent = Math.round((correctCount / questions.length) * 100);
+  const resEl = document.getElementById("result");
+  resEl.style.display = "block";
+  resEl.innerHTML = `<p><strong>Нәтиже: 20 сұрақтың ${correctCount}-і дұрыс (${percent}%).</strong></p>` + detailsHtml;
+
+  document.getElementById("waBtn").style.display = "block";
+  resEl.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+<script src="whatsapp_send.js"></script>
 </body>
 </html>
